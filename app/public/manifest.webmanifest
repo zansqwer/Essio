@@ -1,0 +1,10 @@
+{
+  "name": "Essio",
+  "short_name": "Essio",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17202a",
+  "theme_color": "#17202a",
+  "start_url": "/",
+  "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png" }]
+}

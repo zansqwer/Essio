@@ -1,38 +1,44 @@
 import { create } from 'zustand';
 import type { RoomId } from './types';
 
-export type EssioView =
-  | 'closed'
-  | 'panel'
-  | 'vibe'
-  | 'vibeResult'
-  | 'scouting'
-  | 'crossing'
-  | 'rooms';
+export type Feature = 'camp' | 'vibe';
+export type EssioView = 'closed' | 'hub' | 'scan' | 'crossing' | 'rooms' | 'room' | 'vibe' | 'nothing';
 
 interface EssioState {
-  activePostId: string | null;
   view: EssioView;
-  openRoom: RoomId | null;
-  togglePanel: (postId: string) => void;
+  postId: string | null;
+  feature: Feature;
+  room: RoomId | null;
+  opened: RoomId[];
+  /** The user has turned the camps at least once, so the swipe hint is done. */
+  turned: boolean;
+  open: (postId: string) => void;
+  enter: (feature: Feature) => void;
   setView: (view: EssioView) => void;
-  setOpenRoom: (room: RoomId | null) => void;
+  markTurned: () => void;
+  openRoom: (room: RoomId) => void;
+  back: () => void;
   close: () => void;
 }
 
 export const useEssio = create<EssioState>((set, get) => ({
-  activePostId: null,
   view: 'closed',
-  openRoom: null,
-  togglePanel: (postId) => {
-    const { activePostId, view } = get();
-    if (activePostId === postId && view === 'panel') {
-      set({ activePostId: null, view: 'closed' });
-    } else {
-      set({ activePostId: postId, view: 'panel', openRoom: null });
-    }
-  },
+  postId: null,
+  feature: 'camp',
+  room: null,
+  opened: [],
+  turned: false,
+  open: (postId) => set({ postId, view: 'hub', room: null, opened: [] }),
+  enter: (feature) => set({ feature, view: 'scan' }),
   setView: (view) => set({ view }),
-  setOpenRoom: (room) => set({ openRoom: room }),
-  close: () => set({ activePostId: null, view: 'closed', openRoom: null }),
+  markTurned: () => set({ turned: true }),
+  openRoom: (room) => {
+    const { opened } = get();
+    set({ room, view: 'room', opened: opened.includes(room) ? opened : [...opened, room] });
+  },
+  back: () => {
+    const { view } = get();
+    set({ view: view === 'room' ? 'rooms' : view === 'hub' ? 'closed' : 'hub' });
+  },
+  close: () => set({ view: 'closed' }),
 }));

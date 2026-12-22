@@ -1,6 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
+import { warmUp } from './three/stage';
+import { propScene } from './three/scenes';
 import './styles.css';
 
 createRoot(document.getElementById('root')!).render(
@@ -8,3 +10,5 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 );
+
+setTimeout(() => warmUp(propScene('camp', '#ff5a24')), 500);
