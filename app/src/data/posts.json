@@ -1,0 +1,496 @@
+{
+  "posts": [
+    {
+      "id": "p1",
+      "type": "partisan",
+      "author": {
+        "handle": "@parkpilled_sam",
+        "name": "Sam Okafor",
+        "avatarColor": "#1d9bf0",
+        "verified": true,
+        "avatar": "https://i.pravatar.cc/96?img=1"
+      },
+      "time": "2h",
+      "text": "The Greenline plan passed committee. Downtown parking is DONE. We're getting 40 acres of park where the asphalt used to be, and the car people are crying about it. Good. Cry harder. 🌳",
+      "stats": {
+        "replies": 1243,
+        "reposts": 387,
+        "likes": 5604,
+        "views": 2400000
+      },
+      "vibe": {
+        "shade": 68,
+        "serious": 20,
+        "bots": 12
+      },
+      "replies": [
+        {
+          "handle": "@transitstan_t",
+          "name": "Tessa",
+          "avatarColor": "#1d9bf0",
+          "time": "2h",
+          "likes": 412,
+          "text": "the quote tweet meltdowns are SENDING me. some of you are about to discover legs",
+          "avatar": "https://i.pravatar.cc/96?img=2",
+          "category": "shade"
+        },
+        {
+          "handle": "@urbanist_uma",
+          "name": "Uma",
+          "avatarColor": "#7856ff",
+          "time": "1h",
+          "likes": 287,
+          "text": "car people discovering that cities existed before parking lots... incredible scenes",
+          "avatar": "https://i.pravatar.cc/96?img=3",
+          "category": "shade"
+        },
+        {
+          "handle": "@plannerly",
+          "name": "Marcus W.",
+          "avatarColor": "#00ba7c",
+          "time": "1h",
+          "likes": 156,
+          "text": "Worth noting: Phase 1 funding is locked, but the loading-corridor amendment comes back to committee next month. That's the part that decides whether this actually works.",
+          "avatar": "https://i.pravatar.cc/96?img=4",
+          "category": "serious"
+        },
+        {
+          "handle": "@gridlock_greg",
+          "name": "Greg",
+          "avatarColor": "#f4512c",
+          "time": "45m",
+          "likes": 198,
+          "text": "rip gary's van 🫡 may it find peace in a suburban driveway",
+          "avatar": "https://i.pravatar.cc/96?img=5",
+          "category": "shade"
+        },
+        {
+          "handle": "@sunny_day_8847261",
+          "name": "Sunny Day",
+          "avatarColor": "#ffd400",
+          "time": "40m",
+          "likes": 3,
+          "text": "Amazing!!! Big if true!!! Follow me for daily city news and FREE giveaways 🎁🎁",
+          "avatar": "https://i.pravatar.cc/96?img=6",
+          "category": "bots"
+        },
+        {
+          "handle": "@bella_bikes",
+          "name": "Bella",
+          "avatarColor": "#f91880",
+          "time": "30m",
+          "likes": 244,
+          "text": "downtown about to smell like trees instead of exhaust and people are MAD mad",
+          "avatar": "https://i.pravatar.cc/96?img=7",
+          "category": "shade"
+        },
+        {
+          "handle": "@civicsam_2",
+          "name": "Sam R.",
+          "avatarColor": "#1d9bf0",
+          "time": "25m",
+          "likes": 89,
+          "text": "Honest question: has anyone seen the ADA parking replacement plan? The mobility hub distance worries me and I'm pro-Greenline.",
+          "avatar": "https://i.pravatar.cc/96?img=8",
+          "category": "serious"
+        },
+        {
+          "handle": "@parking_is_freedom",
+          "name": "PatriotParker1776",
+          "avatarColor": "#71767b",
+          "time": "12m",
+          "likes": 7,
+          "text": "Parking is freedom. Freedom is parking. They will never take our spots. #SaveOurSpots",
+          "avatar": "https://i.pravatar.cc/96?img=9",
+          "category": "bots"
+        }
+      ],
+      "enemyCamp": {
+        "meltingDown": [
+          {
+            "handle": "@downtownDel",
+            "name": "Del M.",
+            "text": "I literally cannot with this city anymore. 30 years I've parked on 4th street. THIRTY YEARS. And now some committee decides my truck is the enemy?? I'm done. DONE.",
+            "avatar": "https://i.pravatar.cc/96?img=10"
+          },
+          {
+            "handle": "@smallbiz_rita",
+            "name": "Rita Vance",
+            "text": "nobody on that committee has ever run a business. NOBODY. you think my customers are gonna bike here with a dining table??? I am SHAKING reading this",
+            "avatar": "https://i.pravatar.cc/96?img=11"
+          },
+          {
+            "handle": "@gary_hvac",
+            "name": "Gary",
+            "text": "GREAT so where do contractors park?? where does my VAN go?? in the POND?? absolute clown city, unbelievable",
+            "avatar": "https://i.pravatar.cc/96?img=12"
+          },
+          {
+            "handle": "@susan_4thward",
+            "name": "Susan K.",
+            "text": "I went to every single hearing. EVERY ONE. They never planned to listen to us. The vote was decided before the doors opened and everyone knows it.",
+            "avatar": "https://i.pravatar.cc/96?img=13"
+          }
+        ],
+        "arguing": [
+          {
+            "handle": "@cityplan_skeptic",
+            "name": "J. Alvarez",
+            "text": "The Greenline study assumes 22% of downtown trips shift to transit, but the bus network it models doesn't get funded until Phase 3, in 2031. You can't delete parking in 2027 against transit that arrives four years later. Sequencing matters.",
+            "avatar": "https://i.pravatar.cc/96?img=14"
+          },
+          {
+            "handle": "@freightwatch",
+            "name": "Dana Liu",
+            "text": "Genuine question nobody has answered: the plan rezones the loading corridors too. Deliveries to ~300 storefronts currently route through those lanes. The appendix says 'curb management TBD.' That's not a plan, that's a shrug.",
+            "avatar": "https://i.pravatar.cc/96?img=15"
+          },
+          {
+            "handle": "@wheelchair_will",
+            "name": "Will Tan",
+            "text": "I support more park space. But ADA parking is parking. The 'mobility hub' replacing it is 700m from the square — that's not accessible, whatever the renders look like. They could fix this with reserved spots on the perimeter and they just... haven't.",
+            "avatar": "https://i.pravatar.cc/96?img=16"
+          },
+          {
+            "handle": "@econ_marge",
+            "name": "Marge Holt",
+            "text": "Pedestrianization raised retail revenue in cities WITH rail cores. The comparable studies for bus-only cities our size show flat-to-negative for the first 5 years. I posted the citations again below. Someone on the yes side, please actually engage with them.",
+            "avatar": "https://i.pravatar.cc/96?img=17"
+          }
+        ],
+        "funny": [
+          {
+            "handle": "@parkinglot_stan",
+            "name": "Stan",
+            "text": "rip to my parking spot 2009–2027. you held my civic through two hailstorms and one breakup. they're going to plant a 'pollinator meadow' on your grave",
+            "avatar": "https://i.pravatar.cc/96?img=18"
+          },
+          {
+            "handle": "@memelord_dot",
+            "name": "dot",
+            "text": "city council: we are removing all parking. also city council: why is no one coming to our downtown revitalization gala (it has no parking)",
+            "avatar": "https://i.pravatar.cc/96?img=19"
+          },
+          {
+            "handle": "@bikelane_betty",
+            "name": "Betty",
+            "text": "can't wait for the Greenline grand opening where 4,000 people show up by car and circle the new park for 45 minutes like sharks",
+            "avatar": "https://i.pravatar.cc/96?img=20"
+          }
+        ],
+        "attacking": [
+          {
+            "handle": "@realtalk_ron",
+            "name": "Ron",
+            "text": "Sam and the rest of the parkpilled crowd are trust fund kids who've never carried anything heavier than a latte. Easy to delete parking when daddy pays for your loft above the square.",
+            "avatar": "https://i.pravatar.cc/96?img=21"
+          },
+          {
+            "handle": "@taxpayer_tom",
+            "name": "Tom B.",
+            "text": "Councilwoman Reyes pushed this through a 'committee' of her own donors. Follow the money. These people aren't planners, they're grifters with a rendering budget.",
+            "avatar": "https://i.pravatar.cc/96?img=22"
+          },
+          {
+            "handle": "@oldguard_olive",
+            "name": "Olive",
+            "text": "the people celebrating this don't even live here. blow-ins who showed up two years ago telling us what our downtown should be. go back to wherever you came from.",
+            "avatar": "https://i.pravatar.cc/96?img=23"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "type": "lively",
+      "author": {
+        "handle": "@courtside_cam",
+        "name": "Courtside Cam",
+        "avatarColor": "#f91880",
+        "verified": true,
+        "avatar": "https://i.pravatar.cc/96?img=24"
+      },
+      "time": "4h",
+      "text": "Marquez just demanded a trade ON LIVE RADIO. Mid-season. While leading the league in assists. This locker room is FINISHED 😭",
+      "stats": {
+        "replies": 3804,
+        "reposts": 1592,
+        "likes": 12707,
+        "views": 8100000
+      },
+      "vibe": {
+        "shade": 61,
+        "serious": 24,
+        "bots": 15
+      },
+      "replies": [
+        {
+          "handle": "@hometeam_hank",
+          "name": "Hank",
+          "avatarColor": "#f4512c",
+          "time": "3h",
+          "likes": 530,
+          "text": "leads the league in assists, last in loyalty 🤡 don't let the door hit you",
+          "avatar": "https://i.pravatar.cc/96?img=25",
+          "category": "shade"
+        },
+        {
+          "handle": "@sec_row_sara",
+          "name": "Sara",
+          "avatarColor": "#f91880",
+          "time": "3h",
+          "likes": 612,
+          "text": "I bought his jersey LAST WEEK. selling it for $5 and a grudge",
+          "avatar": "https://i.pravatar.cc/96?img=26",
+          "category": "shade"
+        },
+        {
+          "handle": "@capnerd_chris",
+          "name": "Chris O.",
+          "avatarColor": "#00ba7c",
+          "time": "2h",
+          "likes": 233,
+          "text": "If they move him before the offseason they eat $40M in dead cap. This is exactly why he announced it now — he knows they can't.",
+          "avatar": "https://i.pravatar.cc/96?img=27",
+          "category": "serious"
+        },
+        {
+          "handle": "@radio_clip_bot",
+          "name": "Sports Clips Daily",
+          "avatarColor": "#71767b",
+          "time": "2h",
+          "likes": 14,
+          "text": "FULL AUDIO LEAKED 🔊 click here before it's taken down ➡️ sportsclips.example/m4rquez",
+          "avatar": "https://i.pravatar.cc/96?img=28",
+          "category": "bots"
+        },
+        {
+          "handle": "@benchmob_benny",
+          "name": "Benny",
+          "avatarColor": "#ffd400",
+          "time": "1h",
+          "likes": 891,
+          "text": "the host playing the ad jingle mid-meltdown is the hardest thing radio has ever done",
+          "avatar": "https://i.pravatar.cc/96?img=29",
+          "category": "shade"
+        },
+        {
+          "handle": "@stats_stella",
+          "name": "Stella",
+          "avatarColor": "#1d9bf0",
+          "time": "1h",
+          "likes": 178,
+          "text": "Everyone yelling 'loyalty' — he took a discount in 2023 to keep this core together and the FO traded the core anyway. Read the timeline.",
+          "avatar": "https://i.pravatar.cc/96?img=30",
+          "category": "serious"
+        },
+        {
+          "handle": "@hoops4ever_88",
+          "name": "Mike",
+          "avatarColor": "#7856ff",
+          "time": "50m",
+          "likes": 95,
+          "text": "FINISHED. season's done. tank for the draft",
+          "avatar": "https://i.pravatar.cc/96?img=31",
+          "category": "shade"
+        }
+      ],
+      "enemyCamp": {
+        "meltingDown": [
+          {
+            "handle": "@marquez4ever",
+            "name": "Lena",
+            "text": "you people have BOOED him for two seasons and now you're shocked he wants out?? I'm sick. this fanbase deserves nothing",
+            "avatar": "https://i.pravatar.cc/96?img=32"
+          },
+          {
+            "handle": "@hoopsgirl_v",
+            "name": "V",
+            "text": "CRYING. the front office let his co-star walk to save cap space they never spent and y'all blame HIM???",
+            "avatar": "https://i.pravatar.cc/96?img=33"
+          }
+        ],
+        "arguing": [
+          {
+            "handle": "@capspace_carl",
+            "name": "Carl Iverson",
+            "text": "He asked for a trade after the deadline passed, which means he handed the front office a full offseason to work with instead of nuking the season. That's the opposite of selfish — that's the most professional version of a demand.",
+            "avatar": "https://i.pravatar.cc/96?img=34"
+          },
+          {
+            "handle": "@statline_sue",
+            "name": "Sue",
+            "text": "League leader in assists on a team ranked 28th in shooting. He's been carrying a broken roster. The radio thing was bad form, sure, but the substance of the complaint is airtight.",
+            "avatar": "https://i.pravatar.cc/96?img=35"
+          }
+        ],
+        "funny": [
+          {
+            "handle": "@benchwarmer_bob",
+            "name": "Bob",
+            "text": "Marquez said 'trade me' on live radio and the host just played the ad break jingle. funniest 10 seconds in sports radio history",
+            "avatar": "https://i.pravatar.cc/96?img=36"
+          },
+          {
+            "handle": "@lottery_larry",
+            "name": "Larry",
+            "text": "our front office hearing a top-5 player publicly beg to leave: 'so we're keeping him, right'",
+            "avatar": "https://i.pravatar.cc/96?img=37"
+          }
+        ],
+        "attacking": [
+          {
+            "handle": "@diehard_dee",
+            "name": "Dee",
+            "text": "Cam you've been a front-office mouthpiece for years, of course you frame it as betrayal. blocked and reported, hack.",
+            "avatar": "https://i.pravatar.cc/96?img=38"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "type": "mundane",
+      "author": {
+        "handle": "@plantmom_amy",
+        "name": "Amy",
+        "avatarColor": "#00ba7c",
+        "verified": false,
+        "avatar": "https://i.pravatar.cc/96?img=39"
+      },
+      "time": "6h",
+      "text": "my cat just knocked over my monstera and sat in the dirt like it was a throne. no remorse. none. 🐈",
+      "stats": {
+        "replies": 42,
+        "reposts": 11,
+        "likes": 980,
+        "views": 152000
+      },
+      "vibe": null,
+      "replies": [
+        {
+          "handle": "@catcouncil",
+          "name": "Cat Council",
+          "avatarColor": "#7856ff",
+          "time": "5h",
+          "likes": 122,
+          "text": "the tax: we require a photo of the perpetrator on her new throne",
+          "avatar": "https://i.pravatar.cc/96?img=40"
+        },
+        {
+          "handle": "@fern_friend",
+          "name": "Jess",
+          "avatarColor": "#1d9bf0",
+          "time": "4h",
+          "likes": 67,
+          "text": "she earned that throne. the plant was weak",
+          "avatar": "https://i.pravatar.cc/96?img=41"
+        },
+        {
+          "handle": "@monstera_mike",
+          "name": "Mike",
+          "avatarColor": "#f4512c",
+          "time": "3h",
+          "likes": 41,
+          "text": "monstera owners unite in grief 😔 mine lost two leaves to the same war",
+          "avatar": "https://i.pravatar.cc/96?img=42"
+        }
+      ],
+      "enemyCamp": null,
+      "nothingHere": "This is just a cat being a cat. Even the enemy camp thinks she's cute. No battlefield here — scroll on."
+    },
+    {
+      "id": "p4",
+      "type": "mundane",
+      "author": {
+        "handle": "@dev_priya",
+        "name": "Priya",
+        "avatarColor": "#ffd400",
+        "verified": false,
+        "avatar": "https://i.pravatar.cc/96?img=43"
+      },
+      "time": "9h",
+      "text": "finally fixed the bug. it was a timezone issue. it's always a timezone issue.",
+      "stats": {
+        "replies": 87,
+        "reposts": 230,
+        "likes": 3100,
+        "views": 890000
+      },
+      "vibe": null,
+      "replies": [
+        {
+          "handle": "@oncall_omar",
+          "name": "Omar",
+          "avatarColor": "#1d9bf0",
+          "time": "8h",
+          "likes": 310,
+          "text": "it's always timezones, DNS, or an off-by-one. the holy trinity",
+          "avatar": "https://i.pravatar.cc/96?img=44"
+        },
+        {
+          "handle": "@utc_enjoyer",
+          "name": "Kat",
+          "avatarColor": "#f91880",
+          "time": "7h",
+          "likes": 199,
+          "text": "UTC or it didn't happen",
+          "avatar": "https://i.pravatar.cc/96?img=45"
+        },
+        {
+          "handle": "@legacy_lee",
+          "name": "Lee",
+          "avatarColor": "#00ba7c",
+          "time": "6h",
+          "likes": 84,
+          "text": "my condolences to the three hours you'll never get back",
+          "avatar": "https://i.pravatar.cc/96?img=46"
+        }
+      ],
+      "enemyCamp": null,
+      "nothingHere": "Scanned it. No hidden agenda — just a developer suffering in the standard way. Nothing to dig into."
+    },
+    {
+      "id": "p5",
+      "type": "mundane",
+      "author": {
+        "handle": "@sourdough_sal",
+        "name": "Sal",
+        "avatarColor": "#f4512c",
+        "verified": false,
+        "avatar": "https://i.pravatar.cc/96?img=47"
+      },
+      "time": "12h",
+      "text": "week 3 of the sourdough starter. it bubbled today. I have never been this proud of anything, including my degree.",
+      "stats": {
+        "replies": 19,
+        "reposts": 4,
+        "likes": 412,
+        "views": 64000
+      },
+      "vibe": null,
+      "replies": [
+        {
+          "handle": "@crumb_queen",
+          "name": "Dana",
+          "avatarColor": "#7856ff",
+          "time": "11h",
+          "likes": 38,
+          "text": "week 3 is when it becomes your whole personality. welcome",
+          "avatar": "https://i.pravatar.cc/96?img=48"
+        },
+        {
+          "handle": "@flour_power",
+          "name": "Theo",
+          "avatarColor": "#1d9bf0",
+          "time": "10h",
+          "likes": 25,
+          "text": "have you named it yet. this is mandatory",
+          "avatar": "https://i.pravatar.cc/96?img=49"
+        }
+      ],
+      "enemyCamp": null,
+      "nothingHere": "Checked both sides of the wall. Everyone agrees bread is good. This one's clean."
+    }
+  ]
+}
