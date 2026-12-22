@@ -1,32 +1,32 @@
-# Essio — Concept Demo Tech Spec (v0)
+# Essio — Concept Demo Tech Spec (v1)
+
+v1 describes the demo as built: an iPhone-style web app opened by holding a post. It replaces v0, which was desktop-first, used react-three-fiber, and opened Essio from a button on each post.
 
 ## 0. Scope: this is a concept demo only
 
 The goal of this build is a single interactive demo that:
 
-1. Simulates browsing an X-like feed of posts.
-2. Lets the user trigger Essio on a post.
-3. Plays the two core feature interactions end to end: **Go to the Enemy Camp (cross-the-wall + rooms)** and **Vibe Detection**.
+1. Simulates browsing an X-like feed on an iPhone.
+2. Lets the user hold a post to open Essio underneath it.
+3. Plays the two core features end to end: **Enemy Camp (break the wall, explore four camps)** and **Vibe (battle forecast)**.
 
-Everything runs on **mock data** in a normal desktop browser. The purpose is to prove the feel and the interaction, not to integrate with real X.
+Everything runs on **mock data**. The purpose is to prove the feel and the interaction, not to integrate with real X.
 
 ### Explicitly OUT of scope for this demo
 - No real X integration, no DOM scraping, no X API.
 - No backend, no LLM calls, no live emotion classification (all classification results are pre-authored mock data).
-- No native iOS build, no Capacitor/WebView wrapper, no App Store concerns.
-- No user accounts, no persistence.
-
-These are all deferred to a later phase (see Section 9). Keeping them out now is what makes the demo buildable fast.
+- No native iOS build. This is a web app shaped like an iOS app; see Section 9 for the native path.
+- No user accounts, no persistence. Reloading resets everything.
 
 ---
 
 ## 1. What the demo must prove
 - The "cross the wall" moment feels physical and satisfying (the single most important thing to nail).
-- The Rooms model reads as "push a door open and explore," not "tap a list item."
-- Vibe Detection feels like a "battle forecast" glance before entering a comment section.
-- Essio stays passive: nothing happens until the user taps.
+- The camps read as places standing in one space to look around and walk into, not items in a list.
+- Vibe feels like a "battle forecast" glance before entering a comment section.
+- Essio stays passive: nothing opens until the user holds a post.
 
-If a viewer of the demo comes away wanting to push more doors, the demo succeeded.
+If a viewer of the demo comes away wanting to visit more camps, the demo succeeded.
 
 ---
 
@@ -34,128 +34,188 @@ If a viewer of the demo comes away wanting to push more doors, the demo succeede
 A single-page web app. No server. All data is local mock JSON bundled with the app.
 
 ```
-Essio demo (web app)
-├─ Mock X feed (looks like an X timeline, fully fake)
-├─ Essio trigger (a button/affordance on each post)
-└─ Essio overlay (3D)
-   ├─ Vibe Detection view (precomputed percentages for the post's comment section)
-   └─ Go to the Enemy Camp
-      ├─ cross-the-wall transition (3D)
-      └─ Rooms (mock opposing-camp posts, pre-sorted into emotion buckets)
+app/src
+├─ App.tsx            device frame, feed on top, Essio space underneath
+├─ store.ts           Zustand store: which post, which view, which camps were visited
+├─ data/posts.json    mock posts, replies and opposing-camp posts
+├─ feed/              X-like feed, long press, post and reply rows
+├─ essio/             the space: hub, scan, camps, rooms, vibe, "all clear"
+│  ├─ EssioSpace.tsx  view switching and timed transitions
+│  ├─ CampWorld.tsx   swipe, tap and keyboard control of the camp ring
+│  ├─ Vibe.tsx        pillars and filtered replies
+│  └─ config.ts       names, colours and model for each room and vibe category
+└─ three/
+   ├─ stage.ts        shared renderer and frame loop
+   ├─ models.ts       the clay-style props
+   ├─ scenes.ts       single-prop scene and vibe pillars
+   └─ campWorld.ts    wall, camp ring, campfire, camera
 ```
+
+### View flow
+```
+closed ──hold──▶ hub ──▶ scan ─┬─ camp ─▶ crossing ─▶ rooms ⇄ room
+                               ├─ vibe ─▶ vibe
+                               └─ no data for this post ─▶ nothing
+```
+Back steps up one level (room → rooms → hub → closed); Escape does the same. The close button and tapping the feed both return straight to the feed.
 
 ---
 
 ## 3. Stack
 | Layer | Choice | Notes |
 |-------|--------|-------|
-| Build tool | Vite | Fast dev server, instant preview in desktop browser. |
-| UI | React | Pairs with the 3D renderer. |
-| 3D | Three.js via react-three-fiber + drei | Declarative 3D components for the wall traversal and the room doors. |
-| State | Zustand or React context | Light. Tracks which post is active, which view/room is open. |
+| Build tool | Vite | `npm run dev`, or `npm run build`, which type-checks first. |
+| UI | React 19 + TypeScript | |
+| 3D | three.js, used directly | No react-three-fiber or drei. See Section 7 for why. |
+| State | Zustand | One small store. |
 | Data | Static mock JSON | See Section 8. |
-| Styling | Plain CSS / Tailwind | For the readable text (feed, tweet content inside rooms). |
+| Styling | Plain CSS | One stylesheet. |
+| Fonts | Prompt (display), Source Serif 4 (wordmark), system UI (feed) | The first two load from Google Fonts. |
 
-Run target: `npm run dev`, open in a desktop browser. That is the whole "simulate on a computer" story for this phase.
-
----
-
-## 4. The mock X feed
-Build a scrollable timeline that visually resembles X (avatar, handle, post text, reply/like/repost counts). It is entirely fake and self-contained. Include a small set of posts of different types so the demo can show different Essio behaviors:
-
-- A clearly partisan/controversial post (drives the full Enemy Camp + rooms flow).
-- A post with a lively comment section (drives an interesting Vibe Detection breakdown).
-- A mundane post (a cat photo) to demo the passive "nothing here" honesty response.
-
-Each post has an Essio trigger affordance. Nothing about Essio appears until that trigger is tapped (passive mode).
+Avatars load from pravatar.cc. Offline, avatars fall back to initials and fonts to system faces.
 
 ---
 
-## 5. Feature: Vibe Detection
-When triggered on a post, show a quick "battle forecast" of that post's comment section.
+## 4. The iPhone shell and the feed
 
-- Pull the precomputed breakdown from the post's mock data, e.g. `{ shade: 68, serious: 20, bots: 12 }`.
-- Render it as a glanceable, slightly playful forecast, not a sterile chart. This is the lower-3D-budget feature; a clean animated bar/segment display is enough.
-- Tone: "This comment section: 68% throwing shade, 20% serious, 12% suspected bots."
+**Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
-For the mundane post, Vibe Detection (and Enemy Camp) instead returns the honest "nothing here" response with personality (e.g. "Just a cat photo. No battlefield here.").
+**Feed.** A scrollable timeline that resembles X in dim mode. The mock set covers three behaviours:
+- A partisan post (full Enemy Camp and Vibe).
+- A lively post (full Enemy Camp and Vibe).
+- Three mundane posts, for the honest "nothing here" response.
+
+**Opening Essio.** Hold a post for 480ms. The post shrinks slightly and glows while charging. Scrolling, drifting more than 10px or lifting early cancels it. The "···" button does the same thing for keyboard and VoiceOver users.
+
+After a hold, the click produced by lifting the finger must be ignored. Otherwise it lands on whatever has just appeared and closes Essio immediately.
+
+**The drawer.** The feed becomes a drawer with rounded bottom corners, and the Essio space shows underneath.
+- Its height is **fixed in every view**: tabs, author line and five lines of the post (`--peek`).
+- The held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
+- The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
 
 ---
 
-## 6. Feature: Go to the Enemy Camp (the centerpiece)
+## 5. Feature: Vibe
+A quick "battle forecast" of the post's comment section.
+
+- Reads the precomputed breakdown from mock data, e.g. `{ shade: 68, serious: 20, bots: 12 }`.
+- Three stone pillars rise, each topped by its prop: sunglasses, speech bubbles, robot. **Pillar height is proportional to the real percentage**, so the picture never exaggerates.
+- Tapping a pillar filters the replies listed below; tapping it again shows them all.
+
+For a post without data, Vibe and Enemy Camp both return the honest response: a sleeping cat, a white flag, "All clear", and the post's own `nothingHere` line.
+
+---
+
+## 6. Feature: Enemy Camp (the centerpiece)
 This is where the 3D budget goes.
 
-1. User taps "Go to the Enemy Camp" on a partisan post.
-2. **Cross-the-wall transition (3D):** a camera traversal through or over a wall into the opposing space. This should feel physical and a little theatrical. Make it the standout moment.
-3. **Rooms:** present a few doors/spatial volumes, each a mock emotion bucket:
-   - 🔥 melting down
-   - 🧠 making arguments
-   - 🤡 being funny
-   - 👹 personal attacks
-4. User pushes a door open. Inside is a list of **mock opposing-camp posts** authored to fit that bucket, shown as plain readable text (verbatim style, no summarization, no editorializing).
-5. User can back out and open a different door.
+1. The user taps **Enemy Camp** in the hub, and a short scan plays.
+2. **Break the wall (2.3s).** A brick wall rumbles, then bursts outward past the camera, which pushes through.
+3. **The camps.** The wall and the camps are **one continuous scene**, with no cut. Four camps stand in a ring around a campfire, two large in front and two smaller behind.
 
-The rooms are pre-sorted in the mock data by emotion/form, never by stance. Keep the door labels about *how* people are talking, not *what side* they are on.
+| Camp | Data key | Prop |
+|------|----------|------|
+| Meltdown | `meltingDown` | Angry bomb |
+| Arguments | `arguing` | Scales and an open book |
+| Clowning | `funny` | Clown |
+| Attacks | `attacking` | Skull and crossed swords |
+
+4. **Look around.** Swiping turns the ring, which settles on the nearest 45° step. The left and right arrow keys do the same.
+5. **Walk in.** Any camp can be tapped, including the ones behind. It turns to the front as the camera moves in, then its room opens. A swipe must never count as a tap.
+6. **Inside** is a list of mock opposing-camp posts in plain text, verbatim, with no summary and no editorializing.
+7. **Coming back** places the user in front of the camp they just left.
+
+Presentation rules:
+- Camps are grey stone until visited or facing front, then they light up in colour. Visited camps stay lit until Essio is reopened.
+- **Names are objects in the scene**, fixed in front of each camp. They do not float, slide or bob, and anything in front of them covers them.
+- The subtitle appears only for the camp facing front, in the same small style as the swipe hint.
+- The swipe hint disappears for good once the user has turned the ring (until reload).
+
+The rooms are pre-sorted in the mock data by emotion and form, never by stance. Keep the names about *how* people are talking, not *what side* they are on.
 
 ---
 
 ## 7. 3D guidance
-- Spend effort on (a) the wall traversal and (b) the room doors. Everything else can be simple.
-- Tweet text inside rooms = plain HTML/CSS, not 3D (must stay legible).
-- Keep it performant even though this is desktop-first: clean up scenes on exit so repeated cross-overs do not leak memory. This habit matters when the demo later moves to a phone.
-- Include a basic reduced-motion fallback for the traversal.
+
+**Look.** Rounded, matte, clay-like game props on cobbled plinths, with the name embossed on the front edge. Each prop uses four materials: light, mid, dark and one accent colour. Everything is modelled in code; there are no model files or textures to load.
+
+**One renderer.** iOS Safari limits how many WebGL contexts can be live at once. A single hidden renderer therefore draws every scene and copies each result into an ordinary 2D canvas. Those canvases can be clipped, skewed and scrolled like any other element. This is why the demo uses three.js directly instead of react-three-fiber.
+
+**Performance.**
+- The frame loop is capped at about 40fps and pixel density at 2x.
+- Off-screen canvases are not drawn, and the loop stops when nothing is mounted.
+- Scenes release their geometry, materials and textures on exit, so repeated visits do not leak memory.
+- Shaders are compiled shortly after load, so the first reveal does not stutter.
+
+**Text.** Posts are always HTML, never 3D, so they stay legible. Only the camp names and subtitles live in the scene, and each camp also has a real button with an accessible label.
+
+**Reduced motion.** When the system asks for less motion, the wall is skipped and props hold still.
 
 ---
 
-## 8. Mock data shape (suggested)
+## 8. Mock data shape
+Types are in `app/src/types.ts`.
+
 ```json
 {
   "posts": [
     {
       "id": "p1",
       "type": "partisan",
-      "author": { "handle": "@example", "name": "Example", "avatar": "..." },
+      "author": { "handle": "@example", "name": "Example", "avatarColor": "#1d9bf0", "avatar": "https://…", "verified": true },
+      "time": "2h",
       "text": "…the post body…",
-      "stats": { "replies": 1200, "reposts": 340, "likes": 5600 },
+      "stats": { "replies": 1200, "reposts": 340, "likes": 5600, "views": 2400000 },
       "vibe": { "shade": 68, "serious": 20, "bots": 12 },
+      "replies": [
+        { "handle": "@reply", "name": "Reply", "avatarColor": "#7856ff", "avatar": "https://…", "time": "1h", "likes": 412, "text": "…", "category": "shade" }
+      ],
       "enemyCamp": {
-        "meltingDown": ["mock post", "mock post"],
-        "arguing":     ["mock post", "mock post"],
-        "funny":       ["mock post"],
-        "attacking":   ["mock post"]
+        "meltingDown": [{ "handle": "@other", "name": "Other", "avatar": "https://…", "text": "…" }],
+        "arguing": [],
+        "funny": [],
+        "attacking": []
       }
     },
     {
-      "id": "p2",
+      "id": "p3",
       "type": "mundane",
-      "author": { "...": "..." },
-      "text": "my cat just knocked over a plant lol",
       "vibe": null,
       "enemyCamp": null,
-      "nothingHere": "Just a cat photo. Even the enemy camp thinks it's cute. No battlefield here."
+      "nothingHere": "This is just a cat being a cat. No battlefield here."
     }
   ]
 }
 ```
+The second post is shortened to the fields that differ.
+
+- `type` is `partisan`, `lively` or `mundane`.
+- The three `vibe` values are percentages and must add up to 100.
+- A reply's `category` is `shade`, `serious` or `bots`, and drives the pillar filter.
+- `vibe: null` or `enemyCamp: null` leads to the "nothing here" response, which shows `nothingHere`.
 
 ---
 
 ## 9. Deferred to after the demo (do NOT build now)
 For context only, so the demo is structured to grow into these later:
-- Native iOS app via Capacitor/WebView with an in-app X browser.
-- Reading the real current post and its replies from the X DOM in the user's own session.
+- Native iOS app: wrap this same code with Capacitor. Building it needs a Mac with Xcode. Haptic feedback on the hold also waits for this, because iPhone browsers do not support vibration.
+- An in-app X browser that reads the real current post and its replies from the X DOM in the user's own session.
 - Finding the real opposing camp via quote-tweet harvesting (people quote-tweet to dunk, so quote-tweets are disproportionately the opposing voices; this is the planned low-bias, low-cost source).
 - A backend that batches scraped text to an LLM for live emotion classification, with caching by tweet ID.
 - The real-world risks that come with all of the above (X ToS, anti-automation rate limits, App Store review, DOM fragility).
 
-None of these are needed to prove the concept. Build Section 2 first.
+None of these are needed to prove the concept.
 
 ---
 
-## 10. Build order
-1. Mock X feed that scrolls and looks plausible.
-2. Essio trigger + the overlay shell (passive: appears only on tap).
-3. Vibe Detection view from mock data (the simpler feature first, to wire the data flow).
-4. Cross-the-wall 3D transition.
-5. Rooms with mock opposing-camp content.
-6. The mundane-post "nothing here" honesty response.
+## 10. Status and known limits
+
+Everything in Sections 4 to 8 is built. It has been tested with simulated touch and mouse input in headless Edge, at widths from 320 to 430px and in the desktop frame.
+
+Open items:
+- **Not yet tried on a real iPhone.** Gesture feel and 3D frame rate need checking there.
+- The test scripts used so far are not in the repository.
+- Posts longer than five lines are cut off in the drawer; tapping the drawer returns to the feed to read the rest.
+- The names of the two rear camps are partly covered in the opening view, until the user swipes.
+- At 320px wide, the tops of the rear camps slightly overlap the ESSIO wordmark.
