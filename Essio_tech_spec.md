@@ -81,7 +81,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 **Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
 **Feed.** A scrollable timeline that follows the current X iPhone app (checked December 2026): black background, logo row, topic tabs, Grok, bookmark and share icons, a floating glass tab bar and a compose button. The bars around the timeline are scenery (`feed/XChrome.tsx`) and do nothing when tapped. The mock set covers two behaviours:
-- Seven partisan posts on US political and social issues, each with full Enemy Camp and Vibe: AI and NVIDIA, voter ID, ICE, trans athletes, guns, abortion, taxing billionaires. Four authors lean left and three lean right. The feed alternates between them, starting with an invented senator who wants to rein in AI. In that post, sarcasm and serious talk far outweigh agreement. Bot accounts are balanced too: one left-styled, one right-styled, the rest without politics.
+- Seven partisan posts on US political and social issues, each with full Enemy Camp and Vibe: AI and NVIDIA, voter ID, ICE, trans athletes, guns, abortion, taxing billionaires. Three authors lean left and four lean right. The feed alternates between them, starting with an invented investor who quotes an invented senator's call to rein in AI and disagrees with it. In that post, agreement and serious talk far outweigh sarcasm. Bot accounts are balanced too: one left-styled, one right-styled, the rest without politics.
 - One mundane post, whose Enemy Camp gives the honest "nothing here" response. Its Vibe forecast still shows its replies.
 
 All political accounts and quotes are invented. Their handles are 16 characters or longer, over X's limit of 15, so they cannot match a real account. No real politician is named.
@@ -195,6 +195,7 @@ Types are in `app/src/types.ts`.
 The second post is shortened to the fields that differ.
 
 - `type` is `partisan`, `lively` or `mundane`.
+- `quote` is optional and makes the post a quote repost: `{ author, time, text }` of the quoted post, shown in a bordered card under the text. Vibe and Enemy Camp answer the outer post.
 - `shade`, `serious` and `agree` are percentages and must add up to 100, counted without suspected bots. `bots` is separate: its share of all replies.
 - A reply's `category` is `shade`, `serious` or `agree`, and drives the pillar filter. `bots` keeps a reply in the feed thread but out of Vibe.
 - `vibe: null` or `enemyCamp: null` leads to the "nothing here" response, which shows `nothingHere`.

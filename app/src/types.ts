@@ -31,12 +31,28 @@ export interface Reply {
   category?: VibeCategory | 'bots';
 }
 
+export interface Author {
+  handle: string;
+  name: string;
+  avatarColor: string;
+  avatar: string;
+  verified: boolean;
+}
+
+/** The post being commented on in a quote repost. */
+export interface Quote {
+  author: Author;
+  time: string;
+  text: string;
+}
+
 export interface Post {
   id: string;
   type: 'partisan' | 'lively' | 'mundane';
-  author: { handle: string; name: string; avatarColor: string; avatar: string; verified: boolean };
+  author: Author;
   time: string;
   text: string;
+  quote?: Quote;
   stats: { replies: number; reposts: number; likes: number; views: number };
   vibe: Vibe | null;
   replies: Reply[];

@@ -3,6 +3,7 @@ import type { Post } from '../types';
 import { useEssio } from '../store';
 import { Avatar } from './Avatar';
 import { PostRow } from './PostRow';
+import { QuoteCard } from './QuoteCard';
 import { formatCount } from './format';
 import { useLongPress } from './useLongPress';
 import { ReplyIcon, RepostIcon, LikeIcon, ViewsIcon, BookmarkIcon, ShareIcon, VerifiedIcon, GrokIcon, DotsIcon } from './icons';
@@ -33,6 +34,7 @@ export function PostCard({ post }: { post: Post }) {
           </button>
         </div>
         <p className="post-text">{post.text}</p>
+        {post.quote && <QuoteCard quote={post.quote} />}
         <div className="post-actions">
           <button className="act" onClick={() => setExpanded(!expanded)} aria-expanded={expanded} aria-label="Show replies">
             <ReplyIcon /> {formatCount(post.stats.replies)}

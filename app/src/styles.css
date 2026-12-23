@@ -150,6 +150,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .post-grok svg { width: 18px; height: 18px; }
 .post-dots { margin: -10px -10px -10px 0; padding: 12px; color: var(--dim); line-height: 0; }
 .post-text { margin-top: 1px; overflow-wrap: anywhere; }
+.quote { margin-top: 10px; padding: 10px 12px 11px; border: 1px solid var(--line); border-radius: 16px; }
+.quote .post-text { margin-top: 3px; }
+.quote-avatar { width: 20px; height: 20px; font-size: 8px; }
 .post-actions { display: flex; justify-content: space-between; margin-top: 4px; color: var(--dim); font-size: 13px; }
 .act { display: inline-flex; align-items: center; gap: 4px; padding: 8px 0; }
 .act svg { width: 17px; height: 17px; }

@@ -4,330 +4,175 @@
       "id": "p8",
       "type": "partisan",
       "author": {
-        "handle": "@sen_ruth_calloway_",
-        "name": "Sen. Ruth Calloway",
-        "avatarColor": "#1d9bf0",
+        "handle": "@preston_hale_invests",
+        "name": "Preston Hale",
+        "avatarColor": "#00ba7c",
         "verified": true,
-        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=sen_ruth_calloway_&backgroundColor=ffd5dc&hair=variant43&glasses=variant08&glassesProbability=100&body=variant17&beardProbability=0&gestureProbability=0"
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=preston_hale_invests&backgroundColor=b6e3f4&hair=variant35&glassesProbability=0&body=variant16&beardProbability=0&gestureProbability=0"
       },
-      "time": "1h",
-      "text": "NVIDIA sells most of the chips behind AI. Its investors get richer while your power bill climbs and your job is on the line. Break its grip, freeze new giant data centers and make Big Tech pay. Enough.",
+      "time": "38m",
+      "text": "Exactly backwards. NVIDIA won by building better chips. Freeze data centers here and China builds them instead. Want lower bills? Build more power.",
+      "quote": {
+        "author": {
+          "handle": "@sen_ruth_calloway_",
+          "name": "Sen. Ruth Calloway",
+          "avatarColor": "#1d9bf0",
+          "verified": true,
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=sen_ruth_calloway_&backgroundColor=ffd5dc&hair=variant43&glasses=variant08&glassesProbability=100&body=variant17&beardProbability=0&gestureProbability=0"
+        },
+        "time": "1h",
+        "text": "NVIDIA sells most of the chips behind AI. Its investors get richer while your power bill climbs and your job is on the line. Break its grip, freeze new giant data centers and make Big Tech pay. Enough."
+      },
       "stats": {
-        "replies": 24600,
-        "reposts": 3100,
-        "likes": 9800,
-        "views": 9400000
+        "replies": 3900,
+        "reposts": 8200,
+        "likes": 71000,
+        "views": 8100000
       },
       "vibe": {
-        "summary": "Jokes and hard questions are swamping the few people who agree with her.",
-        "shade": 54,
-        "serious": 39,
-        "agree": 7,
-        "bots": 16
+        "summary": "Strong support, with a real discussion about who should pay for the new power.",
+        "shade": 11,
+        "serious": 42,
+        "agree": 47,
+        "bots": 14
       },
       "replies": [
         {
-          "handle": "@devon_ships_on_friday",
-          "name": "Devon",
+          "handle": "@omar_runs_a_foundry",
+          "name": "Omar",
           "avatarColor": "#7856ff",
-          "time": "58m",
-          "likes": 7210,
-          "text": "can't wait for this to be enforced by a committee that prints its emails",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=devon_ships_on_friday&backgroundColor=c0aede",
-          "category": "shade"
+          "time": "36m",
+          "likes": 5210,
+          "text": "Thank you. We should be asking how to build faster, not who to punish for building.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=omar_runs_a_foundry&backgroundColor=c0aede",
+          "category": "agree"
         },
         {
           "handle": "@anita_grid_engineer_",
           "name": "Anita",
           "avatarColor": "#1d9bf0",
-          "time": "54m",
+          "time": "34m",
           "likes": 4380,
-          "text": "Grid engineer here. Data centers used about 4.4% of US electricity in 2023. That's growing fast, but old wires and storm repairs are on your bill too. A freeze doesn't fix those.",
+          "text": "Grid engineer here. Data centers used about 4.4% of US electricity in 2023 and that's growing fast. More supply is the answer, but new plants and lines take years. We're already late.",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=anita_grid_engineer_&backgroundColor=d1d4f9",
           "category": "serious"
         },
         {
-          "handle": "@curtis_reads_the_replies",
-          "name": "Curtis",
+          "handle": "@joanne_two_kids_in_stem",
+          "name": "Joanne",
           "avatarColor": "#f4512c",
-          "time": "51m",
-          "likes": 6150,
-          "text": "posted from a phone, sorted by an algorithm, spellchecked by AI. powerful stuff",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=curtis_reads_the_replies&backgroundColor=b6e3f4",
-          "category": "shade"
+          "time": "31m",
+          "likes": 3940,
+          "text": "This. My kids are studying for these jobs. I want the jobs to be here when they graduate.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=joanne_two_kids_in_stem&backgroundColor=b6e3f4",
+          "category": "agree"
+        },
+        {
+          "handle": "@paula_union_electrician",
+          "name": "Paula",
+          "avatarColor": "#00ba7c",
+          "time": "27m",
+          "likes": 3470,
+          "text": "Union electrician. Data centers are the best work my local has had in years. Build them, and have the companies pay for the power lines they need. Both can happen.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=paula_union_electrician&backgroundColor=ffdfbf",
+          "category": "serious"
         },
         {
           "handle": "@mei_builds_small_models",
           "name": "Mei",
-          "avatarColor": "#00ba7c",
-          "time": "47m",
-          "likes": 3920,
-          "text": "I run a four-person startup. Rules this heavy are easy for the giants to pay for and impossible for me. How does that loosen anyone's grip?",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mei_builds_small_models&backgroundColor=ffdfbf",
+          "avatarColor": "#f91880",
+          "time": "24m",
+          "likes": 2920,
+          "text": "I run a four-person startup. I agree on the freeze, but I'd still like more than one place to buy chips. Competition is what keeps the leader honest.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mei_builds_small_models&backgroundColor=ffd5dc",
           "category": "serious"
         },
         {
           "handle": "@gary_owns_one_share",
           "name": "Gary",
-          "avatarColor": "#f91880",
-          "time": "43m",
-          "likes": 5480,
-          "text": "as the owner of exactly one share of NVIDIA, I'd like to apologize to the working class",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gary_owns_one_share&backgroundColor=ffd5dc",
-          "category": "shade"
-        },
-        {
-          "handle": "@paula_union_electrician",
-          "name": "Paula",
           "avatarColor": "#ffad1f",
-          "time": "36m",
-          "likes": 2870,
-          "text": "Union electrician. Data centers are the best work my local has had in years. Make them pay for their own power, sure. But a freeze lays off my crew.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=paula_union_electrician&backgroundColor=c0aede",
-          "category": "serious"
+          "time": "19m",
+          "likes": 2480,
+          "text": "as the owner of exactly one share of NVIDIA, I have never felt so defended",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gary_owns_one_share&backgroundColor=c0aede",
+          "category": "shade"
         },
         {
           "handle": "@ai_profits_daily_40718",
           "name": "AI Profits Daily",
           "avatarColor": "#7856ff",
-          "time": "29m",
+          "time": "15m",
           "likes": 5,
           "text": "This AI bot made me $12,000 in ONE week 🚀🚀 DM “CHIP” to start",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ai_profits_daily_40718&backgroundColor=d1d4f9",
           "category": "bots"
         },
         {
-          "handle": "@lorraine_pays_the_bills",
-          "name": "Lorraine",
+          "handle": "@russ_from_west_texas",
+          "name": "Russ",
           "avatarColor": "#1d9bf0",
-          "time": "22m",
-          "likes": 310,
-          "text": "She's right. My electric bill is up again and nobody asked my town if we wanted that thing.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lorraine_pays_the_bills&backgroundColor=b6e3f4",
+          "time": "11m",
+          "likes": 1860,
+          "text": "Exactly right. We've got land, sun, wind and gas out here. Send them our way.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=russ_from_west_texas&backgroundColor=b6e3f4",
           "category": "agree"
         }
       ],
       "enemyCamp": {
         "meltingDown": [
           {
-            "handle": "@brock_all_in_on_chips",
-            "name": "Brock",
-            "text": "FREEZE data centers?? FREEZE them?? We are in a RACE. You don't win a race by SITTING DOWN. I am yelling in my CAR right now",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=brock_all_in_on_chips&backgroundColor=ffdfbf"
+            "handle": "@denise_next_to_the_site",
+            "name": "Denise",
+            "text": "I can HEAR the data center from my BEDROOM. it HUMS. ALL NIGHT. come sleep at MY house, Preston, and then tell me to BUILD MORE",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=denise_next_to_the_site&backgroundColor=ffdfbf"
           },
           {
-            "handle": "@tina_retires_in_2031",
-            "name": "Tina",
-            "text": "that “investor” is ME. I'm a SCHOOL NURSE. it's in my RETIREMENT FUND. stop talking about me like I own a YACHT",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=tina_retires_in_2031&backgroundColor=ffd5dc"
+            "handle": "@kai_drew_for_a_living",
+            "name": "Kai",
+            "text": "they trained it on MY drawings and then my clients LEFT. and I'm supposed to CHEER because a chip company had a GOOD QUARTER???",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=kai_drew_for_a_living&backgroundColor=ffd5dc"
           }
         ],
         "arguing": [
           {
-            "handle": "@raj_mehta_chip_policy",
-            "name": "Raj Mehta",
-            "text": "Big isn't the same as illegal. Google and Amazon design their own AI chips, and AMD sells them too. If NVIDIA is blocking rivals, prove it in court. Don't punish a company because customers keep picking it.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=raj_mehta_chip_policy&backgroundColor=c0aede"
+            "handle": "@lena_ortiz_energy_desk",
+            "name": "Lena Ortiz",
+            "text": "Berkeley Lab put data centers at 4.4% of US electricity in 2023, and 6.7% to 12% by 2028. “Build more power” takes years and somebody pays for it up front. Without new rules, that's households.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lena_ortiz_energy_desk&backgroundColor=c0aede"
           },
           {
-            "handle": "@walter_dunn_energy_desk",
-            "name": "Walter Dunn",
-            "text": "Berkeley Lab put data centers at 4.4% of US electricity in 2023, and 6.7% to 12% by 2028. That's a case for building more power plants. Freeze it here and the same servers go up in another country, along with the jobs.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=walter_dunn_energy_desk&backgroundColor=d1d4f9"
+            "handle": "@theo_marsh_antitrust",
+            "name": "Theo Marsh",
+            "text": "Winning with better chips is fine. But NVIDIA also owns stakes in companies that buy its chips. When the seller helps fund the buyers, it's fair for regulators to ask how much of the demand is real.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=theo_marsh_antitrust&backgroundColor=d1d4f9"
           }
         ],
         "funny": [
           {
-            "handle": "@skip_still_uses_a_fax",
-            "name": "Skip",
-            "text": "finally, a senator brave enough to stand up to my graphics card",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=skip_still_uses_a_fax&backgroundColor=b6e3f4"
+            "handle": "@bev_unplugs_everything",
+            "name": "Bev",
+            "text": "my power bill went up so a chatbot could tell a guy his startup idea is brilliant",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=bev_unplugs_everything&backgroundColor=b6e3f4"
           },
           {
-            "handle": "@noreen_vs_the_printer",
-            "name": "Noreen",
-            "text": "AI can't take my job. it would have to find the shared drive first",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=noreen_vs_the_printer&backgroundColor=ffdfbf"
+            "handle": "@norm_and_his_toaster",
+            "name": "Norm",
+            "text": "can't wait to compete with China to see who can make the most pictures of a cat in a suit",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=norm_and_his_toaster&backgroundColor=ffdfbf"
           }
         ],
         "attacking": [
           {
-            "handle": "@vince_tells_it_raw",
-            "name": "Vince",
-            "text": "You couldn't name one thing a chip does, Ruth. You heard “big company” and started typing.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vince_tells_it_raw&backgroundColor=ffd5dc"
+            "handle": "@gwen_is_not_impressed",
+            "name": "Gwen",
+            "text": "Man who owns the stock says the stock is good for America. Groundbreaking work, Preston.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gwen_is_not_impressed&backgroundColor=ffd5dc"
           },
           {
-            "handle": "@heidi_has_zero_patience",
-            "name": "Heidi",
-            "text": "Thirty years in government and the only thing you've ever built is a press release. Sit down.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=heidi_has_zero_patience&backgroundColor=c0aede"
-          }
-        ]
-      }
-    },
-    {
-      "id": "p2",
-      "type": "partisan",
-      "author": {
-        "handle": "@cole_barrett_live",
-        "name": "Cole Barrett",
-        "avatarColor": "#f4512c",
-        "verified": true,
-        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=cole_barrett_live&backgroundColor=b6e3f4"
-      },
-      "time": "3h",
-      "text": "You need ID to buy beer, board a plane and pick up a package. But ask for one to vote and suddenly it's Jim Crow. Voter ID in all 50 states. If that scares you, ask yourself why.",
-      "stats": {
-        "replies": 11930,
-        "reposts": 9480,
-        "likes": 68400,
-        "views": 7900000
-      },
-      "vibe": {
-        "summary": "Mostly jokes about where you already need ID, plus a few people asking how to make it fair.",
-        "shade": 47,
-        "serious": 18,
-        "agree": 35,
-        "bots": 17
-      },
-      "replies": [
-        {
-          "handle": "@deb_says_good_morning",
-          "name": "Deb",
-          "avatarColor": "#f91880",
-          "time": "3h",
-          "likes": 4120,
-          "text": "they checked my ID to buy cough syrup last week. COUGH SYRUP",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=deb_says_good_morning&backgroundColor=ffd5dc",
-          "category": "shade"
-        },
-        {
-          "handle": "@marlene_votes_at_7am",
-          "name": "Marlene",
-          "avatarColor": "#00ba7c",
-          "time": "2h",
-          "likes": 3340,
-          "text": "Exactly this. Every state. No exceptions. I don't know why it's even a debate.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=marlene_votes_at_7am&backgroundColor=ffd5dc",
-          "category": "agree"
-        },
-        {
-          "handle": "@wes_nolan_poll_worker",
-          "name": "Wes Nolan",
-          "avatarColor": "#71767b",
-          "time": "2h",
-          "likes": 1533,
-          "text": "Poll worker for 12 years. I support ID, but make it free and send a van to the rural counties. Otherwise you hand the other side their best argument.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=wes_nolan_poll_worker&backgroundColor=c0aede",
-          "category": "serious"
-        },
-        {
-          "handle": "@big_al_of_the_garage",
-          "name": "Big Al",
-          "avatarColor": "#1d9bf0",
-          "time": "2h",
-          "likes": 2890,
-          "text": "can't get into Costco without a photo card but sure, pick the president on the honor system",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=big_al_of_the_garage&backgroundColor=d1d4f9",
-          "category": "shade"
-        },
-        {
-          "handle": "@dutch_from_kenosha",
-          "name": "Dutch",
-          "avatarColor": "#7856ff",
-          "time": "55m",
-          "likes": 1410,
-          "text": "100%. I show mine every time and it takes four seconds.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dutch_from_kenosha&backgroundColor=b6e3f4",
-          "category": "agree"
-        },
-        {
-          "handle": "@patriot_voice_88213",
-          "name": "Patriot Voice",
-          "avatarColor": "#7856ff",
-          "time": "1h",
-          "likes": 9,
-          "text": "SO TRUE!! SO TRUE!! SO TRUE!! Join the movement, link in bio 🇺🇸",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=patriot_voice_88213&backgroundColor=ffdfbf",
-          "category": "bots"
-        },
-        {
-          "handle": "@renee_reads_the_bill",
-          "name": "Renee",
-          "avatarColor": "#00ba7c",
-          "time": "49m",
-          "likes": 760,
-          "text": "Gallup has photo ID polling around 80%+. This is one of the least divided “divisive” issues in the country.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=renee_reads_the_bill&backgroundColor=b6e3f4",
-          "category": "serious"
-        },
-        {
-          "handle": "@kyle_with_the_boat",
-          "name": "Kyle",
-          "avatarColor": "#f4512c",
-          "time": "31m",
-          "likes": 1204,
-          "text": "the replies telling on themselves right on schedule 🍿",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=kyle_with_the_boat&backgroundColor=ffd5dc",
-          "category": "shade"
-        }
-      ],
-      "enemyCamp": {
-        "meltingDown": [
-          {
-            "handle": "@monique_t_votes_early",
-            "name": "Monique T.",
-            "text": "BEER IS NOT A CONSTITUTIONAL RIGHT. PLANES ARE NOT A CONSTITUTIONAL RIGHT. HOW do we have to explain this EVERY SINGLE YEAR I am going to scream",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=monique_t_votes_early&backgroundColor=c0aede"
-          },
-          {
-            "handle": "@ellie_is_losing_it_",
-            "name": "Ellie",
-            "text": "my grandma was born at home, has no birth certificate and has voted since 1964. now SHE'S the threat to democracy??? GRANDMA???",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ellie_is_losing_it_&backgroundColor=d1d4f9"
-          }
-        ],
-        "arguing": [
-          {
-            "handle": "@prof_lin_election_law",
-            "name": "Prof. Lin",
-            "text": "One well-known study found 31 credible cases of in-person impersonation in over a billion ballots cast from 2000 to 2014. ID at the polls only stops that one kind of fraud. So weigh it: how many eligible voters is it OK to turn away to stop 31?",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=prof_lin_election_law&backgroundColor=ffdfbf"
-          },
-          {
-            "handle": "@darnell_p_houston_tx",
-            "name": "Darnell P.",
-            "text": "Texas's 2011 law accepted a concealed handgun license but not a state university student ID. If it's only about proving who you are, explain that choice to me.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=darnell_p_houston_tx&backgroundColor=b6e3f4"
-          }
-        ],
-        "funny": [
-          {
-            "handle": "@gus_has_seven_cats",
-            "name": "Gus",
-            "text": "you need ID to buy beer and I've been buying beer with a library card and confidence since 1998",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gus_has_seven_cats&backgroundColor=ffd5dc"
-          },
-          {
-            "handle": "@tilda_makes_bad_jokes",
-            "name": "Tilda",
-            "text": "my license photo is why I vote by mail. nobody at that church needs to see it",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=tilda_makes_bad_jokes&backgroundColor=c0aede"
-          }
-        ],
-        "attacking": [
-          {
-            "handle": "@sam_q_has_no_filter",
-            "name": "Sam Q.",
-            "text": "Cole has “live” in his handle and hasn't had a live thought since 2009.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=sam_q_has_no_filter&backgroundColor=d1d4f9"
-          },
-          {
-            "handle": "@vee_from_the_northside",
-            "name": "Vee",
-            "text": "You're not worried about fraud. You're worried about losing. Say it with your chest, coward.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vee_from_the_northside&backgroundColor=ffdfbf"
+            "handle": "@dex_reads_your_filings",
+            "name": "Dex",
+            "text": "You'd pave over a playground if someone told you it lowered latency. You're not a visionary. You're a salesman.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dex_reads_your_filings&backgroundColor=c0aede"
           }
         ]
       }
@@ -499,167 +344,167 @@
       }
     },
     {
-      "id": "p4",
+      "id": "p2",
       "type": "partisan",
       "author": {
-        "handle": "@megan_foss_runs_fast",
-        "name": "Megan Foss",
+        "handle": "@cole_barrett_live",
+        "name": "Cole Barrett",
         "avatarColor": "#f4512c",
         "verified": true,
-        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=megan_foss_runs_fast&backgroundColor=ffd5dc"
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=cole_barrett_live&backgroundColor=b6e3f4"
       },
-      "time": "6h",
-      "text": "My daughter trained eight years for that podium and lost her spot to someone who went through male puberty. Saying that's unfair isn't hate. Women's sports are for women. Period.",
+      "time": "3h",
+      "text": "You need ID to buy beer, board a plane and pick up a package. But ask for one to vote and suddenly it's Jim Crow. Voter ID in all 50 states. If that scares you, ask yourself why.",
       "stats": {
-        "replies": 16840,
-        "reposts": 12900,
-        "likes": 97300,
-        "views": 13800000
+        "replies": 11930,
+        "reposts": 9480,
+        "likes": 68400,
+        "views": 7900000
       },
       "vibe": {
-        "summary": "Fired up and sarcastic, with a few asking whether kids' leagues need the same rule.",
-        "shade": 43,
-        "serious": 22,
+        "summary": "Mostly jokes about where you already need ID, plus a few people asking how to make it fair.",
+        "shade": 47,
+        "serious": 18,
         "agree": 35,
-        "bots": 14
+        "bots": 17
       },
       "replies": [
         {
-          "handle": "@laurie_track_mom_of_3",
-          "name": "Laurie",
+          "handle": "@deb_says_good_morning",
+          "name": "Deb",
           "avatarColor": "#f91880",
-          "time": "6h",
-          "likes": 4410,
-          "text": "we fought for Title IX just to be told to be good sports about it. cool cool cool",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=laurie_track_mom_of_3&backgroundColor=ffd5dc",
+          "time": "3h",
+          "likes": 4120,
+          "text": "they checked my ID to buy cough syrup last week. COUGH SYRUP",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=deb_says_good_morning&backgroundColor=ffd5dc",
           "category": "shade"
         },
         {
-          "handle": "@trish_former_swimmer",
-          "name": "Trish",
+          "handle": "@marlene_votes_at_7am",
+          "name": "Marlene",
           "avatarColor": "#00ba7c",
-          "time": "5h",
-          "likes": 3680,
-          "text": "Thank you for saying this out loud. My daughter's team feels the same and they're scared to.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=trish_former_swimmer&backgroundColor=ffd5dc",
+          "time": "2h",
+          "likes": 3340,
+          "text": "Exactly this. Every state. No exceptions. I don't know why it's even a debate.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=marlene_votes_at_7am&backgroundColor=ffd5dc",
           "category": "agree"
         },
         {
-          "handle": "@coach_imani_sprints_",
-          "name": "Coach Imani",
+          "handle": "@wes_nolan_poll_worker",
+          "name": "Wes Nolan",
           "avatarColor": "#71767b",
-          "time": "5h",
-          "likes": 2260,
-          "text": "Coached girls' track for 20 years. The gap after puberty is real and every coach knows it. You can say so and still be decent to every kid on the field.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=coach_imani_sprints_&backgroundColor=c0aede",
+          "time": "2h",
+          "likes": 1533,
+          "text": "Poll worker for 12 years. I support ID, but make it free and send a van to the rural counties. Otherwise you hand the other side their best argument.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=wes_nolan_poll_worker&backgroundColor=c0aede",
           "category": "serious"
         },
         {
-          "handle": "@brent_from_section_c",
-          "name": "Brent",
+          "handle": "@big_al_of_the_garage",
+          "name": "Big Al",
           "avatarColor": "#1d9bf0",
-          "time": "4h",
-          "likes": 1980,
-          "text": "“trust the science” crowd suddenly very quiet about testosterone",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=brent_from_section_c&backgroundColor=d1d4f9",
+          "time": "2h",
+          "likes": 2890,
+          "text": "can't get into Costco without a photo card but sure, pick the president on the honor system",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=big_al_of_the_garage&backgroundColor=d1d4f9",
           "category": "shade"
         },
         {
-          "handle": "@vern_in_the_bleachers",
-          "name": "Vern",
+          "handle": "@dutch_from_kenosha",
+          "name": "Dutch",
           "avatarColor": "#7856ff",
-          "time": "3h",
-          "likes": 1290,
-          "text": "Agreed. It's about fairness and it always was. Your girl earned that spot.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vern_in_the_bleachers&backgroundColor=b6e3f4",
+          "time": "55m",
+          "likes": 1410,
+          "text": "100%. I show mine every time and it takes four seconds.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dutch_from_kenosha&backgroundColor=b6e3f4",
           "category": "agree"
         },
         {
-          "handle": "@daily_sports_alerts_hq",
-          "name": "Daily Sports Alerts",
+          "handle": "@patriot_voice_88213",
+          "name": "Patriot Voice",
           "avatarColor": "#7856ff",
-          "time": "3h",
-          "likes": 11,
-          "text": "You won't BELIEVE what happened next 😱 Watch full clip before it is deleted ➡️",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=daily_sports_alerts_hq&backgroundColor=ffdfbf",
+          "time": "1h",
+          "likes": 9,
+          "text": "SO TRUE!! SO TRUE!! SO TRUE!! Join the movement, link in bio 🇺🇸",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=patriot_voice_88213&backgroundColor=ffdfbf",
           "category": "bots"
         },
         {
-          "handle": "@hollis_thinks_out_loud",
-          "name": "Hollis",
+          "handle": "@renee_reads_the_bill",
+          "name": "Renee",
           "avatarColor": "#00ba7c",
-          "time": "2h",
-          "likes": 870,
-          "text": "I agree at the elite level. For 9-year-olds playing rec soccer I really don't. We should stop arguing as if those are the same question.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hollis_thinks_out_loud&backgroundColor=b6e3f4",
+          "time": "49m",
+          "likes": 760,
+          "text": "Gallup has photo ID polling around 80%+. This is one of the least divided “divisive” issues in the country.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=renee_reads_the_bill&backgroundColor=b6e3f4",
           "category": "serious"
         },
         {
-          "handle": "@gina_said_what_she_said",
-          "name": "Gina",
+          "handle": "@kyle_with_the_boat",
+          "name": "Kyle",
           "avatarColor": "#f4512c",
-          "time": "1h",
-          "likes": 1105,
-          "text": "apparently “women” is a controversial word now. noted",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gina_said_what_she_said&backgroundColor=ffd5dc",
+          "time": "31m",
+          "likes": 1204,
+          "text": "the replies telling on themselves right on schedule 🍿",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=kyle_with_the_boat&backgroundColor=ffd5dc",
           "category": "shade"
         }
       ],
       "enemyCamp": {
         "meltingDown": [
           {
-            "handle": "@robin_is_done_today_",
-            "name": "Robin",
-            "text": "there are kids who just want to PLAY SOFTBALL WITH THEIR FRIENDS and grown adults are writing LAWS about them. LAWS. I'm shaking. leave these kids ALONE",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=robin_is_done_today_&backgroundColor=c0aede"
+            "handle": "@monique_t_votes_early",
+            "name": "Monique T.",
+            "text": "BEER IS NOT A CONSTITUTIONAL RIGHT. PLANES ARE NOT A CONSTITUTIONAL RIGHT. HOW do we have to explain this EVERY SINGLE YEAR I am going to scream",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=monique_t_votes_early&backgroundColor=c0aede"
           },
           {
-            "handle": "@shay_all_caps_mostly",
-            "name": "Shay",
-            "text": "OH so NOW you care about women's sports?? WHERE were you when we had 40 people in the stands and a broken scoreboard??? WHERE",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=shay_all_caps_mostly&backgroundColor=d1d4f9"
+            "handle": "@ellie_is_losing_it_",
+            "name": "Ellie",
+            "text": "my grandma was born at home, has no birth certificate and has voted since 1964. now SHE'S the threat to democracy??? GRANDMA???",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ellie_is_losing_it_&backgroundColor=d1d4f9"
           }
         ],
         "arguing": [
           {
-            "handle": "@dr_osei_sports_med",
-            "name": "Dr. Osei",
-            "text": "In late 2024 the NCAA's president told the Senate he knew of fewer than 10 transgender athletes out of about 510,000. Whatever the right rule is for elite finals, blanket bans mostly land on kids nowhere near a podium.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dr_osei_sports_med&backgroundColor=ffdfbf"
+            "handle": "@prof_lin_election_law",
+            "name": "Prof. Lin",
+            "text": "One well-known study found 31 credible cases of in-person impersonation in over a billion ballots cast from 2000 to 2014. ID at the polls only stops that one kind of fraud. So weigh it: how many eligible voters is it OK to turn away to stop 31?",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=prof_lin_election_law&backgroundColor=ffdfbf"
           },
           {
-            "handle": "@quinn_a_policy_notes",
-            "name": "Quinn A.",
-            "text": "Ask how a ban gets enforced. Somebody has to decide which girls look suspicious enough to check. That already falls on tall girls and girls with short hair who aren't trans at all.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=quinn_a_policy_notes&backgroundColor=b6e3f4"
+            "handle": "@darnell_p_houston_tx",
+            "name": "Darnell P.",
+            "text": "Texas's 2011 law accepted a concealed handgun license but not a state university student ID. If it's only about proving who you are, explain that choice to me.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=darnell_p_houston_tx&backgroundColor=b6e3f4"
           }
         ],
         "funny": [
           {
-            "handle": "@pat_benched_since_1994",
-            "name": "Pat",
-            "text": "as someone who came last in every race in every category, I'd like to say nobody ever investigated me",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=pat_benched_since_1994&backgroundColor=ffd5dc"
+            "handle": "@gus_has_seven_cats",
+            "name": "Gus",
+            "text": "you need ID to buy beer and I've been buying beer with a library card and confidence since 1998",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gus_has_seven_cats&backgroundColor=ffd5dc"
           },
           {
-            "handle": "@moth_near_the_lamp_",
-            "name": "Moth",
-            "text": "congress can't pass a budget but they've got strong views on the 4x100 relay",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=moth_near_the_lamp_&backgroundColor=c0aede"
+            "handle": "@tilda_makes_bad_jokes",
+            "name": "Tilda",
+            "text": "my license photo is why I vote by mail. nobody at that church needs to see it",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=tilda_makes_bad_jokes&backgroundColor=c0aede"
           }
         ],
         "attacking": [
           {
-            "handle": "@lex_with_the_receipts",
-            "name": "Lex",
-            "text": "Your kid came fourth and you went national with it. That's a you problem, Megan.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lex_with_the_receipts&backgroundColor=d1d4f9"
+            "handle": "@sam_q_has_no_filter",
+            "name": "Sam Q.",
+            "text": "Cole has “live” in his handle and hasn't had a live thought since 2009.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=sam_q_has_no_filter&backgroundColor=d1d4f9"
           },
           {
-            "handle": "@toni_v_unfiltered_",
-            "name": "Toni V.",
-            "text": "Peak sideline parent. The ref hides from you, your daughter's teammates hide from you, and I would too.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=toni_v_unfiltered_&backgroundColor=ffdfbf"
+            "handle": "@vee_from_the_northside",
+            "name": "Vee",
+            "text": "You're not worried about fraud. You're worried about losing. Say it with your chest, coward.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vee_from_the_northside&backgroundColor=ffdfbf"
           }
         ]
       }
@@ -831,167 +676,167 @@
       }
     },
     {
-      "id": "p6",
+      "id": "p4",
       "type": "partisan",
       "author": {
-        "handle": "@hannah_boyd_for_life",
-        "name": "Hannah Boyd",
+        "handle": "@megan_foss_runs_fast",
+        "name": "Megan Foss",
         "avatarColor": "#f4512c",
         "verified": true,
-        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hannah_boyd_for_life&backgroundColor=ffdfbf"
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=megan_foss_runs_fast&backgroundColor=ffd5dc"
       },
-      "time": "11h",
-      "text": "I was the “crisis pregnancy.” My mom was 17, broke and told I'd ruin her life. I'm 31 now. A heartbeat isn't a clump of cells, and I won't apologize for saying every baby deserves the chance I got.",
+      "time": "6h",
+      "text": "My daughter trained eight years for that podium and lost her spot to someone who went through male puberty. Saying that's unfair isn't hate. Women's sports are for women. Period.",
       "stats": {
-        "replies": 21300,
-        "reposts": 14100,
-        "likes": 88900,
-        "views": 12100000
+        "replies": 16840,
+        "reposts": 12900,
+        "likes": 97300,
+        "views": 13800000
       },
       "vibe": {
-        "summary": "Warm and personal, with the serious replies focused on what mothers need.",
-        "shade": 29,
-        "serious": 33,
-        "agree": 38,
-        "bots": 15
+        "summary": "Fired up and sarcastic, with a few asking whether kids' leagues need the same rule.",
+        "shade": 43,
+        "serious": 22,
+        "agree": 35,
+        "bots": 14
       },
       "replies": [
         {
-          "handle": "@grace_m_foster_mama",
-          "name": "Grace M.",
+          "handle": "@laurie_track_mom_of_3",
+          "name": "Laurie",
           "avatarColor": "#f91880",
-          "time": "11h",
-          "likes": 3890,
-          "text": "Foster mom of six. If we say every baby matters, we have to show up at the diaper aisle too. Some of us do. More of us should.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=grace_m_foster_mama&backgroundColor=ffd5dc",
-          "category": "serious"
-        },
-        {
-          "handle": "@teresa_was_adopted_76",
-          "name": "Teresa",
-          "avatarColor": "#00ba7c",
-          "time": "10h",
-          "likes": 4260,
-          "text": "Adopted in 1976. My birth mother was 16. I think about her every single day. Thank you, Hannah.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=teresa_was_adopted_76&backgroundColor=ffd5dc",
-          "category": "agree"
-        },
-        {
-          "handle": "@caleb_sunday_school_",
-          "name": "Caleb",
-          "avatarColor": "#71767b",
-          "time": "10h",
-          "likes": 2140,
-          "text": "“follow the science” until the ultrasound turns on",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=caleb_sunday_school_&backgroundColor=c0aede",
-          "category": "shade"
-        },
-        {
-          "handle": "@ruthie_with_the_pies",
-          "name": "Ruthie",
-          "avatarColor": "#1d9bf0",
-          "time": "9h",
-          "likes": 1875,
-          "text": "funny how everyone who supports it has already been born",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ruthie_with_the_pies&backgroundColor=d1d4f9",
-          "category": "shade"
-        },
-        {
-          "handle": "@micah_and_the_girls",
-          "name": "Micah",
-          "avatarColor": "#7856ff",
           "time": "6h",
-          "likes": 1380,
-          "text": "Amen to this. So glad you're here.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=micah_and_the_girls&backgroundColor=b6e3f4",
-          "category": "agree"
+          "likes": 4410,
+          "text": "we fought for Title IX just to be told to be good sports about it. cool cool cool",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=laurie_track_mom_of_3&backgroundColor=ffd5dc",
+          "category": "shade"
         },
         {
-          "handle": "@dr_amy_voss_ob_gyn",
-          "name": "Dr. Amy Voss",
-          "avatarColor": "#7856ff",
-          "time": "7h",
-          "likes": 2960,
-          "text": "Pro-life OB here. The exceptions have to be written clearly enough that a doctor at 3am isn't calling a lawyer. We owe women that much.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dr_amy_voss_ob_gyn&backgroundColor=ffdfbf",
-          "category": "serious"
-        },
-        {
-          "handle": "@baby_deals_daily_77120",
-          "name": "Baby Deals Daily",
+          "handle": "@trish_former_swimmer",
+          "name": "Trish",
           "avatarColor": "#00ba7c",
           "time": "5h",
-          "likes": 8,
-          "text": "So precious 😍😍 FREE diapers for the first 500 moms! Link in bio",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=baby_deals_daily_77120&backgroundColor=b6e3f4",
+          "likes": 3680,
+          "text": "Thank you for saying this out loud. My daughter's team feels the same and they're scared to.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=trish_former_swimmer&backgroundColor=ffd5dc",
+          "category": "agree"
+        },
+        {
+          "handle": "@coach_imani_sprints_",
+          "name": "Coach Imani",
+          "avatarColor": "#71767b",
+          "time": "5h",
+          "likes": 2260,
+          "text": "Coached girls' track for 20 years. The gap after puberty is real and every coach knows it. You can say so and still be decent to every kid on the field.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=coach_imani_sprints_&backgroundColor=c0aede",
+          "category": "serious"
+        },
+        {
+          "handle": "@brent_from_section_c",
+          "name": "Brent",
+          "avatarColor": "#1d9bf0",
+          "time": "4h",
+          "likes": 1980,
+          "text": "“trust the science” crowd suddenly very quiet about testosterone",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=brent_from_section_c&backgroundColor=d1d4f9",
+          "category": "shade"
+        },
+        {
+          "handle": "@vern_in_the_bleachers",
+          "name": "Vern",
+          "avatarColor": "#7856ff",
+          "time": "3h",
+          "likes": 1290,
+          "text": "Agreed. It's about fairness and it always was. Your girl earned that spot.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vern_in_the_bleachers&backgroundColor=b6e3f4",
+          "category": "agree"
+        },
+        {
+          "handle": "@daily_sports_alerts_hq",
+          "name": "Daily Sports Alerts",
+          "avatarColor": "#7856ff",
+          "time": "3h",
+          "likes": 11,
+          "text": "You won't BELIEVE what happened next 😱 Watch full clip before it is deleted ➡️",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=daily_sports_alerts_hq&backgroundColor=ffdfbf",
           "category": "bots"
         },
         {
-          "handle": "@jed_from_down_the_road",
-          "name": "Jed",
+          "handle": "@hollis_thinks_out_loud",
+          "name": "Hollis",
+          "avatarColor": "#00ba7c",
+          "time": "2h",
+          "likes": 870,
+          "text": "I agree at the elite level. For 9-year-olds playing rec soccer I really don't. We should stop arguing as if those are the same question.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hollis_thinks_out_loud&backgroundColor=b6e3f4",
+          "category": "serious"
+        },
+        {
+          "handle": "@gina_said_what_she_said",
+          "name": "Gina",
           "avatarColor": "#f4512c",
-          "time": "3h",
-          "likes": 940,
-          "text": "told my mom about this thread and she said “you were a close call too”",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jed_from_down_the_road&backgroundColor=ffd5dc",
+          "time": "1h",
+          "likes": 1105,
+          "text": "apparently “women” is a controversial word now. noted",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gina_said_what_she_said&backgroundColor=ffd5dc",
           "category": "shade"
         }
       ],
       "enemyCamp": {
         "meltingDown": [
           {
-            "handle": "@carmen_will_not_calm_",
-            "name": "Carmen",
-            "text": "your mom had a CHOICE. she CHOSE. that is THE WHOLE POINT. you are standing on her choice to TAKE AWAY MINE and I am LOSING MY MIND",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=carmen_will_not_calm_&backgroundColor=c0aede"
+            "handle": "@robin_is_done_today_",
+            "name": "Robin",
+            "text": "there are kids who just want to PLAY SOFTBALL WITH THEIR FRIENDS and grown adults are writing LAWS about them. LAWS. I'm shaking. leave these kids ALONE",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=robin_is_done_today_&backgroundColor=c0aede"
           },
           {
-            "handle": "@beth_and_so_very_angry",
-            "name": "Beth",
-            "text": "I had a miscarriage and had to wait in a PARKING LOT until I was sick enough to treat. don't you DARE tell me this is about babies. don't you DARE",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=beth_and_so_very_angry&backgroundColor=d1d4f9"
+            "handle": "@shay_all_caps_mostly",
+            "name": "Shay",
+            "text": "OH so NOW you care about women's sports?? WHERE were you when we had 40 people in the stands and a broken scoreboard??? WHERE",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=shay_all_caps_mostly&backgroundColor=d1d4f9"
           }
         ],
         "arguing": [
           {
-            "handle": "@naomi_k_bioethics_",
-            "name": "Naomi K.",
-            "text": "No law makes you donate a kidney, or even blood, to save your own living child. You can believe a fetus is a full person and still have to explain why pregnancy is the one case where the state can require the use of someone's body.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=naomi_k_bioethics_&backgroundColor=ffdfbf"
+            "handle": "@dr_osei_sports_med",
+            "name": "Dr. Osei",
+            "text": "In late 2024 the NCAA's president told the Senate he knew of fewer than 10 transgender athletes out of about 510,000. Whatever the right rule is for elite finals, blanket bans mostly land on kids nowhere near a podium.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dr_osei_sports_med&backgroundColor=ffdfbf"
           },
           {
-            "handle": "@jess_tran_public_health",
-            "name": "Jess Tran",
-            "text": "More than nine in ten US abortions happen in the first trimester, and most patients are already mothers. The debate keeps picturing a careless teenager. The typical patient is a mom doing the math on the kids she has.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jess_tran_public_health&backgroundColor=b6e3f4"
+            "handle": "@quinn_a_policy_notes",
+            "name": "Quinn A.",
+            "text": "Ask how a ban gets enforced. Somebody has to decide which girls look suspicious enough to check. That already falls on tall girls and girls with short hair who aren't trans at all.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=quinn_a_policy_notes&backgroundColor=b6e3f4"
           }
         ],
         "funny": [
           {
-            "handle": "@wanda_with_the_wine",
-            "name": "Wanda",
-            "text": "the state wants a say in my uterus and it can't even fix the pothole on my street",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=wanda_with_the_wine&backgroundColor=ffd5dc"
+            "handle": "@pat_benched_since_1994",
+            "name": "Pat",
+            "text": "as someone who came last in every race in every category, I'd like to say nobody ever investigated me",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=pat_benched_since_1994&backgroundColor=ffd5dc"
           },
           {
-            "handle": "@dot_is_somebodys_aunt",
-            "name": "Dot",
-            "text": "if my uterus is getting this much government attention it should at least qualify for a tax credit",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dot_is_somebodys_aunt&backgroundColor=c0aede"
+            "handle": "@moth_near_the_lamp_",
+            "name": "Moth",
+            "text": "congress can't pass a budget but they've got strong views on the 4x100 relay",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=moth_near_the_lamp_&backgroundColor=c0aede"
           }
         ],
         "attacking": [
           {
-            "handle": "@mara_minces_no_words",
-            "name": "Mara",
-            "text": "You made your mother's hardest year into your personal brand. Hope the merch does well.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mara_minces_no_words&backgroundColor=d1d4f9"
+            "handle": "@lex_with_the_receipts",
+            "name": "Lex",
+            "text": "Your kid came fourth and you went national with it. That's a you problem, Megan.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lex_with_the_receipts&backgroundColor=d1d4f9"
           },
           {
-            "handle": "@jules_from_apartment_4b",
-            "name": "Jules",
-            "text": "“For life” right up until the kid needs lunch money, then you people vanish. You're a fraud, Hannah.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jules_from_apartment_4b&backgroundColor=ffdfbf"
+            "handle": "@toni_v_unfiltered_",
+            "name": "Toni V.",
+            "text": "Peak sideline parent. The ref hides from you, your daughter's teammates hide from you, and I would too.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=toni_v_unfiltered_&backgroundColor=ffdfbf"
           }
         ]
       }
@@ -1158,6 +1003,172 @@
             "name": "Corbin",
             "text": "Typed on a thousand-dollar phone by a man who's never made payroll in his life. Jealousy isn't a tax policy, loser.",
             "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=corbin_no_handouts_&backgroundColor=ffdfbf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p6",
+      "type": "partisan",
+      "author": {
+        "handle": "@hannah_boyd_for_life",
+        "name": "Hannah Boyd",
+        "avatarColor": "#f4512c",
+        "verified": true,
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hannah_boyd_for_life&backgroundColor=ffdfbf"
+      },
+      "time": "11h",
+      "text": "I was the “crisis pregnancy.” My mom was 17, broke and told I'd ruin her life. I'm 31 now. A heartbeat isn't a clump of cells, and I won't apologize for saying every baby deserves the chance I got.",
+      "stats": {
+        "replies": 21300,
+        "reposts": 14100,
+        "likes": 88900,
+        "views": 12100000
+      },
+      "vibe": {
+        "summary": "Warm and personal, with the serious replies focused on what mothers need.",
+        "shade": 29,
+        "serious": 33,
+        "agree": 38,
+        "bots": 15
+      },
+      "replies": [
+        {
+          "handle": "@grace_m_foster_mama",
+          "name": "Grace M.",
+          "avatarColor": "#f91880",
+          "time": "11h",
+          "likes": 3890,
+          "text": "Foster mom of six. If we say every baby matters, we have to show up at the diaper aisle too. Some of us do. More of us should.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=grace_m_foster_mama&backgroundColor=ffd5dc",
+          "category": "serious"
+        },
+        {
+          "handle": "@teresa_was_adopted_76",
+          "name": "Teresa",
+          "avatarColor": "#00ba7c",
+          "time": "10h",
+          "likes": 4260,
+          "text": "Adopted in 1976. My birth mother was 16. I think about her every single day. Thank you, Hannah.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=teresa_was_adopted_76&backgroundColor=ffd5dc",
+          "category": "agree"
+        },
+        {
+          "handle": "@caleb_sunday_school_",
+          "name": "Caleb",
+          "avatarColor": "#71767b",
+          "time": "10h",
+          "likes": 2140,
+          "text": "“follow the science” until the ultrasound turns on",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=caleb_sunday_school_&backgroundColor=c0aede",
+          "category": "shade"
+        },
+        {
+          "handle": "@ruthie_with_the_pies",
+          "name": "Ruthie",
+          "avatarColor": "#1d9bf0",
+          "time": "9h",
+          "likes": 1875,
+          "text": "funny how everyone who supports it has already been born",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ruthie_with_the_pies&backgroundColor=d1d4f9",
+          "category": "shade"
+        },
+        {
+          "handle": "@micah_and_the_girls",
+          "name": "Micah",
+          "avatarColor": "#7856ff",
+          "time": "6h",
+          "likes": 1380,
+          "text": "Amen to this. So glad you're here.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=micah_and_the_girls&backgroundColor=b6e3f4",
+          "category": "agree"
+        },
+        {
+          "handle": "@dr_amy_voss_ob_gyn",
+          "name": "Dr. Amy Voss",
+          "avatarColor": "#7856ff",
+          "time": "7h",
+          "likes": 2960,
+          "text": "Pro-life OB here. The exceptions have to be written clearly enough that a doctor at 3am isn't calling a lawyer. We owe women that much.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dr_amy_voss_ob_gyn&backgroundColor=ffdfbf",
+          "category": "serious"
+        },
+        {
+          "handle": "@baby_deals_daily_77120",
+          "name": "Baby Deals Daily",
+          "avatarColor": "#00ba7c",
+          "time": "5h",
+          "likes": 8,
+          "text": "So precious 😍😍 FREE diapers for the first 500 moms! Link in bio",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=baby_deals_daily_77120&backgroundColor=b6e3f4",
+          "category": "bots"
+        },
+        {
+          "handle": "@jed_from_down_the_road",
+          "name": "Jed",
+          "avatarColor": "#f4512c",
+          "time": "3h",
+          "likes": 940,
+          "text": "told my mom about this thread and she said “you were a close call too”",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jed_from_down_the_road&backgroundColor=ffd5dc",
+          "category": "shade"
+        }
+      ],
+      "enemyCamp": {
+        "meltingDown": [
+          {
+            "handle": "@carmen_will_not_calm_",
+            "name": "Carmen",
+            "text": "your mom had a CHOICE. she CHOSE. that is THE WHOLE POINT. you are standing on her choice to TAKE AWAY MINE and I am LOSING MY MIND",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=carmen_will_not_calm_&backgroundColor=c0aede"
+          },
+          {
+            "handle": "@beth_and_so_very_angry",
+            "name": "Beth",
+            "text": "I had a miscarriage and had to wait in a PARKING LOT until I was sick enough to treat. don't you DARE tell me this is about babies. don't you DARE",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=beth_and_so_very_angry&backgroundColor=d1d4f9"
+          }
+        ],
+        "arguing": [
+          {
+            "handle": "@naomi_k_bioethics_",
+            "name": "Naomi K.",
+            "text": "No law makes you donate a kidney, or even blood, to save your own living child. You can believe a fetus is a full person and still have to explain why pregnancy is the one case where the state can require the use of someone's body.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=naomi_k_bioethics_&backgroundColor=ffdfbf"
+          },
+          {
+            "handle": "@jess_tran_public_health",
+            "name": "Jess Tran",
+            "text": "More than nine in ten US abortions happen in the first trimester, and most patients are already mothers. The debate keeps picturing a careless teenager. The typical patient is a mom doing the math on the kids she has.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jess_tran_public_health&backgroundColor=b6e3f4"
+          }
+        ],
+        "funny": [
+          {
+            "handle": "@wanda_with_the_wine",
+            "name": "Wanda",
+            "text": "the state wants a say in my uterus and it can't even fix the pothole on my street",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=wanda_with_the_wine&backgroundColor=ffd5dc"
+          },
+          {
+            "handle": "@dot_is_somebodys_aunt",
+            "name": "Dot",
+            "text": "if my uterus is getting this much government attention it should at least qualify for a tax credit",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dot_is_somebodys_aunt&backgroundColor=c0aede"
+          }
+        ],
+        "attacking": [
+          {
+            "handle": "@mara_minces_no_words",
+            "name": "Mara",
+            "text": "You made your mother's hardest year into your personal brand. Hope the merch does well.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mara_minces_no_words&backgroundColor=d1d4f9"
+          },
+          {
+            "handle": "@jules_from_apartment_4b",
+            "name": "Jules",
+            "text": "“For life” right up until the kid needs lunch money, then you people vanish. You're a fraud, Hannah.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jules_from_apartment_4b&backgroundColor=ffdfbf"
           }
         ]
       }
