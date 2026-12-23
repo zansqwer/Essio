@@ -161,12 +161,13 @@ The rooms are pre-sorted in the mock data by emotion and form, never by stance. 
 
 ## 7. 3D guidance
 
-**Look.** Rounded, matte, clay-like game props on cobbled plinths, with the name embossed on the front edge. Each prop uses four materials: light, mid, dark and one accent colour. Everything is modelled in code; there are no model files or textures to load.
+**Look.** Rounded, matte, clay-like game props on cobbled plinths. The Enemy Camp and "All clear" props have a word embossed on the front edge; the four camps do not. Each prop uses four materials: light, mid, dark and one accent colour. Everything is modelled in code; there are no model files or textures to load.
 
 **One renderer.** iOS Safari limits how many WebGL contexts can be live at once. A single hidden renderer therefore draws every scene and copies each result into an ordinary 2D canvas. Those canvases can be clipped, skewed and scrolled like any other element. This is why the demo uses three.js directly instead of react-three-fiber.
 
 **Performance.**
 - The frame loop is capped at about 40fps and pixel density at 2x.
+- Every prop is modelled from many parts, then the parts are merged into one mesh per material. The look is unchanged and a prop takes a handful of draw calls. Parts that a scene moves on their own, such as the dots in the intro bubbles, are named and left out.
 - Off-screen canvases are not drawn, and the loop stops when nothing is mounted.
 - Scenes release their geometry, materials and textures on exit, so repeated visits do not leak memory.
 - Shaders are compiled shortly after load, so the first reveal does not stutter.

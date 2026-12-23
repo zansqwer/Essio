@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { addLights, type StageItem } from './stage';
-import { box, buildModel, flame, Kit, put, type ModelId } from './models';
+import { bake, box, buildModel, flame, Kit, put, type ModelId } from './models';
 
 export const CROSS_MS = 2300;
 export const ENTER_MS = 520;
@@ -150,6 +150,7 @@ export function campWorldScene(
   const fire = new THREE.Group();
   for (let i = 0; i < 3; i++) put(fire, new THREE.CylinderGeometry(0.09, 0.09, 1, 14), fireKit.b, [0, 0.1, 0], [Math.PI / 2, 0, (i * Math.PI) / 3]);
   flame(fire, fireKit, [0, 0.1, 0], 0.8);
+  bake(fire);
   scene.add(fire);
   const glow = new THREE.PointLight('#ff6a2a', 40, 14, 1.5);
   glow.position.set(0, 1.6, 0);

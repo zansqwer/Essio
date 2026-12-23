@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { TextGeometry } from 'three/examples/jsm/geometries/TextGeometry.js';
+import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { FontLoader, type FontData } from 'three/examples/jsm/loaders/FontLoader.js';
 import fontData from 'three/examples/fonts/helvetiker_bold.typeface.json';
 
@@ -96,14 +97,15 @@ function tube(points: V3[], r: number) {
   return new THREE.TubeGeometry(curve, 28, r, 12);
 }
 
-/** Cobbled plinth with the name embossed on the front edge. */
-function base(p: THREE.Object3D, k: Kit, label: string) {
+/** Cobbled plinth, with a word embossed on the front edge if there is one. */
+function base(p: THREE.Object3D, k: Kit, label: string | null) {
   const lift = [0.02, -0.05, 0.03, -0.03, 0.01, -0.04, 0.04, 0, -0.03];
   for (let i = 0; i < 9; i++) {
     const x = (i % 3) - 1, z = Math.floor(i / 3) - 1;
     put(p, box(1.02, 0.4, 1.02, 0.1), k.b, [x * 1.05, -0.2 + Math.min(0, lift[i]), z * 1.05]);
   }
   put(p, box(3.24, 0.56, 3.24, 0.14), k.b, [0, -0.6, 0]);
+  if (!label) return;
   const text = new TextGeometry(label, {
     font, size: 0.36, depth: 0.1, curveSegments: 8,
     bevelEnabled: true, bevelSize: 0.018, bevelThickness: 0.03, bevelSegments: 3,
@@ -343,15 +345,42 @@ const builders: Record<ModelId, (p: THREE.Group, k: Kit) => void> = {
   },
 };
 
-const LABELS: Partial<Record<ModelId, string>> = {
-  camp: 'CAMP', bomb: 'RAGE', scales: 'LOGIC', clown: 'JOKE', skull: 'TOXIC', clear: 'CLEAR',
+/** Props that stand on a plinth, and the word on it. The four camps have their names in the scene instead. */
+const PLINTHS: Partial<Record<ModelId, string | null>> = {
+  camp: 'CAMP', clear: 'CLEAR', bomb: null, scales: null, clown: null, skull: null,
 };
+
+/**
+ * Joins all parts that share a material into one mesh each, so a prop costs a handful of draw calls.
+ * Named parts stay on their own, because a scene moves them.
+ */
+export function bake(root: THREE.Object3D) {
+  root.updateMatrixWorld(true);
+  const toRoot = root.matrixWorld.clone().invert();
+  const byMaterial = new Map<THREE.Material, THREE.BufferGeometry[]>();
+  const parts: THREE.Mesh[] = [];
+  root.traverse((o) => { if (o instanceof THREE.Mesh && !o.name) parts.push(o); });
+  for (const part of parts) {
+    const geo: THREE.BufferGeometry = part.geometry;
+    // merging needs every part indexed, and extruded shapes are not
+    if (!geo.index) geo.setIndex(Array.from({ length: geo.attributes.position.count }, (_, i) => i));
+    geo.applyMatrix4(toRoot.clone().multiply(part.matrixWorld));
+    const mat = part.material as THREE.Material;
+    byMaterial.set(mat, [...(byMaterial.get(mat) ?? []), geo]);
+    part.removeFromParent();
+  }
+  for (const [mat, geos] of byMaterial) {
+    put(root, mergeGeometries(geos), mat);
+    for (const g of geos) g.dispose();
+  }
+}
 
 export function buildModel(id: ModelId, kit: Kit, withBase = true) {
   const g = new THREE.Group();
   builders[id](g, kit);
-  const label = LABELS[id];
-  if (withBase && label) base(g, kit, label);
+  const label = PLINTHS[id];
+  if (withBase && label !== undefined) base(g, kit, label);
+  bake(g);
   return g;
 }
 
