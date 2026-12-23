@@ -4,7 +4,7 @@
   --line: #2f3336;
   --text: #f4f6f8;
   --dim: #71767b;
-  --glow: 34, 160, 84;
+  --glow: 29, 155, 240; /* X blue, #1d9bf0 */
   --spring: cubic-bezier(0.32, 0.72, 0, 1);
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -188,7 +188,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   position: relative; z-index: 3; display: flex; align-items: center; gap: 12px;
   padding: 12px 16px 10px 18px; min-height: 58px;
 }
-.wordmark { font: 600 15px 'Source Serif 4', Georgia, serif; letter-spacing: 0.07em; color: #7dff9c; transition: color 0.4s; }
+.wordmark { font: 600 15px var(--display); letter-spacing: 0.07em; color: #7dff9c; transition: color 0.4s; }
 .hostile .wordmark { color: #ffc09a; }
 .round-btn {
   display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;

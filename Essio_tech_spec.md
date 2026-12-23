@@ -70,7 +70,7 @@ Back steps up one level (room → rooms → hub → closed); Escape does the sam
 | State | Zustand | One small store. |
 | Data | Static mock JSON | See Section 8. |
 | Styling | Plain CSS | One stylesheet. |
-| Fonts | Prompt (display), Source Serif 4 (wordmark), system UI (feed) | The first two load from Google Fonts. |
+| Fonts | Prompt (display and wordmark), system UI (feed) | Prompt loads from Google Fonts. |
 
 Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's face is attached to a political opinion. Offline, avatars fall back to initials and fonts to system faces.
 
@@ -94,6 +94,8 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 - Its height is **fixed in every view**: tabs, author line and five lines of the post (`--peek`).
 - The logo row folds away, and the held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
 - Pulling the drawer down closes Essio from any view. It follows the finger, closes after 90px or a quick flick, and otherwise springs back. A tap on the drawer also closes it.
+- The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp.
+- The hub lists Vibe forecast first, then Enemy Camp.
 - The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
 
 ---
