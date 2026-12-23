@@ -306,7 +306,7 @@ const builders: Record<ModelId, (p: THREE.Group, k: Kit) => void> = {
     tail.moveTo(-0.72, -0.55).lineTo(-0.22, -0.55).lineTo(-0.66, -1.02).closePath();
     put(p, slab(roundRect(2.2, 1.3, 0.38), 0.34, 0.1), k.g, [0, 1, 0]);
     put(p, slab(tail, 0.22, 0.07), k.g, [0, 1, 0]);
-    for (let i = 0; i < 3; i++) put(p, ball(0.15), k.a, [-0.5 + i * 0.5, 1, 0.26]);
+    for (let i = 0; i < 3; i++) put(p, ball(0.15), k.a, [-0.5 + i * 0.5, 1, 0.26]).name = 'dot';
   },
   bubbles(p, k) {
     const bubble = (w: number, h: number, tail: number) => {

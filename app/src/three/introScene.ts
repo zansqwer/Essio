@@ -9,6 +9,16 @@ export const LEAVE_MS = 650;
 const BURST = 0.9;
 const ARRIVE = [1.5, 2.5];
 
+/** The two front voices take turns: dots add up one by one, stay a moment, then go one by one. */
+const TALK = 2.2;
+const TURN = 2.2;
+
+/** Size (0..1) of dot i, `p` seconds into that voice's turn. The last dots go as the reply begins. */
+function dotSize(p: number, i: number) {
+  const { smoothstep } = THREE.MathUtils;
+  return smoothstep(p, i * 0.28, i * 0.28 + 0.24) * (1 - smoothstep(p, 1.9 + (2 - i) * 0.22, 2.1 + (2 - i) * 0.22));
+}
+
 const RADIUS = 1.95, ROWS = 5, AROUND = 15, BRICK_H = 0.42;
 
 /**
@@ -36,6 +46,10 @@ export function introScene(state: { leaving: boolean }, still: boolean): StageIt
     { g: voice(blue, 0.46), x: -0.8, y: 2.25, z: -0.95 },
   ];
   const other = voice(new Kit('#ff4a12', true), 0.66);
+
+  const dotsOf = (g: THREE.Object3D) => g.children.filter((c) => c.name === 'dot');
+  const blueDots = dotsOf(inside[0].g);
+  const otherDots = dotsOf(other);
 
   const inner = new THREE.PointLight('#1d9bf0', 0, 9, 1.4);
   inner.position.set(0, 1.5, 0.5);
@@ -109,6 +123,11 @@ export function introScene(state: { leaving: boolean }, still: boolean): StageIt
       const here = smoothstep(t, ARRIVE[0], ARRIVE[1]);
       other.position.set(lerp(4.4, 1.02, here), 0.85 + Math.sin(life * 1.2 + 2) * 0.07, 2.3);
       other.rotation.y = -0.38 + (1 - here) * -0.8 + Math.sin(life * 0.7 + 1) * 0.08;
+      // blue has its say until the other voice arrives, then they answer each other for good
+      const talk = 1.7 + (t - TALK);
+      const talking = !still && t > TALK;
+      blueDots.forEach((d, i) => d.scale.setScalar(Math.max(0.001, talking ? dotSize(talk % (TURN * 2), i) : 1)));
+      otherDots.forEach((d, i) => d.scale.setScalar(Math.max(0.001, talking ? dotSize((talk + TURN) % (TURN * 2), i) : still ? 1 : 0)));
       inner.intensity = 10 + open * 16;
       outer.intensity = here * 9;
       outer.position.copy(other.position).add(new THREE.Vector3(0, 0.1, -0.6));
