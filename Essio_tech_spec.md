@@ -59,6 +59,8 @@ closed ──hold──▶ hub ──▶ scan ─┬─ camp ─▶ crossing ─
                                ├─ vibe ─▶ vibe
                                └─ no data for this post ─▶ nothing
 ```
+**Each search runs once.** Once a scan has finished, opening the same feature on the same post again goes straight to the result, with no scan and no wall, even after closing Essio. Every post and each of the two features count separately. A scan left halfway does not count and starts over. Reloading resets this.
+
 Back steps up one level (room → rooms → hub → closed); Escape does the same. The close button and tapping the feed both return straight to the feed.
 
 ---
@@ -119,7 +121,7 @@ A feature without data for the post returns the honest response: a sleeping cat,
 ## 6. Feature: Enemy Camp (the centerpiece)
 This is where the 3D budget goes.
 
-1. The user taps **Enemy Camp** in the hub, and a scan plays (2.1s). Three search lines take turns, then the wall breaks.
+1. The user taps **Enemy Camp** in the hub, and a scan plays (2.1s). Three search lines take turns, then the wall breaks. Later visits to the same post skip steps 1 and 2.
 2. **Break the wall (2.3s).** A brick wall rumbles, then bursts outward past the camera, which pushes through.
 3. **The camps.** The wall and the camps are **one continuous scene**, with no cut. Four camps stand in a ring around a campfire, two large in front and two smaller behind. Names always show, even when another camp stands in front.
 

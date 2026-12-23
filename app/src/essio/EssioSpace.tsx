@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import type { Post } from '../types';
-import { useEssio } from '../store';
+import { useEssio, type EssioView, type Feature } from '../store';
 import { Prop3D } from '../three/canvases';
 import { CROSS_MS } from '../three/campWorld';
 import { CampWorld } from './CampWorld';
@@ -14,20 +14,25 @@ import { Vibe } from './Vibe';
 const READ_MS = 1500;
 const SCOUT_MS = SCOUT_LINES.length * SCOUT_LINE_MS;
 
+/** Where a finished search leads for this post. */
+function resultOf(post: Post, feature: Feature): EssioView {
+  if (feature === 'vibe') return post.vibe ? 'vibe' : 'nothing';
+  return post.enemyCamp ? 'rooms' : 'nothing';
+}
+
 export function EssioSpace({ post }: { post: Post }) {
-  const { view, feature, room, roomDir, enter, setView, back, close } = useEssio();
+  const { view, feature, room, roomDir, enter, markSearched, setView, back, close } = useEssio();
 
   // scan -> (cross the wall ->) result
   useEffect(() => {
     if (view !== 'scan' && view !== 'crossing') return;
-    const next =
-      view === 'crossing' ? 'rooms'
-      : feature === 'vibe' ? (post.vibe ? 'vibe' : 'nothing')
-      : !post.enemyCamp ? 'nothing'
-      : reducedMotion() ? 'rooms' : 'crossing';
-    const t = setTimeout(() => setView(next), view === 'crossing' ? CROSS_MS : feature === 'camp' ? SCOUT_MS : READ_MS);
+    const result = resultOf(post, feature);
+    const t = setTimeout(() => {
+      if (view === 'scan') markSearched();
+      setView(view === 'scan' && result === 'rooms' && !reducedMotion() ? 'crossing' : result);
+    }, view === 'crossing' ? CROSS_MS : feature === 'camp' ? SCOUT_MS : READ_MS);
     return () => clearTimeout(t);
-  }, [view, feature, post, setView]);
+  }, [view, feature, post, markSearched, setView]);
 
   useEffect(() => {
     if (view === 'closed') return;
@@ -59,8 +64,8 @@ export function EssioSpace({ post }: { post: Post }) {
       <div className="space-body" key={view === 'room' ? room : view} data-dir={view === 'room' ? roomDir : 0}>
         {view === 'hub' && (
           <div className="slants hub">
-            <SlantCard {...VIBE_LOOK} title="Vibe forecast" sub="Read the room before you walk in" onSelect={() => enter('vibe')} />
-            <SlantCard {...CAMP_LOOK} title="Enemy Camp" sub="Hear the other side, word for word" onSelect={() => enter('camp')} />
+            <SlantCard {...VIBE_LOOK} title="Vibe forecast" sub="Read the room before you walk in" onSelect={() => enter('vibe', resultOf(post, 'vibe'))} />
+            <SlantCard {...CAMP_LOOK} title="Enemy Camp" sub="Hear the other side, word for word" onSelect={() => enter('camp', resultOf(post, 'camp'))} />
           </div>
         )}
 
