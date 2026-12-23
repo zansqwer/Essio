@@ -93,6 +93,7 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 **The drawer.** The feed becomes a drawer with rounded bottom corners, and the Essio space shows underneath.
 - Its height is **fixed in every view**: tabs, author line and five lines of the post (`--peek`).
 - The logo row folds away, and the held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
+- Pulling the drawer down closes Essio from any view. It follows the finger, closes after 90px or a quick flick, and otherwise springs back. A tap on the drawer also closes it.
 - The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
 
 ---

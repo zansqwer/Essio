@@ -71,7 +71,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .screen:has(.hostile) { --glow: 226, 62, 22; }
 .sheet-inner { position: absolute; inset: 0 0 auto; height: 100vh; height: 100dvh; }
 @media (min-width: 500px) and (min-height: 500px) { .sheet-inner { height: min(852px, 100vh - 48px); } }
-.sheet-return { position: absolute; inset: 0; width: 100%; background: linear-gradient(0deg, var(--feed) 16px, transparent 34px); }
+.sheet-return { position: absolute; inset: 0; width: 100%; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; background: linear-gradient(0deg, var(--feed) 16px, transparent 34px); }
 .sheet-return::after {
   content: ''; position: absolute; bottom: 9px; left: 50%; width: 38px; height: 5px; margin-left: -19px;
   border-radius: 3px; background: rgba(255, 255, 255, 0.4);
