@@ -4,6 +4,8 @@ import { box, buildModel, flame, Kit, put, type ModelId } from './models';
 
 export const CROSS_MS = 2300;
 export const ENTER_MS = 520;
+/** The camps fade in once the bricks have flown past, in seconds from the start of the crossing. */
+const REVEAL = [1.5, CROSS_MS / 1000];
 const STEP = Math.PI / 4;
 const UI_FONT = "-apple-system, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif";
 
@@ -58,6 +60,37 @@ function floor() {
   return m;
 }
 
+/**
+ * Lets a whole prop fade as one solid shape. Its depth is drawn first, so inner parts
+ * do not show through while it is half transparent.
+ */
+function fader(model: THREE.Object3D, kit: Kit) {
+  const mats = [kit.a, kit.b, kit.c, kit.g];
+  const depthOnly = new THREE.MeshBasicMaterial({ colorWrite: false, transparent: true });
+  const meshes: THREE.Mesh[] = [];
+  model.traverse((o) => { if (o instanceof THREE.Mesh) meshes.push(o); });
+  const ghosts = meshes.map((mesh) => {
+    const ghost = new THREE.Mesh(mesh.geometry, depthOnly);
+    ghost.renderOrder = 1;
+    mesh.renderOrder = 2;
+    mesh.add(ghost);
+    return ghost;
+  });
+  for (const mat of mats) mat.transparent = true;
+  let done = false;
+  return (opacity: number) => {
+    if (done) return;
+    done = opacity >= 1;
+    for (const g of ghosts) g.visible = opacity > 0 && !done;
+    for (const mat of mats) {
+      mat.opacity = opacity;
+      if (!done) continue;
+      mat.transparent = false;
+      mat.needsUpdate = true;
+    }
+  };
+}
+
 /** Text standing in the scene. */
 function sign(text: string, face: string, weight: number, height: number, color: string) {
   const PX = 96;
@@ -84,7 +117,7 @@ function sign(text: string, face: string, weight: number, height: number, color:
   document.fonts.load(font).then(paint);
   const mat = new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, toneMapped: false });
   const m = new THREE.Mesh(new THREE.PlaneGeometry((height * c.width) / c.height, height), mat);
-  m.renderOrder = 1; // after the see-through floor
+  m.renderOrder = 3; // after the see-through floor and fading camps
   return { mesh: m, mat };
 }
 
@@ -95,7 +128,7 @@ export function campWorldScene(
   onProject: (p: Projected[]) => void,
 ): StageItem {
   const scene = new THREE.Scene();
-  addLights(scene, 7);
+  const sun = addLights(scene, 7);
   scene.add(floor());
 
   // ---- the four camps on an oval ring ----
@@ -105,9 +138,10 @@ export function campWorldScene(
     const model = buildModel(c.model, kit);
     model.scale.setScalar(SCALE);
     const title = sign(c.title, `Prompt, ${UI_FONT}`, 700, 0.47, '#ffffff');
+    title.mat.depthTest = false; // names always show, even behind another camp
     const sub = sign(c.sub, UI_FONT, 400, 0.24, '#b9b3ae'); // reads like the swipe hint
     scene.add(model, title.mesh, sub.mesh);
-    return { kit, model, title, sub };
+    return { kit, model, title, sub, fade: withWall ? fader(model, kit) : null };
   });
 
   // ---- campfire in the middle ----
@@ -211,9 +245,12 @@ export function campWorldScene(
       } else {
         wall.visible = false;
       }
-      // names always show, even behind another camp, but never through the wall
-      const covered = withWall && t < CROSS_MS / 1000;
-      for (const r of ring) r.title.mat.depthTest = covered;
+      const shown = withWall ? THREE.MathUtils.smoothstep(t, REVEAL[0], REVEAL[1]) : 1;
+      sun.shadow.intensity = shown; // shadows arrive with the camps
+      for (const r of ring) {
+        r.fade?.(shown);
+        r.title.mat.opacity = shown;
+      }
       camera.position.copy(home).addScaledVector(dir, -back + zoom * 2.6);
       camera.position.x += Math.sin(t * 61) * rumble;
       camera.position.y += Math.cos(t * 53) * rumble;
@@ -232,7 +269,7 @@ export function campWorldScene(
         title.mesh.position.set(model.position.x, 0, model.position.z).add(titleAt);
         sub.mesh.position.set(model.position.x, 0, model.position.z).add(subAt);
         const focus = Math.max(0, (front - 0.93) / 0.07);
-        sub.mat.opacity = focus;
+        sub.mat.opacity = focus * shown;
         kit.tint(state.opened[i] || front > 0.93, dt);
         p.copy(model.position).setY(model.position.y + 0.45);
         const dist = p.distanceTo(camera.position);

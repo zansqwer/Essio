@@ -124,4 +124,5 @@ export function addLights(scene: THREE.Scene, span = 3.4) {
   const rim = new THREE.DirectionalLight('#cfdcff', 1.1);
   rim.position.set(-5, 3, -4);
   scene.add(key, rim);
+  return key;
 }
