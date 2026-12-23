@@ -94,7 +94,7 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 - Its height is **fixed in every view**: tabs, author line and five lines of the post (`--peek`).
 - The logo row folds away, and the held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
 - Pulling the drawer down closes Essio from any view. It follows the finger, closes after 90px or a quick flick, and otherwise springs back. A tap on the drawer also closes it.
-- The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp.
+- The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp. The wordmark, the hold glow and the feed hint use the same blue family.
 - The hub lists Vibe forecast first, then Enemy Camp.
 - The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
 
