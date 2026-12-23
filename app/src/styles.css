@@ -5,6 +5,7 @@
   --text: #f4f6f8;
   --dim: #71767b;
   --glow: 29, 155, 240; /* X blue, #1d9bf0 */
+  --glow-level: 0.55; /* how strong the light under the drawer is */
   --spring: cubic-bezier(0.32, 0.72, 0, 1);
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -66,9 +67,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .screen:not(.view-closed) .sheet {
   height: var(--peek);
   border-radius: 0 0 46px 46px;
-  box-shadow: 0 1px 0 1px rgba(255, 255, 255, 0.24), 0 8px 44px 6px rgba(var(--glow), 0.75);
+  box-shadow: 0 1px 0 1px rgba(255, 255, 255, 0.24), 0 8px 44px 6px rgba(var(--glow), calc(0.75 * var(--glow-level)));
 }
-.screen:has(.hostile) { --glow: 226, 62, 22; }
+.screen:has(.hostile) { --glow: 226, 62, 22; --glow-level: 1; }
 .sheet-inner { position: absolute; inset: 0 0 auto; height: 100vh; height: 100dvh; }
 @media (min-width: 500px) and (min-height: 500px) { .sheet-inner { height: min(852px, 100vh - 48px); } }
 .sheet-return { position: absolute; inset: 0; width: 100%; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; background: linear-gradient(0deg, var(--feed) 16px, transparent 34px); }
@@ -172,8 +173,8 @@ button.act::after { content: ''; position: absolute; inset: -6px -10px; } /* 46p
 .space-glow {
   position: absolute; inset: 0 0 auto; height: 270px; pointer-events: none;
   background:
-    radial-gradient(circle, rgba(255, 255, 255, 0.36) 0.9px, transparent 1.3px) 0 0 / 6px 6px,
-    linear-gradient(180deg, rgba(var(--glow), 0.95), rgba(var(--glow), 0.28) 45%, transparent);
+    radial-gradient(circle, rgba(255, 255, 255, calc(0.36 * var(--glow-level))) 0.9px, transparent 1.3px) 0 0 / 6px 6px,
+    linear-gradient(180deg, rgba(var(--glow), calc(0.95 * var(--glow-level))), rgba(var(--glow), calc(0.28 * var(--glow-level))) 45%, transparent);
   mask-image: linear-gradient(180deg, #000, transparent); -webkit-mask-image: linear-gradient(180deg, #000, transparent);
 }
 /* starts behind the drawer so its top edge never shows beside the rounded corners */
