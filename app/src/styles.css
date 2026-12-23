@@ -182,11 +182,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   mask-image: linear-gradient(180deg, #000, transparent); -webkit-mask-image: linear-gradient(180deg, #000, transparent);
 }
 /* starts behind the drawer so its top edge never shows beside the rounded corners */
-.space { --tuck: 60px; top: calc(var(--peek) - var(--tuck)); padding-top: var(--tuck); }
+.space { --tuck: 60px; --head: 58px; top: calc(var(--peek) - var(--tuck)); padding-top: var(--tuck); }
 
 .space-head {
   position: relative; z-index: 3; display: flex; align-items: center; gap: 12px;
-  padding: 12px 16px 10px 18px; min-height: 58px;
+  padding: 12px 16px 10px 18px; height: var(--head); flex: none;
 }
 .wordmark { font: 600 15px var(--display); letter-spacing: 0.07em; color: #8fd0ff; transition: color 0.4s; }
 .hostile .wordmark { color: #ffc09a; }
@@ -199,7 +199,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 .space-body {
   position: relative; flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none;
-  padding-bottom: calc(var(--safe-bottom) + 14px);
+  /* runs up behind the header, where scrolled content fades out instead of being cut */
+  margin-top: calc(-1 * var(--head)); padding: var(--head) 0 calc(var(--safe-bottom) + 14px);
+  --fade: linear-gradient(180deg, transparent 16px, rgba(0, 0, 0, 0.12) 28px, rgba(0, 0, 0, 0.5) 44px, rgba(0, 0, 0, 0.88) 56px, #000 66px);
+  mask-image: var(--fade); -webkit-mask-image: var(--fade);
   animation: rise 0.55s var(--spring) both;
 }
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
