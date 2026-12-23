@@ -42,12 +42,14 @@ app/src
 ├─ essio/             the space: hub, scan, camps, rooms, vibe, "all clear"
 │  ├─ EssioSpace.tsx  view switching and timed transitions
 │  ├─ CampWorld.tsx   swipe, tap and keyboard control of the camp ring
-│  ├─ Vibe.tsx        pillars and filtered replies
+│  ├─ Vibe.tsx        icons, percentages and filtered replies
+│  ├─ Room.tsx        inside a camp, with swiping to the next one
+│  ├─ Scan.tsx        the short wait, with rotating search lines
 │  └─ config.ts       names, colours and model for each room and vibe category
 └─ three/
    ├─ stage.ts        shared renderer and frame loop
    ├─ models.ts       the clay-style props
-   ├─ scenes.ts       single-prop scene and vibe pillars
+   ├─ scenes.ts       single-prop scene and vibe icons
    └─ campWorld.ts    wall, camp ring, campfire, camera
 ```
 
@@ -106,9 +108,9 @@ A quick read of the post's comment section.
 
 - Opens with one sentence on the current mood (`summary`), written per post. It describes tone and topic, never who is right.
 - Reads the precomputed breakdown from mock data: sarcasm (`shade`), serious talk (`serious`) and agreement with the post (`agree`).
-- Suspected bots are not a category. A small label gives their share of all replies; they are left out of the pillars and the list.
-- Three stone pillars rise, each topped by its prop: sunglasses, speech bubbles, thumbs up. **Pillar height is proportional to the real percentage**, so the picture never exaggerates.
-- Tapping a pillar filters the replies listed below; tapping it again shows them all.
+- Suspected bots are not a category. A small label gives their share of all replies; they are left out of the percentages and the list. The same label says how many replies the forecast is based on, and the list says how many were picked to show.
+- Three 3D icons stand in a row, each above its percentage: sunglasses, speech bubbles, thumbs up. All are the same size; only the number carries the data. The row is short, so the first reply shows without scrolling.
+- Tapping an icon or its number filters the replies listed below; tapping it again shows them all.
 
 A feature without data for the post returns the honest response: a sleeping cat, a white flag, "All clear", and the post's own `nothingHere` line.
 
@@ -117,9 +119,9 @@ A feature without data for the post returns the honest response: a sleeping cat,
 ## 6. Feature: Enemy Camp (the centerpiece)
 This is where the 3D budget goes.
 
-1. The user taps **Enemy Camp** in the hub, and a short scan plays.
+1. The user taps **Enemy Camp** in the hub, and a scan plays (2.1s). Three search lines take turns, then the wall breaks.
 2. **Break the wall (2.3s).** A brick wall rumbles, then bursts outward past the camera, which pushes through.
-3. **The camps.** The wall and the camps are **one continuous scene**, with no cut. Four camps stand in a ring around a campfire, two large in front and two smaller behind.
+3. **The camps.** The wall and the camps are **one continuous scene**, with no cut. Four camps stand in a ring around a campfire, two large in front and two smaller behind. Names always show, even when another camp stands in front.
 
 | Camp | Data key | Prop |
 |------|----------|------|
@@ -130,7 +132,7 @@ This is where the 3D budget goes.
 
 4. **Look around.** Swiping turns the ring, which settles on the nearest 45° step. The left and right arrow keys do the same.
 5. **Walk in.** Any camp can be tapped, including the ones behind. It turns to the front as the camera moves in, then its room opens. A swipe must never count as a tap.
-6. **Inside** is a list of mock opposing-camp posts in plain text, verbatim, with no summary and no editorializing.
+6. **Inside** is a list of mock opposing-camp posts in plain text, verbatim, with no summary and no editorializing. Swiping sideways, or the "Next camp" button at the end, goes straight to the next camp; dots show which of the four this is.
 7. **Coming back** places the user in front of the camp they just left.
 
 Presentation rules:
@@ -200,7 +202,7 @@ The second post is shortened to the fields that differ.
 - `type` is `partisan`, `lively` or `mundane`.
 - `quote` is optional and makes the post a quote repost: `{ author, time, text }` of the quoted post, shown in a bordered card under the text. Vibe and Enemy Camp answer the outer post.
 - `shade`, `serious` and `agree` are percentages and must add up to 100, counted without suspected bots. `bots` is separate: its share of all replies.
-- A reply's `category` is `shade`, `serious` or `agree`, and drives the pillar filter. `bots` keeps a reply in the feed thread but out of Vibe.
+- A reply's `category` is `shade`, `serious` or `agree`, and drives the icon filter. `bots` keeps a reply in the feed thread but out of Vibe.
 - `vibe: null` or `enemyCamp: null` leads to the "nothing here" response, which shows `nothingHere`.
 
 ---
@@ -225,6 +227,5 @@ Open items:
 - **Not yet tried on a real iPhone.** Gesture feel and 3D frame rate need checking there.
 - The test scripts used so far are not in the repository.
 - Posts longer than five lines are cut off in the drawer; tapping the drawer returns to the feed to read the rest.
-- The names of the two rear camps are partly covered in the opening view, until the user swipes.
 - At 320px wide, the tops of the rear camps slightly overlap the ESSIO wordmark.
 - On short screens the camera looks down as a camp comes to the front, so its subtitle stays above the bottom edge. The rear camps then sit partly behind the header.

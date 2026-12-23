@@ -3,17 +3,19 @@ import type { Post } from '../types';
 import { useEssio } from '../store';
 import { Prop3D } from '../three/canvases';
 import { CROSS_MS } from '../three/campWorld';
-import { PostRow } from '../feed/PostRow';
 import { CampWorld } from './CampWorld';
 import { reducedMotion } from './reducedMotion';
-import { CAMP_LOOK, CLEAR_LOOK, ROOMS, VIBE_LOOK } from './config';
+import { CAMP_LOOK, CLEAR_LOOK, ROOMS, SCOUT_LINE_MS, SCOUT_LINES, VIBE_LOOK } from './config';
+import { Room } from './Room';
+import { Scan } from './Scan';
 import { SlantCard } from './SlantCard';
 import { Vibe } from './Vibe';
 
-const SCAN_MS = 1500;
+const READ_MS = 1500;
+const SCOUT_MS = SCOUT_LINES.length * SCOUT_LINE_MS;
 
 export function EssioSpace({ post }: { post: Post }) {
-  const { view, feature, room, enter, setView, back, close } = useEssio();
+  const { view, feature, room, roomDir, enter, setView, back, close } = useEssio();
 
   // scan -> (cross the wall ->) result
   useEffect(() => {
@@ -23,7 +25,7 @@ export function EssioSpace({ post }: { post: Post }) {
       : feature === 'vibe' ? (post.vibe ? 'vibe' : 'nothing')
       : !post.enemyCamp ? 'nothing'
       : reducedMotion() ? 'rooms' : 'crossing';
-    const t = setTimeout(() => setView(next), view === 'crossing' ? CROSS_MS : SCAN_MS);
+    const t = setTimeout(() => setView(next), view === 'crossing' ? CROSS_MS : feature === 'camp' ? SCOUT_MS : READ_MS);
     return () => clearTimeout(t);
   }, [view, feature, post, setView]);
 
@@ -54,7 +56,7 @@ export function EssioSpace({ post }: { post: Post }) {
 
       {(view === 'crossing' || view === 'rooms') && <CampWorld />}
 
-      <div className="space-body" key={view === 'room' ? room : view}>
+      <div className="space-body" key={view === 'room' ? room : view} data-dir={view === 'room' ? roomDir : 0}>
         {view === 'hub' && (
           <div className="slants hub">
             <SlantCard {...VIBE_LOOK} title="Vibe forecast" sub="Read the room before you walk in" onSelect={() => enter('vibe')} />
@@ -63,10 +65,7 @@ export function EssioSpace({ post }: { post: Post }) {
         )}
 
         {view === 'scan' && (
-          <div className="scan" role="status">
-            <div className="scan-prop"><Prop3D {...VIBE_LOOK} accent={feature === 'camp' ? CAMP_LOOK.accent : VIBE_LOOK.accent} /></div>
-            <p>{feature === 'camp' ? 'Scouting the other side' : 'Reading the comments'}</p>
-          </div>
+          <Scan feature={feature} />
         )}
 
         {view === 'nothing' && (
@@ -78,19 +77,7 @@ export function EssioSpace({ post }: { post: Post }) {
         )}
 
         {view === 'room' && activeRoom && post.enemyCamp && (
-          <div className="page">
-            <div className="room-hero">
-              <span className="slant-bg" style={{ background: activeRoom.grad }} />
-              <Prop3D model={activeRoom.model} accent={activeRoom.accent} />
-              <div className="slant-text">
-                <h2 className="slant-title">{activeRoom.title}</h2>
-                <p className="slant-sub">{post.enemyCamp[activeRoom.id].length} posts, word for word</p>
-              </div>
-            </div>
-            {post.enemyCamp[activeRoom.id].map((p) => (
-              <PostRow key={p.handle} name={p.name} handle={p.handle} avatar={p.avatar} text={p.text} />
-            ))}
-          </div>
+          <Room room={activeRoom} posts={post.enemyCamp[activeRoom.id]} />
         )}
 
         {view === 'vibe' && post.vibe && <Vibe post={post} vibe={post.vibe} />}

@@ -34,6 +34,10 @@ export const ROOMS: RoomDef[] = [
   { id: 'attacking', title: 'Attacks', sub: 'Insults and name-calling', model: 'skull', accent: '#d64bff', grad: grad('#472356', '#74138a', '#ff6ad5') },
 ];
 
+/** Shown one after another while scouting; the wall breaks after the last one. */
+export const SCOUT_LINES = ['Searching for the loudest rants…', 'Searching for real arguments…', 'Searching for the best jokes…'];
+export const SCOUT_LINE_MS = 700;
+
 export interface VibeDef {
   key: VibeCategory;
   label: string;

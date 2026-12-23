@@ -58,7 +58,7 @@ function floor() {
   return m;
 }
 
-/** Text standing in the scene: depth-tested, so anything in front of it covers it. */
+/** Text standing in the scene. */
 function sign(text: string, face: string, weight: number, height: number, color: string) {
   const PX = 96;
   const c = document.createElement('canvas');
@@ -74,6 +74,8 @@ function sign(text: string, face: string, weight: number, height: number, color:
     ctx.font = font;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
+    ctx.shadowColor = 'rgba(12, 8, 8, 0.85)'; // keeps it readable over another camp
+    ctx.shadowBlur = 14;
     ctx.fillStyle = color;
     ctx.fillText(text, c.width / 2, c.height / 2);
     map.needsUpdate = true;
@@ -209,6 +211,9 @@ export function campWorldScene(
       } else {
         wall.visible = false;
       }
+      // names always show, even behind another camp, but never through the wall
+      const covered = withWall && t < CROSS_MS / 1000;
+      for (const r of ring) r.title.mat.depthTest = covered;
       camera.position.copy(home).addScaledVector(dir, -back + zoom * 2.6);
       camera.position.x += Math.sin(t * 61) * rumble;
       camera.position.y += Math.cos(t * 53) * rumble;

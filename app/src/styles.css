@@ -156,6 +156,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .post-actions { display: flex; justify-content: space-between; margin-top: 4px; color: var(--dim); font-size: 13px; }
 .act { display: inline-flex; align-items: center; gap: 4px; padding: 8px 0; }
 .act svg { width: 17px; height: 17px; }
+button.act { position: relative; }
+button.act::after { content: ''; position: absolute; inset: -6px -10px; } /* 46px tall to touch, same size to see */
 .act-pair { gap: 14px; }
 @media (max-width: 350px) { .post-actions { font-size: 12px; } .act { gap: 2px; } .act svg { width: 15px; } }
 .act[aria-expanded='true'] { color: #1d9bf0; }
@@ -198,7 +200,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .space-x { margin-left: auto; }
 
 .space-body {
-  position: relative; flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none;
+  position: relative; flex: 1 1 0; min-height: 0; overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: none;
   /* runs up behind the header, where scrolled content fades out instead of being cut */
   margin-top: calc(-1 * var(--head)); padding: var(--head) 0 calc(var(--safe-bottom) + 14px);
   --fade: linear-gradient(180deg, transparent 16px, rgba(0, 0, 0, 0.12) 28px, rgba(0, 0, 0, 0.5) 44px, rgba(0, 0, 0, 0.88) 56px, #000 66px);
@@ -206,6 +208,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   animation: rise 0.55s var(--spring) both;
 }
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+/* walking from one camp to the next */
+.space-body[data-dir='1'] { animation-name: from-right; animation-duration: 0.4s; }
+.space-body[data-dir='-1'] { animation-name: from-left; animation-duration: 0.4s; }
+@keyframes from-right { from { opacity: 0; transform: translateX(90px); } }
+@keyframes from-left { from { opacity: 0; transform: translateX(-90px); } }
 
 /* ---------- slanted cards ---------- */
 .slants { --skew: -4.6deg; display: flex; flex-direction: column; padding: 16px 12px 0; }
@@ -245,6 +252,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .scan-prop { width: 230px; height: 230px; animation: hover 1.5s ease-in-out infinite alternate; }
 @keyframes hover { from { transform: translateX(-26px) rotate(-5deg); } to { transform: translateX(26px) rotate(5deg); } }
 .scan p { margin-top: 6px; font: 600 19px var(--display); }
+.scan-line { margin-top: 6px; font-size: 14.5px; color: #c4c9cf; animation: line-in 0.28s var(--spring) both; }
+@keyframes line-in { from { opacity: 0; transform: translateY(8px); } }
 .nothing { padding: 0 34px; }
 .nothing-prop { width: 250px; height: 235px; }
 .nothing p { margin-top: 6px; color: #c4c9cf; text-wrap: balance; }
@@ -257,26 +266,38 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   display: inline-block; margin-top: 10px; padding: 4px 11px; border-radius: 99px;
   font-size: 13px; color: #c4c9cf; background: rgba(10, 14, 14, 0.5); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2);
 }
-.room-hero { position: relative; height: 150px; margin: 14px -6px 24px; }
-.list-head { display: flex; justify-content: space-between; align-items: baseline; margin: 24px 0 4px; font: 600 17px var(--display); }
+.room { min-height: 100%; touch-action: pan-y; transition: transform 0.3s var(--spring); }
+.room-hero { position: relative; height: 150px; margin: 14px -6px 18px; }
+.room-dots { display: flex; justify-content: center; gap: 7px; margin-bottom: 4px; }
+.room-dots i { width: 7px; height: 7px; border-radius: 4px; background: rgba(255, 255, 255, 0.26); }
+.room-dots .on { width: 20px; }
+.room-next {
+  display: flex; align-items: center; gap: 8px; width: 100%; min-height: 52px; margin-top: 10px; padding: 0 16px 0 18px;
+  border-radius: 26px; background: rgba(255, 255, 255, 0.07); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+  font: 500 14.5px var(--display); color: #c4c9cf;
+}
+.room-next b { font-weight: 600; font-size: 16px; }
+.room-next svg { margin-left: auto; }
+.list-head { display: flex; justify-content: space-between; align-items: baseline; margin: 18px 0 2px; font: 600 17px var(--display); }
 .list-head span { font: 400 13.5px var(--ui); color: #a5a9af; }
 
 .row { display: flex; gap: 11px; padding: 13px 0; border-top: 1px solid rgba(255, 255, 255, 0.09); }
-.room-hero + .row, .list-head + .row, .replies .row:first-child { border-top: 0; }
+.room-dots + .row, .list-head + .row, .replies .row:first-child { border-top: 0; }
 .row-body { min-width: 0; }
 .row-name { font-weight: 700; }
 .row-handle { font-size: 14px; color: #979da5; }
 .row-text { margin-top: 5px; line-height: 1.42; overflow-wrap: anywhere; }
 .row-likes { display: flex; align-items: center; gap: 5px; margin-top: 7px; font-size: 13px; color: #979da5; }
 
-.pillars { position: relative; margin: -34px -18px 84px; }
-.pillars3d { display: block; width: 100%; height: 250px; }
-.pillar-hits { position: absolute; inset: 0 0 -58px; display: grid; grid-template-columns: repeat(3, 1fr); }
-.pillar { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; opacity: 0.45; transition: opacity 0.3s; }
-.pillar.on { opacity: 1; }
-.pillar-num { font: 700 32px/1 var(--display); letter-spacing: -0.03em; color: var(--c); }
-.pillar-num i { font-size: 17px; font-style: normal; }
-.pillar-label { margin-top: 4px; font: 500 13.5px var(--display); color: #d5d9dd; }
+.vibe-picks { position: relative; margin: 6px -18px 0; }
+.icons3d { display: block; width: 100%; height: 124px; }
+.vibe-hits { display: grid; grid-template-columns: repeat(3, 1fr); }
+.vibe-pick { padding-bottom: 4px; text-align: center; opacity: 0.45; transition: opacity 0.3s; }
+.vibe-pick.on { opacity: 1; }
+.vibe-pick::before { content: ''; position: absolute; top: 0; bottom: 0; width: 33.33%; margin-left: -16.66%; } /* the icon is part of the button */
+.vibe-num { display: block; font: 700 32px/1 var(--display); letter-spacing: -0.03em; color: var(--c); }
+.vibe-num i { font-size: 17px; font-style: normal; }
+.vibe-label { display: block; margin-top: 4px; font: 500 13.5px var(--display); color: #d5d9dd; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
