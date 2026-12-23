@@ -12,11 +12,15 @@ const ARRIVE = [1.5, 2.5];
 /** The two front voices take turns: dots add up one by one, stay a moment, then go one by one. */
 const TALK = 2.2;
 const TURN = 2.2;
+/** The voice that is listening keeps its first dot, this small. */
+const LISTENING = 0.45;
 
 /** Size (0..1) of dot i, `p` seconds into that voice's turn. The last dots go as the reply begins. */
 function dotSize(p: number, i: number) {
   const { smoothstep } = THREE.MathUtils;
-  return smoothstep(p, i * 0.28, i * 0.28 + 0.24) * (1 - smoothstep(p, 1.9 + (2 - i) * 0.22, 2.1 + (2 - i) * 0.22));
+  const size = smoothstep(p, i * 0.28, i * 0.28 + 0.24) * (1 - smoothstep(p, 1.9 + (2 - i) * 0.22, 2.1 + (2 - i) * 0.22));
+  const rest = i === 0 ? LISTENING : 0.001;
+  return rest + (1 - rest) * size;
 }
 
 const RADIUS = 1.95, ROWS = 5, AROUND = 15, BRICK_H = 0.42;
@@ -126,8 +130,8 @@ export function introScene(state: { leaving: boolean }, still: boolean): StageIt
       // blue has its say until the other voice arrives, then they answer each other for good
       const talk = 1.7 + (t - TALK);
       const talking = !still && t > TALK;
-      blueDots.forEach((d, i) => d.scale.setScalar(Math.max(0.001, talking ? dotSize(talk % (TURN * 2), i) : 1)));
-      otherDots.forEach((d, i) => d.scale.setScalar(Math.max(0.001, talking ? dotSize((talk + TURN) % (TURN * 2), i) : still ? 1 : 0)));
+      blueDots.forEach((d, i) => d.scale.setScalar(talking ? dotSize(talk % (TURN * 2), i) : 1));
+      otherDots.forEach((d, i) => d.scale.setScalar(still ? 1 : dotSize(talking ? (talk + TURN) % (TURN * 2) : 0, i)));
       inner.intensity = 10 + open * 16;
       outer.intensity = here * 9;
       outer.position.copy(other.position).add(new THREE.Vector3(0, 0.1, -0.6));
