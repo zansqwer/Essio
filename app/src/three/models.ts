@@ -10,7 +10,7 @@ const font = new FontLoader().parse(fontData as unknown as FontData);
 
 export type ModelId =
   | 'camp' | 'scanner' | 'bomb' | 'scales' | 'clown' | 'skull'
-  | 'glasses' | 'bubbles' | 'robot' | 'clear';
+  | 'glasses' | 'bubbles' | 'thumb' | 'clear';
 
 type V3 = [number, number, number];
 
@@ -315,19 +315,11 @@ const builders: Record<ModelId, (p: THREE.Group, k: Kit) => void> = {
     bubble(2.2, 1.2, -0.45).forEach((g) => put(front, g, k.a));
     [1.5, 1.5, 0.9].forEach((w, i) => put(front, box(w, 0.13, 0.1, 0.05), i ? k.c : k.g, [(w - 1.5) / 2, 0.3 - i * 0.3, 0.25]));
   },
-  robot(p, k) {
-    put(p, box(1.25, 0.55, 0.95, 0.2), k.b, [0, 0.26, 0]);
-    put(p, rod(0.24, 0.24, 0.3), k.c, [0, 0.6, 0]);
-    put(p, box(1.95, 1.4, 1.35, 0.3), k.a, [0, 1.4, 0]);
-    put(p, slab(roundRect(1.5, 0.88, 0.25), 0.06, 0.04), k.c, [0, 1.44, 0.68]);
-    for (const s of [-1, 1]) {
-      put(p, ball(0.17), k.g, [s * 0.36, 1.52, 0.75], [0, 0, 0], [1, 1.25, 0.5]);
-      put(p, rod(0.3, 0.3, 0.24), k.b, [s * 1.06, 1.4, 0], [0, 0, Math.PI / 2]);
-      put(p, rod(0.16, 0.16, 0.32), k.g, [s * 1.09, 1.4, 0], [0, 0, Math.PI / 2]);
-    }
-    for (let i = 0; i < 4; i++) put(p, box(0.1, 0.14, 0.06, 0.02), k.a, [-0.24 + i * 0.16, 1.18, 0.77]);
-    put(p, rod(0.05, 0.07, 0.5), k.b, [0, 2.3, 0]);
-    put(p, ball(0.18), k.g, [0, 2.6, 0]);
+  thumb(p, k) {
+    put(p, box(0.5, 1.6, 1.3, 0.16), k.g, [-1.1, 0.92, 0]);
+    put(p, box(1.5, 1.4, 1.1, 0.3), k.a, [-0.1, 0.92, -0.05]);
+    for (let i = 0; i < 4; i++) put(p, box(1.15, 0.38, 0.62, 0.18), k.a, [0.3 - Math.abs(i - 2) * 0.05, 0.38 + i * 0.36, 0.42]);
+    put(p, box(0.52, 1.35, 0.58, 0.25), k.a, [-0.28, 2.0, 0.05], [0, 0, 0.14]);
   },
   clear(p, k) {
     flag(p, k, [-0.75, 0, -0.7], 2.6, 1.7, k.a);

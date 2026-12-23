@@ -19,8 +19,10 @@
         "views": 5300000
       },
       "vibe": {
-        "shade": 57,
-        "serious": 26,
+        "summary": "Angry jokes about ICE are drowning out the few people discussing the law.",
+        "shade": 46,
+        "serious": 22,
+        "agree": 32,
         "bots": 17
       },
       "replies": [
@@ -33,6 +35,16 @@
           "text": "“we're only going after the worst of the worst” and it's the guy who makes the soup",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=marisol_on_the_block&backgroundColor=ffd5dc",
           "category": "shade"
+        },
+        {
+          "handle": "@lupe_and_the_twins",
+          "name": "Lupe",
+          "avatarColor": "#00ba7c",
+          "time": "1h",
+          "likes": 2015,
+          "text": "All of this. My kids' best friend stopped coming to school in March and nobody will say why.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lupe_and_the_twins&backgroundColor=ffd5dc",
+          "category": "agree"
         },
         {
           "handle": "@ben_adler_immigration",
@@ -53,6 +65,16 @@
           "text": "every guy cheering this is about to find out who was running his favorite restaurant",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=trey_from_the_kitchen&backgroundColor=d1d4f9",
           "category": "shade"
+        },
+        {
+          "handle": "@pastor_glenn_on_5th",
+          "name": "Pastor Glenn",
+          "avatarColor": "#7856ff",
+          "time": "36m",
+          "likes": 1120,
+          "text": "Said it from the pulpit on Sunday and I'll say it here. Thank you for this.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=pastor_glenn_on_5th&backgroundColor=b6e3f4",
+          "category": "agree"
         },
         {
           "handle": "@colleen_h_in_ohio",
@@ -163,8 +185,10 @@
         "views": 7900000
       },
       "vibe": {
-        "shade": 62,
-        "serious": 21,
+        "summary": "Mostly jokes about where you already need ID, plus a few people asking how to make it fair.",
+        "shade": 47,
+        "serious": 18,
+        "agree": 35,
         "bots": 17
       },
       "replies": [
@@ -177,6 +201,16 @@
           "text": "they checked my ID to buy cough syrup last week. COUGH SYRUP",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=deb_says_good_morning&backgroundColor=ffd5dc",
           "category": "shade"
+        },
+        {
+          "handle": "@marlene_votes_at_7am",
+          "name": "Marlene",
+          "avatarColor": "#00ba7c",
+          "time": "2h",
+          "likes": 3340,
+          "text": "Exactly this. Every state. No exceptions. I don't know why it's even a debate.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=marlene_votes_at_7am&backgroundColor=ffd5dc",
+          "category": "agree"
         },
         {
           "handle": "@wes_nolan_poll_worker",
@@ -197,6 +231,16 @@
           "text": "can't get into Costco without a photo card but sure, pick the president on the honor system",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=big_al_of_the_garage&backgroundColor=d1d4f9",
           "category": "shade"
+        },
+        {
+          "handle": "@dutch_from_kenosha",
+          "name": "Dutch",
+          "avatarColor": "#7856ff",
+          "time": "55m",
+          "likes": 1410,
+          "text": "100%. I show mine every time and it takes four seconds.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dutch_from_kenosha&backgroundColor=b6e3f4",
+          "category": "agree"
         },
         {
           "handle": "@patriot_voice_88213",
@@ -307,8 +351,10 @@
         "views": 11400000
       },
       "vibe": {
-        "shade": 44,
-        "serious": 41,
+        "summary": "Support for the teacher leads, while gun owners debate which laws would work.",
+        "shade": 30,
+        "serious": 34,
+        "agree": 36,
         "bots": 15
       },
       "replies": [
@@ -321,6 +367,16 @@
           "text": "School counselor. The drills alone are changing these kids. I have second graders who pick their seat by where the door is.",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=nora_school_counselor&backgroundColor=ffd5dc",
           "category": "serious"
+        },
+        {
+          "handle": "@miss_alvarez_room_12",
+          "name": "Miss Alvarez",
+          "avatarColor": "#00ba7c",
+          "time": "4h",
+          "likes": 6120,
+          "text": "Kindergarten teacher here. Same closet, same question. Thank you for saying it.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=miss_alvarez_room_12&backgroundColor=ffd5dc",
+          "category": "agree"
         },
         {
           "handle": "@matt_who_coaches_t_ball",
@@ -341,6 +397,16 @@
           "text": "Marine vet, own four guns. I'd take licensing and safe storage laws tomorrow. We trained for weeks before they handed us live rounds.",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=luis_g_former_marine&backgroundColor=d1d4f9",
           "category": "serious"
+        },
+        {
+          "handle": "@owen_dad_of_a_first_grader",
+          "name": "Owen",
+          "avatarColor": "#7856ff",
+          "time": "2h",
+          "likes": 2730,
+          "text": "Yes. Ban them. I'm done being polite about it.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=owen_dad_of_a_first_grader&backgroundColor=b6e3f4",
+          "category": "agree"
         },
         {
           "handle": "@kiki_reads_the_news_",
@@ -451,8 +517,10 @@
         "views": 13800000
       },
       "vibe": {
-        "shade": 59,
-        "serious": 27,
+        "summary": "Fired up and sarcastic, with a few asking whether kids' leagues need the same rule.",
+        "shade": 43,
+        "serious": 22,
+        "agree": 35,
         "bots": 14
       },
       "replies": [
@@ -465,6 +533,16 @@
           "text": "we fought for Title IX just to be told to be good sports about it. cool cool cool",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=laurie_track_mom_of_3&backgroundColor=ffd5dc",
           "category": "shade"
+        },
+        {
+          "handle": "@trish_former_swimmer",
+          "name": "Trish",
+          "avatarColor": "#00ba7c",
+          "time": "5h",
+          "likes": 3680,
+          "text": "Thank you for saying this out loud. My daughter's team feels the same and they're scared to.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=trish_former_swimmer&backgroundColor=ffd5dc",
+          "category": "agree"
         },
         {
           "handle": "@coach_imani_sprints_",
@@ -485,6 +563,16 @@
           "text": "“trust the science” crowd suddenly very quiet about testosterone",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=brent_from_section_c&backgroundColor=d1d4f9",
           "category": "shade"
+        },
+        {
+          "handle": "@vern_in_the_bleachers",
+          "name": "Vern",
+          "avatarColor": "#7856ff",
+          "time": "3h",
+          "likes": 1290,
+          "text": "Agreed. It's about fairness and it always was. Your girl earned that spot.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vern_in_the_bleachers&backgroundColor=b6e3f4",
+          "category": "agree"
         },
         {
           "handle": "@daily_sports_alerts_hq",
@@ -595,8 +683,10 @@
         "views": 8600000
       },
       "vibe": {
-        "shade": 63,
-        "serious": 22,
+        "summary": "Billionaire jokes are winning, while a few people argue over how the tax would work.",
+        "shade": 52,
+        "serious": 18,
+        "agree": 30,
         "bots": 15
       },
       "replies": [
@@ -609,6 +699,16 @@
           "text": "my boss bought a third boat and gave us a pizza party. the pizza was cut into squares so it would go further",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=tasha_two_jobs_no_nap&backgroundColor=ffd5dc",
           "category": "shade"
+        },
+        {
+          "handle": "@nadia_rations_insulin",
+          "name": "Nadia",
+          "avatarColor": "#00ba7c",
+          "time": "7h",
+          "likes": 4480,
+          "text": "Type 1 for 22 years. I've split vials to make rent. Every word of this is right.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=nadia_rations_insulin&backgroundColor=ffd5dc",
+          "category": "agree"
         },
         {
           "handle": "@eli_r_tax_nerd_notes",
@@ -629,6 +729,16 @@
           "text": "“they'll leave the country” ok do they need help with the bags",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=joaquin_on_the_line_&backgroundColor=d1d4f9",
           "category": "shade"
+        },
+        {
+          "handle": "@big_lou_local_dues",
+          "name": "Big Lou",
+          "avatarColor": "#7856ff",
+          "time": "3h",
+          "likes": 1730,
+          "text": "Say it louder. We did the work, they got the yacht.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=big_lou_local_dues&backgroundColor=b6e3f4",
+          "category": "agree"
         },
         {
           "handle": "@wealth_mindset_daily_x",
@@ -739,8 +849,10 @@
         "views": 12100000
       },
       "vibe": {
-        "shade": 48,
-        "serious": 37,
+        "summary": "Warm and personal, with the serious replies focused on what mothers need.",
+        "shade": 29,
+        "serious": 33,
+        "agree": 38,
         "bots": 15
       },
       "replies": [
@@ -753,6 +865,16 @@
           "text": "Foster mom of six. If we say every baby matters, we have to show up at the diaper aisle too. Some of us do. More of us should.",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=grace_m_foster_mama&backgroundColor=ffd5dc",
           "category": "serious"
+        },
+        {
+          "handle": "@teresa_was_adopted_76",
+          "name": "Teresa",
+          "avatarColor": "#00ba7c",
+          "time": "10h",
+          "likes": 4260,
+          "text": "Adopted in 1976. My birth mother was 16. I think about her every single day. Thank you, Hannah.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=teresa_was_adopted_76&backgroundColor=ffd5dc",
+          "category": "agree"
         },
         {
           "handle": "@caleb_sunday_school_",
@@ -773,6 +895,16 @@
           "text": "funny how everyone who supports it has already been born",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ruthie_with_the_pies&backgroundColor=d1d4f9",
           "category": "shade"
+        },
+        {
+          "handle": "@micah_and_the_girls",
+          "name": "Micah",
+          "avatarColor": "#7856ff",
+          "time": "6h",
+          "likes": 1380,
+          "text": "Amen to this. So glad you're here.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=micah_and_the_girls&backgroundColor=b6e3f4",
+          "category": "agree"
         },
         {
           "handle": "@dr_amy_voss_ob_gyn",

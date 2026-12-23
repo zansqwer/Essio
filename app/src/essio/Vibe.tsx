@@ -4,22 +4,17 @@ import { Pillars3D } from '../three/canvases';
 import { PostRow } from '../feed/PostRow';
 import { VIBES } from './config';
 
-function verdict(v: VibeData): string {
-  if (v.shade >= v.serious && v.shade >= v.bots) return 'Heavy shade, scattered serious takes. Bring popcorn.';
-  if (v.serious >= v.bots) return 'Actual discussion happening in there. Rare weather.';
-  return 'Bot storm. Trust nothing with numbers in its username.';
-}
-
 export function Vibe({ post, vibe }: { post: Post; vibe: VibeData }) {
   const [selected, setSelected] = useState<number | null>(null);
   const specs = useMemo(() => VIBES.map((v) => ({ model: v.model, color: v.color, pct: vibe[v.key] })), [vibe]);
   const active = selected === null ? null : VIBES[selected];
-  const replies = active ? post.replies.filter((r) => r.category === active.key) : post.replies;
+  const replies = post.replies.filter((r) => (active ? r.category === active.key : r.category !== 'bots'));
 
   return (
     <div className="page vibe">
-      <h2 className="page-title">Battle forecast</h2>
-      <p className="page-sub">{verdict(vibe)}</p>
+      <h2 className="page-title">Vibe forecast</h2>
+      <p className="page-sub">{vibe.summary}</p>
+      <p className="bot-tag">{vibe.bots}% suspected bots, left out</p>
       <div className="pillars">
         <Pillars3D specs={specs} selected={selected} />
         <div className="pillar-hits">

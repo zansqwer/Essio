@@ -28,10 +28,10 @@ export interface RoomDef extends Look {
 }
 
 export const ROOMS: RoomDef[] = [
-  { id: 'meltingDown', title: 'Meltdown', sub: 'Pure rage, no brakes', model: 'bomb', accent: '#ff6a1f', grad: grad('#6b2f22', '#a3240f', '#ffb03a') },
-  { id: 'arguing', title: 'Arguments', sub: 'They brought receipts', model: 'scales', accent: '#35c8ff', grad: grad('#23405c', '#0d4f8f', '#5fe0ff') },
-  { id: 'funny', title: 'Clowning', sub: 'Memes, bits and trolling', model: 'clown', accent: '#ff4f5e', grad: grad('#5b4a1c', '#a86a00', '#ffe14d') },
-  { id: 'attacking', title: 'Attacks', sub: 'It got personal', model: 'skull', accent: '#d64bff', grad: grad('#472356', '#74138a', '#ff6ad5') },
+  { id: 'meltingDown', title: 'Meltdown', sub: 'Rage, rants and ALL CAPS', model: 'bomb', accent: '#ff6a1f', grad: grad('#6b2f22', '#a3240f', '#ffb03a') },
+  { id: 'arguing', title: 'Arguments', sub: 'Reasons, data and sources', model: 'scales', accent: '#35c8ff', grad: grad('#23405c', '#0d4f8f', '#5fe0ff') },
+  { id: 'funny', title: 'Clowning', sub: 'Memes, jokes and trolling', model: 'clown', accent: '#ff4f5e', grad: grad('#5b4a1c', '#a86a00', '#ffe14d') },
+  { id: 'attacking', title: 'Attacks', sub: 'Insults and name-calling', model: 'skull', accent: '#d64bff', grad: grad('#472356', '#74138a', '#ff6ad5') },
 ];
 
 export interface VibeDef {
@@ -42,7 +42,7 @@ export interface VibeDef {
 }
 
 export const VIBES: VibeDef[] = [
-  { key: 'shade', label: 'Throwing shade', model: 'glasses', color: '#ff8a2a' },
+  { key: 'shade', label: 'Sarcasm', model: 'glasses', color: '#ff8a2a' },
   { key: 'serious', label: 'Serious talk', model: 'bubbles', color: '#35d6a0' },
-  { key: 'bots', label: 'Suspected bots', model: 'robot', color: '#6f9bff' },
+  { key: 'agree', label: 'Agreement', model: 'thumb', color: '#6f9bff' },
 ];

@@ -58,7 +58,7 @@ export function EssioSpace({ post }: { post: Post }) {
         {view === 'hub' && (
           <div className="slants hub">
             <SlantCard {...CAMP_LOOK} title="Enemy Camp" sub="Hear the other side, word for word" onSelect={() => enter('camp')} />
-            <SlantCard {...VIBE_LOOK} title="Vibe" sub="Read the room before you walk in" onSelect={() => enter('vibe')} />
+            <SlantCard {...VIBE_LOOK} title="Vibe forecast" sub="Read the room before you walk in" onSelect={() => enter('vibe')} />
           </div>
         )}
 

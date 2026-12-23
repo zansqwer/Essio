@@ -8,7 +8,7 @@ The goal of this build is a single interactive demo that:
 
 1. Simulates browsing an X-like feed on an iPhone.
 2. Lets the user hold a post to open Essio underneath it.
-3. Plays the two core features end to end: **Enemy Camp (break the wall, explore four camps)** and **Vibe (battle forecast)**.
+3. Plays the two core features end to end: **Enemy Camp (break the wall, explore four camps)** and **Vibe forecast**.
 
 Everything runs on **mock data**. The purpose is to prove the feel and the interaction, not to integrate with real X.
 
@@ -23,7 +23,7 @@ Everything runs on **mock data**. The purpose is to prove the feel and the inter
 ## 1. What the demo must prove
 - The "cross the wall" moment feels physical and satisfying (the single most important thing to nail).
 - The camps read as places standing in one space to look around and walk into, not items in a list.
-- Vibe feels like a "battle forecast" glance before entering a comment section.
+- Vibe forecast feels like a quick glance before entering a comment section.
 - Essio stays passive: nothing opens until the user holds a post.
 
 If a viewer of the demo comes away wanting to visit more camps, the demo succeeded.
@@ -97,11 +97,13 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 
 ---
 
-## 5. Feature: Vibe
-A quick "battle forecast" of the post's comment section.
+## 5. Feature: Vibe forecast
+A quick read of the post's comment section.
 
-- Reads the precomputed breakdown from mock data, e.g. `{ shade: 68, serious: 20, bots: 12 }`.
-- Three stone pillars rise, each topped by its prop: sunglasses, speech bubbles, robot. **Pillar height is proportional to the real percentage**, so the picture never exaggerates.
+- Opens with one sentence on the current mood (`summary`), written per post. It describes tone and topic, never who is right.
+- Reads the precomputed breakdown from mock data: sarcasm (`shade`), serious talk (`serious`) and agreement with the post (`agree`).
+- Suspected bots are not a category. A small label gives their share of all replies; they are left out of the pillars and the list.
+- Three stone pillars rise, each topped by its prop: sunglasses, speech bubbles, thumbs up. **Pillar height is proportional to the real percentage**, so the picture never exaggerates.
 - Tapping a pillar filters the replies listed below; tapping it again shows them all.
 
 For a post without data, Vibe and Enemy Camp both return the honest response: a sleeping cat, a white flag, "All clear", and the post's own `nothingHere` line.
@@ -168,7 +170,7 @@ Types are in `app/src/types.ts`.
       "time": "2h",
       "text": "…the post body…",
       "stats": { "replies": 1200, "reposts": 340, "likes": 5600, "views": 2400000 },
-      "vibe": { "shade": 68, "serious": 20, "bots": 12 },
+      "vibe": { "summary": "Mostly jokes, with a few serious replies.", "shade": 46, "serious": 22, "agree": 32, "bots": 17 },
       "replies": [
         { "handle": "@reply", "name": "Reply", "avatarColor": "#7856ff", "avatar": "https://…", "time": "1h", "likes": 412, "text": "…", "category": "shade" }
       ],
@@ -192,8 +194,8 @@ Types are in `app/src/types.ts`.
 The second post is shortened to the fields that differ.
 
 - `type` is `partisan`, `lively` or `mundane`.
-- The three `vibe` values are percentages and must add up to 100.
-- A reply's `category` is `shade`, `serious` or `bots`, and drives the pillar filter.
+- `shade`, `serious` and `agree` are percentages and must add up to 100, counted without suspected bots. `bots` is separate: its share of all replies.
+- A reply's `category` is `shade`, `serious` or `agree`, and drives the pillar filter. `bots` keeps a reply in the feed thread but out of Vibe.
 - `vibe: null` or `enemyCamp: null` leads to the "nothing here" response, which shows `nothingHere`.
 
 ---
