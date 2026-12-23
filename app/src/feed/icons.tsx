@@ -41,3 +41,58 @@ export const DotsIcon = () => (
     <path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z" />
   </svg>
 );
+
+export const BookmarkIcon = () => (
+  <svg {...base}>
+    <path d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5zM6.5 4c-.276 0-.5.22-.5.5v14.56l6-4.29 6 4.29V4.5c0-.28-.224-.5-.5-.5h-11z" />
+  </svg>
+);
+
+export const XLogo = () => (
+  <svg {...base} width={26} height={26}>
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
+
+const line = {
+  width: 25, height: 25, viewBox: '0 0 24 24', fill: 'none' as const,
+  stroke: 'currentColor', strokeWidth: 1.9, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const,
+};
+
+export const GrokIcon = () => (
+  <svg {...line}>
+    <path d="M17.6 7.2a7.4 7.4 0 0 1-9.9 10.7M6.3 16.6A7.4 7.4 0 0 1 16.3 5.9M3.6 20.6L20.6 3.4" />
+  </svg>
+);
+
+export const HomeIcon = () => (
+  <svg {...line} fill="currentColor">
+    <path d="M4 10.2L12 3.6l8 6.6v9.3a1 1 0 0 1-1 1h-4.6v-5.8H9.6v5.8H5a1 1 0 0 1-1-1z" />
+  </svg>
+);
+
+export const SearchIcon = () => (
+  <svg {...line}>
+    <circle cx="10.6" cy="10.6" r="6.9" /><path d="M15.7 15.7l5 5" />
+  </svg>
+);
+
+export const BellIcon = () => (
+  <svg {...line}>
+    <path d="M12 3.2a6 6 0 0 0-6 5.6l-.4 4.6-1.5 3.4h15.8l-1.5-3.4-.4-4.6a6 6 0 0 0-6-5.6zM9.3 17.2a2.75 2.75 0 0 0 5.4 0" />
+  </svg>
+);
+
+export const ChatIcon = () => (
+  <svg {...line}>
+    <path d="M12 3.6a8.4 8.4 0 1 1-3.9 15.8l-4.4 1 1.1-4.2A8.4 8.4 0 0 1 12 3.6z" />
+  </svg>
+);
+
+export const PlusIcon = () => (
+  <svg {...line}><path d="M12 5v14M5 12h14" /></svg>
+);
+
+export const ChevronIcon = () => (
+  <svg {...line} width={13} height={13} strokeWidth={2.6}><path d="M5 9l7 7 7-7" /></svg>
+);

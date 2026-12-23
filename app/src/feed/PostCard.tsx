@@ -5,7 +5,7 @@ import { Avatar } from './Avatar';
 import { PostRow } from './PostRow';
 import { formatCount } from './format';
 import { useLongPress } from './useLongPress';
-import { ReplyIcon, RepostIcon, LikeIcon, ViewsIcon, ShareIcon, VerifiedIcon, DotsIcon } from './icons';
+import { ReplyIcon, RepostIcon, LikeIcon, ViewsIcon, BookmarkIcon, ShareIcon, VerifiedIcon, GrokIcon, DotsIcon } from './icons';
 
 export function PostCard({ post }: { post: Post }) {
   const open = useEssio((s) => s.open);
@@ -24,7 +24,9 @@ export function PostCard({ post }: { post: Post }) {
         <div className="post-meta">
           <span className="post-name">{post.author.name}</span>
           {post.author.verified && <VerifiedIcon />}
-          <span className="post-handle">{post.author.handle} · {post.time}</span>
+          <span className="post-handle">{post.author.handle}</span>
+          <span className="post-time">· {post.time}</span>
+          <span className="post-grok"><GrokIcon /></span>
           {/* same action as the hold, for keyboard and VoiceOver */}
           <button className="post-dots" onClick={() => open(post.id)} aria-label="Open Essio for this post">
             <DotsIcon />
@@ -38,7 +40,7 @@ export function PostCard({ post }: { post: Post }) {
           <span className="act"><RepostIcon /> {formatCount(post.stats.reposts)}</span>
           <span className="act"><LikeIcon /> {formatCount(post.stats.likes)}</span>
           <span className="act"><ViewsIcon /> {formatCount(post.stats.views)}</span>
-          <span className="act"><ShareIcon /></span>
+          <span className="act act-pair"><BookmarkIcon /><ShareIcon /></span>
         </div>
         {expanded && (
           <div className="replies">

@@ -72,7 +72,7 @@ Back steps up one level (room → rooms → hub → closed); Escape does the sam
 | Styling | Plain CSS | One stylesheet. |
 | Fonts | Prompt (display), Source Serif 4 (wordmark), system UI (feed) | The first two load from Google Fonts. |
 
-Avatars load from pravatar.cc. Offline, avatars fall back to initials and fonts to system faces.
+Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's face is attached to a political opinion. Offline, avatars fall back to initials and fonts to system faces.
 
 ---
 
@@ -80,10 +80,11 @@ Avatars load from pravatar.cc. Offline, avatars fall back to initials and fonts 
 
 **Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
-**Feed.** A scrollable timeline that resembles X in dim mode. The mock set covers three behaviours:
-- A partisan post (full Enemy Camp and Vibe).
-- A lively post (full Enemy Camp and Vibe).
-- Three mundane posts, for the honest "nothing here" response.
+**Feed.** A scrollable timeline that follows the current X iPhone app (checked December 2026): black background, logo row, topic tabs, Grok, bookmark and share icons, a floating glass tab bar and a compose button. The bars around the timeline are scenery (`feed/XChrome.tsx`) and do nothing when tapped. The mock set covers two behaviours:
+- Six partisan posts on US political and social issues, each with full Enemy Camp and Vibe: ICE, voter ID, guns, trans athletes, taxing billionaires, abortion. Three authors lean left and three lean right.
+- One mundane post, for the honest "nothing here" response.
+
+All political accounts and quotes are invented. Their handles are 16 characters or longer, over X's limit of 15, so they cannot match a real account. No real politician is named.
 
 **Opening Essio.** Hold a post for 480ms. The post shrinks slightly and glows while charging. Scrolling, drifting more than 10px or lifting early cancels it. The "···" button does the same thing for keyboard and VoiceOver users.
 
@@ -91,7 +92,7 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 
 **The drawer.** The feed becomes a drawer with rounded bottom corners, and the Essio space shows underneath.
 - Its height is **fixed in every view**: tabs, author line and five lines of the post (`--peek`).
-- The held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
+- The logo row folds away, and the held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
 - The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
 
 ---
@@ -179,7 +180,7 @@ Types are in `app/src/types.ts`.
       }
     },
     {
-      "id": "p3",
+      "id": "p7",
       "type": "mundane",
       "vibe": null,
       "enemyCamp": null,
