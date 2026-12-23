@@ -92,6 +92,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 - Copy, top to bottom: ESSIO, "Your echo chamber debunker", "Tap anywhere to enter Essio".
 - One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. From then on the front blue voice and the orange one talk in turns, on a loop: three dots add up one by one, stay, and go one by one as the reply begins (2.2s each). The one listening keeps a single dot at 75% size. The bubbles are frosted glass (transmission in `MeshPhysicalMaterial`): the bricks show through, blurred and tinted. The dots stay solid. Otherwise only slow drifting is left.
 - It borrows what comes later: the bricks of the Enemy Camp wall, the blue light, and orange for the other side.
+- The words show first. Starting WebGL blocks the page for a moment, so the 3D scene waits until they are painted, then fades in.
 - A tap works at any moment, even mid-animation. The camera walks in through the gap (0.65s) while the page fades into the feed.
 
 **Feed.** A scrollable timeline that follows the current X iPhone app (checked December 2026): black background, logo row, topic tabs, Grok, bookmark and share icons, a floating glass tab bar and a compose button. The bars around the timeline are scenery (`feed/XChrome.tsx`) and do nothing when tapped. The mock set covers two behaviours:
