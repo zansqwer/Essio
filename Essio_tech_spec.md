@@ -36,6 +36,7 @@ A single-page web app. No server. All data is local mock JSON bundled with the a
 ```
 app/src
 ├─ App.tsx            device frame, feed on top, Essio space underneath
+├─ Intro.tsx          the first page, one big button into the feed
 ├─ store.ts           Zustand store: which post, which view, which camps were visited
 ├─ data/posts.json    mock posts, replies and opposing-camp posts
 ├─ feed/              X-like feed, long press, post and reply rows
@@ -50,11 +51,14 @@ app/src
    ├─ stage.ts        shared renderer and frame loop
    ├─ models.ts       the clay-style props
    ├─ scenes.ts       single-prop scene and vibe icons
+   ├─ introScene.ts   the echo chamber on the first page
    └─ campWorld.ts    wall, camp ring, campfire, camera
 ```
 
 ### View flow
 ```
+intro ──tap──▶ closed (the feed)
+
 closed ──hold──▶ hub ──▶ scan ─┬─ camp ─▶ crossing ─▶ rooms ⇄ room
                                ├─ vibe ─▶ vibe
                                └─ no data for this post ─▶ nothing
@@ -84,6 +88,12 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 
 **Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
+**Intro.** Every load starts on an introduction page, before the feed. The whole screen is one button.
+- Copy, top to bottom: ESSIO, "Your echo chamber debunker", "Hold any post to look underneath" (beside a tiny post being held down), "Tap anywhere to enter Essio".
+- One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. After that only slow drifting is left.
+- It borrows what comes later: the bricks of the Enemy Camp wall, the blue light, and orange for the other side.
+- A tap works at any moment, even mid-animation. The camera walks in through the gap (0.65s) while the page fades into the feed.
+
 **Feed.** A scrollable timeline that follows the current X iPhone app (checked December 2026): black background, logo row, topic tabs, Grok, bookmark and share icons, a floating glass tab bar and a compose button. The bars around the timeline are scenery (`feed/XChrome.tsx`) and do nothing when tapped. The mock set covers two behaviours:
 - Seven partisan posts on US political and social issues, each with full Enemy Camp and Vibe: AI and NVIDIA, voter ID, ICE, trans athletes, guns, abortion, taxing billionaires. Three authors lean left and four lean right. The feed alternates between them, starting with an invented investor who quotes an invented senator's call to rein in AI and disagrees with it. In that post, agreement and serious talk far outweigh sarcasm. Bot accounts are balanced too: one left-styled, one right-styled, the rest without politics.
 - One mundane post, whose Enemy Camp gives the honest "nothing here" response. Its Vibe forecast still shows its replies.
@@ -92,7 +102,7 @@ All political accounts and quotes are invented. Their handles are 16 characters 
 
 **Opening Essio.** Hold a post for 480ms. The post shrinks slightly and glows while charging. Scrolling, drifting more than 10px or lifting early cancels it. The "···" button does the same thing for keyboard and VoiceOver users.
 
-The feed shows no instruction about holding. That explanation will live outside the Essio interface.
+The feed shows no instruction about holding. That explanation is on the intro page only.
 
 After a hold, the click produced by lifting the finger must be ignored. Otherwise it lands on whatever has just appeared and closes Essio immediately.
 
@@ -163,7 +173,7 @@ The rooms are pre-sorted in the mock data by emotion and form, never by stance. 
 
 **Text.** Posts are always HTML, never 3D, so they stay legible. Only the camp names and subtitles live in the scene, and each camp also has a real button with an accessible label.
 
-**Reduced motion.** When the system asks for less motion, the wall is skipped and props hold still.
+**Reduced motion.** When the system asks for less motion, the wall is skipped and props hold still. The intro shows the chamber already open.
 
 ---
 

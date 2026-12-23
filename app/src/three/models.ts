@@ -10,7 +10,7 @@ const font = new FontLoader().parse(fontData as unknown as FontData);
 
 export type ModelId =
   | 'camp' | 'scanner' | 'bomb' | 'scales' | 'clown' | 'skull'
-  | 'glasses' | 'bubbles' | 'thumb' | 'clear';
+  | 'glasses' | 'bubbles' | 'bubble' | 'thumb' | 'clear';
 
 type V3 = [number, number, number];
 
@@ -300,6 +300,13 @@ const builders: Record<ModelId, (p: THREE.Group, k: Kit) => void> = {
     }
     put(g, box(0.42, 0.2, 0.22, 0.09), k.a, [0, 0.2, 0]);
     put(p, box(1.1, 0.44, 0.8, 0.12), k.b, [0, 0.2, 0]);
+  },
+  bubble(p, k) {
+    const tail = new THREE.Shape();
+    tail.moveTo(-0.72, -0.55).lineTo(-0.22, -0.55).lineTo(-0.66, -1.02).closePath();
+    put(p, slab(roundRect(2.2, 1.3, 0.38), 0.34, 0.1), k.g, [0, 1, 0]);
+    put(p, slab(tail, 0.22, 0.07), k.g, [0, 1, 0]);
+    for (let i = 0; i < 3; i++) put(p, ball(0.15), k.a, [-0.5 + i * 0.5, 1, 0.26]);
   },
   bubbles(p, k) {
     const bubble = (w: number, h: number, tail: number) => {

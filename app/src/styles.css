@@ -165,6 +165,39 @@ button.act::after { content: ''; position: absolute; inset: -6px -10px; } /* 46p
 .replies { margin: 4px 0 0 -8px; }
 .feed-end { padding: 30px; text-align: center; color: var(--dim); }
 
+/* ---------- intro ---------- */
+.feed-host { display: contents; }
+.intro {
+  position: absolute; z-index: 15; inset: 0; width: 100%; overflow: hidden; text-align: center;
+  display: flex; flex-direction: column; align-items: center;
+  padding: var(--safe-top) 24px calc(var(--safe-bottom) + 22px);
+  background: linear-gradient(180deg, #2a2a32, var(--ink) 80%);
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.intro:focus-visible { outline-offset: -4px; }
+.intro.leaving { opacity: 0; transition: opacity 0.4s 0.25s ease-in; }
+.intro3d { flex: 1; min-height: 0; width: calc(100% + 48px); margin: 0 -24px -14px; mask-image: linear-gradient(0deg, transparent, #000 26%); -webkit-mask-image: linear-gradient(0deg, transparent, #000 26%); }
+.intro-name, .intro-line, .intro-how, .intro-tap { position: relative; animation: rise 0.6s var(--spring) both; }
+.intro-name { font: 700 46px/1 var(--display); letter-spacing: 0.07em; margin-right: -0.07em; }
+.intro-line { margin-top: 10px; font: 600 19px/1.3 var(--display); color: #8fd0ff; animation-delay: 0.1s; }
+.intro-how { display: flex; align-items: center; gap: 12px; margin-top: 30px; font-size: 15px; color: #d5dade; animation-delay: 0.2s; }
+.intro-tap { margin-top: 34px; font-size: 13.5px; color: #a3a9af; animation-delay: 0.3s; }
+.leaving > :not(.intro3d) { opacity: 0; animation: none; transition: opacity 0.2s; }
+/* a tiny post being held down */
+.intro-post {
+  position: relative; width: 34px; height: 26px; border-radius: 7px; background: #15181c; box-shadow: 0 0 0 1px #3a4046;
+  animation: held 2.6s ease-in-out infinite;
+}
+.intro-post::before, .intro-post::after { content: ''; position: absolute; left: 7px; height: 3px; border-radius: 2px; background: #6d757c; }
+.intro-post::before { top: 8px; width: 20px; }
+.intro-post::after { top: 14px; width: 13px; }
+.intro-post i {
+  position: absolute; right: 1px; bottom: -4px; width: 14px; height: 14px; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85); animation: press 2.6s ease-in-out infinite;
+}
+@keyframes held { 0%, 25%, 90%, 100% { transform: none; box-shadow: 0 0 0 1px #3a4046; } 45%, 75% { transform: scale(0.93); box-shadow: 0 0 0 1px #6ec3ff, 0 0 16px 2px rgba(29, 155, 240, 0.8); } }
+@keyframes press { 0%, 15%, 95%, 100% { opacity: 0; transform: scale(1.5); } 30%, 80% { opacity: 1; transform: none; } }
+
 /* ---------- the space ---------- */
 .space {
   position: absolute; inset: 0; display: flex; flex-direction: column;

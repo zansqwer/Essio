@@ -1,20 +1,25 @@
+import { useCallback, useState } from 'react';
 import data from './data/posts.json';
 import type { Post } from './types';
 import { useEssio } from './store';
 import { Feed } from './feed/Feed';
 import { EssioSpace } from './essio/EssioSpace';
+import { Intro } from './Intro';
 
 const posts = data.posts as Post[];
 
 export default function App() {
   const view = useEssio((s) => s.view);
   const postId = useEssio((s) => s.postId);
+  const [intro, setIntro] = useState(true);
+  const enter = useCallback(() => setIntro(false), []);
 
   return (
     <div className="device">
       <main className={`screen view-${view}`}>
         <EssioSpace post={posts.find((p) => p.id === postId) ?? posts[0]} />
-        <Feed posts={posts} />
+        {intro && <Intro onDone={enter} />}
+        <div className="feed-host" inert={intro}><Feed posts={posts} /></div>
         <div className="statusbar" aria-hidden="true">
           <span>9:41</span>
           <svg width="66" height="14" viewBox="0 0 66 14" fill="currentColor">

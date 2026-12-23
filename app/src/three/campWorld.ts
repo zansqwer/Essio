@@ -36,12 +36,13 @@ export function facing(i: number, from: number) {
   return a + Math.round((from - a) / (Math.PI * 2)) * Math.PI * 2;
 }
 
-const rnd = (i: number, s: number) => {
+export const rnd = (i: number, s: number) => {
   const x = Math.sin(i * 127.1 + s * 311.7) * 43758.5;
   return x - Math.floor(x);
 };
 
-function floor() {
+/** A round floor that fades out at its edge. */
+export function floor(color: string, radius: number) {
   const c = document.createElement('canvas');
   c.width = c.height = 256;
   const ctx = c.getContext('2d')!;
@@ -52,9 +53,9 @@ function floor() {
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, 256, 256);
   const mat = new THREE.MeshStandardMaterial({
-    color: '#3a2a26', roughness: 0.95, transparent: true, alphaMap: new THREE.CanvasTexture(c),
+    color, roughness: 0.95, transparent: true, alphaMap: new THREE.CanvasTexture(c),
   });
-  const m = new THREE.Mesh(new THREE.CircleGeometry(10, 64), mat);
+  const m = new THREE.Mesh(new THREE.CircleGeometry(radius, 64), mat);
   m.rotation.x = -Math.PI / 2;
   m.receiveShadow = true;
   return m;
@@ -129,7 +130,7 @@ export function campWorldScene(
 ): StageItem {
   const scene = new THREE.Scene();
   const sun = addLights(scene, 7);
-  scene.add(floor());
+  scene.add(floor('#3a2a26', 10));
 
   // ---- the four camps on an oval ring ----
   const RX = 2.5, RZ = 4.7, SCALE = 0.84;
