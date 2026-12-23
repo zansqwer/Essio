@@ -89,7 +89,9 @@ export function Feed({ posts }: { posts: Post[] }) {
           onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={settle}
         />
       )}
-      {!everOpened && <div className="hint">Hold any post to look underneath</div>}
+      {!everOpened && (
+        <div className="hint"><span className="hint-post" aria-hidden="true"><i /></span>Hold any post to look underneath</div>
+      )}
     </div>
   );
 }

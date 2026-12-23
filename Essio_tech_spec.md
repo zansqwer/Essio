@@ -102,7 +102,7 @@ All political accounts and quotes are invented. Their handles are 16 characters 
 
 **Opening Essio.** Hold a post for 480ms. The post shrinks slightly and glows while charging. Scrolling, drifting more than 10px or lifting early cancels it. The "···" button does the same thing for keyboard and VoiceOver users.
 
-Until the user opens Essio for the first time, a small label floats over the feed: "Hold any post to look underneath". It then stays away until reload.
+Until the user opens Essio for the first time, a small label floats over the feed: "Hold any post to look underneath", beside a tiny post being held down. It then stays away until reload.
 
 After a hold, the click produced by lifting the finger must be ignored. Otherwise it lands on whatever has just appeared and closes Essio immediately.
 
