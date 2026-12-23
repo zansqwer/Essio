@@ -90,7 +90,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 
 **Intro.** Every load starts on an introduction page, before the feed. The whole screen is one button.
 - Copy, top to bottom: ESSIO, "Your echo chamber debunker", "Tap anywhere to enter Essio".
-- One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. From then on the front blue voice and the orange one talk in turns, on a loop: three dots add up one by one, stay, and go one by one as the reply begins (2.2s each). The one listening keeps a single dot at 75% size. Otherwise only slow drifting is left.
+- One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. From then on the front blue voice and the orange one talk in turns, on a loop: three dots add up one by one, stay, and go one by one as the reply begins (2.2s each). The one listening keeps a single dot at 75% size. The bubbles are frosted glass (transmission in `MeshPhysicalMaterial`): the bricks show through, blurred and tinted. The dots stay solid. Otherwise only slow drifting is left.
 - It borrows what comes later: the bricks of the Enemy Camp wall, the blue light, and orange for the other side.
 - A tap works at any moment, even mid-animation. The camera walks in through the gap (0.65s) while the page fades into the feed.
 
