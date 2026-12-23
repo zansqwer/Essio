@@ -123,7 +123,7 @@ This is where the 3D budget goes.
 
 1. The user taps **Enemy Camp** in the hub, and a scan plays (2.1s). Three search lines take turns, then the wall breaks. Later visits to the same post skip steps 1 and 2.
 2. **Break the wall (2.3s).** A brick wall rumbles, then bursts outward past the camera, which pushes through. Only the campfire and the empty ground show behind it.
-3. **The camps.** The wall and the camps are **one continuous scene**, with no cut. Once the bricks have flown past, the four camps and their names fade in together (0.8s). They stand in a ring around a campfire, two large in front and two smaller behind. Names always show, even when another camp stands in front.
+3. **The camps.** The wall and the camps are **one continuous scene**, with no cut. Once the bricks have flown past, the four camps and their names fade in together (from 1.45s to 2.3s). They stand in a ring around a campfire, two large in front and two smaller behind. Names always show, even when another camp stands in front.
 
 | Camp | Data key | Prop |
 |------|----------|------|

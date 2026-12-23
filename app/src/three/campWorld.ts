@@ -5,7 +5,7 @@ import { box, buildModel, flame, Kit, put, type ModelId } from './models';
 export const CROSS_MS = 2300;
 export const ENTER_MS = 520;
 /** The camps fade in once the bricks have flown past, in seconds from the start of the crossing. */
-const REVEAL = [1.5, CROSS_MS / 1000];
+const REVEAL = [1.45, CROSS_MS / 1000];
 const STEP = Math.PI / 4;
 const UI_FONT = "-apple-system, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif";
 
