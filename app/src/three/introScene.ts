@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { addLights, type StageItem } from './stage';
-import { box, buildModel, Kit } from './models';
+import { box, Kit } from './kit';
+import { buildModel } from './models';
 import { floor, rnd } from './campWorld';
 
 export const LEAVE_MS = 650;

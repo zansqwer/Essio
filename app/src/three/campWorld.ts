@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { addLights, type StageItem } from './stage';
-import { box, buildModel, flame, Kit, put, type ModelId } from './models';
+import { box, Kit, put } from './kit';
+import { buildModel, flame, type ModelId } from './models';
 
 export const CROSS_MS = 2300;
 export const ENTER_MS = 520;
@@ -66,7 +67,7 @@ export function floor(color: string, radius: number) {
  * do not show through while it is half transparent.
  */
 function fader(model: THREE.Object3D, kit: Kit) {
-  const mats = [kit.a, kit.b, kit.c, kit.g];
+  const mats = kit.materials;
   const depthOnly = new THREE.MeshBasicMaterial({ colorWrite: false, transparent: true });
   const meshes: THREE.Mesh[] = [];
   model.traverse((o) => { if (o instanceof THREE.Mesh) meshes.push(o); });
@@ -85,7 +86,8 @@ function fader(model: THREE.Object3D, kit: Kit) {
     for (const g of ghosts) g.visible = opacity > 0 && !done;
     for (const mat of mats) {
       mat.opacity = opacity;
-      if (!done) continue;
+      // a textured material would need a new shader here, a visible stutter; it stays blended
+      if (!done || mat.bumpMap || mat.map) continue;
       mat.transparent = false;
       mat.needsUpdate = true;
     }

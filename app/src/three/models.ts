@@ -1,8 +1,9 @@
 import * as THREE from 'three';
-import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { TextGeometry } from 'three/examples/jsm/geometries/TextGeometry.js';
 import { FontLoader, type FontData } from 'three/examples/jsm/loaders/FontLoader.js';
 import fontData from 'three/examples/fonts/helvetiker_bold.typeface.json';
+import { bombMaterials } from './surfaces';
+import { bake, ball, box, group, Kit, put, rod, roundRect, slab, tube, type V3 } from './kit';
 
 // Clay-style game props. Everything is modelled facing +z, standing on y = 0.
 
@@ -11,90 +12,6 @@ const font = new FontLoader().parse(fontData as unknown as FontData);
 export type ModelId =
   | 'camp' | 'scanner' | 'bomb' | 'scales' | 'clown' | 'skull'
   | 'glasses' | 'bubbles' | 'bubble' | 'thumb' | 'clear';
-
-type V3 = [number, number, number];
-
-/** Four shared materials per prop; `tint` eases between stone grey and lit ivory. */
-export class Kit {
-  a = new THREE.MeshStandardMaterial({ roughness: 0.5 });
-  b = new THREE.MeshStandardMaterial({ roughness: 0.62 });
-  c = new THREE.MeshStandardMaterial({ roughness: 0.55 });
-  g = new THREE.MeshStandardMaterial({ roughness: 0.4 });
-  private k: number;
-  private accent: THREE.Color;
-
-  constructor(accent: string, lit: boolean) {
-    this.accent = new THREE.Color(accent);
-    this.k = lit ? 1 : 0;
-    this.apply();
-  }
-  tint(lit: boolean, dt: number) {
-    const target = lit ? 1 : 0;
-    if (this.k === target) return;
-    this.k += (target - this.k) * Math.min(1, dt * 7);
-    if (Math.abs(this.k - target) < 0.005) this.k = target;
-    this.apply();
-  }
-  private apply() {
-    const mix = (m: THREE.MeshStandardMaterial, off: string, on: THREE.Color | string) =>
-      m.color.set(off).lerp(new THREE.Color(on), this.k);
-    mix(this.a, '#8b8d91', '#f3efe6');
-    mix(this.b, '#63656a', '#aaa59a');
-    mix(this.c, '#2b2c30', '#35302f');
-    mix(this.g, '#a9abb0', this.accent);
-    this.g.emissive.copy(this.accent);
-    this.g.emissiveIntensity = this.k * 0.28;
-  }
-}
-
-function put(
-  parent: THREE.Object3D, geo: THREE.BufferGeometry, mat: THREE.Material,
-  pos: V3 = [0, 0, 0], rot: V3 = [0, 0, 0], scale: V3 = [1, 1, 1],
-) {
-  const m = new THREE.Mesh(geo, mat);
-  m.position.set(...pos);
-  m.rotation.set(...rot);
-  m.scale.set(...scale);
-  m.castShadow = m.receiveShadow = true;
-  parent.add(m);
-  return m;
-}
-
-function group(parent: THREE.Object3D, pos: V3, rot: V3 = [0, 0, 0], s = 1) {
-  const g = new THREE.Group();
-  g.position.set(...pos);
-  g.rotation.set(...rot);
-  g.scale.setScalar(s);
-  parent.add(g);
-  return g;
-}
-
-const box = (w: number, h: number, d: number, r = 0.07) =>
-  new RoundedBoxGeometry(w, h, d, 4, Math.min(r, w / 2.01, h / 2.01, d / 2.01));
-const ball = (r: number) => new THREE.SphereGeometry(r, 40, 28);
-const rod = (r1: number, r2: number, h: number) => new THREE.CylinderGeometry(r1, r2, h, 28);
-
-function slab(shape: THREE.Shape, depth: number, bevel = 0.05) {
-  const g = new THREE.ExtrudeGeometry(shape, {
-    depth, bevelEnabled: true, bevelSize: bevel, bevelThickness: bevel, bevelSegments: 5, curveSegments: 20,
-  });
-  return g.translate(0, 0, -depth / 2);
-}
-
-function roundRect(w: number, h: number, r: number) {
-  const s = new THREE.Shape();
-  const x = w / 2, y = h / 2;
-  s.moveTo(-x + r, -y).lineTo(x - r, -y).quadraticCurveTo(x, -y, x, -y + r)
-    .lineTo(x, y - r).quadraticCurveTo(x, y, x - r, y)
-    .lineTo(-x + r, y).quadraticCurveTo(-x, y, -x, y - r)
-    .lineTo(-x, -y + r).quadraticCurveTo(-x, -y, -x + r, -y);
-  return s;
-}
-
-function tube(points: V3[], r: number) {
-  const curve = new THREE.CatmullRomCurve3(points.map((p) => new THREE.Vector3(...p)));
-  return new THREE.TubeGeometry(curve, 28, r, 12);
-}
 
 /** Cobbled plinth with the name embossed on the front edge. */
 function base(p: THREE.Object3D, k: Kit, label: string) {
@@ -209,10 +126,11 @@ const builders: Record<ModelId, (p: THREE.Group, k: Kit) => void> = {
     put(g, ball(0.15), k.g, [1.03, 1.85, -0.15]);
   },
   bomb(p, k) {
-    put(p, ball(0.98), k.a, [0, 1.0, 0]);
-    put(p, new THREE.TorusGeometry(0.99, 0.055, 14, 64), k.b, [0, 1, 0], [Math.PI / 2, 0, 0]);
-    put(p, rod(0.27, 0.31, 0.3), k.b, [0.33, 1.98, 0], [0, 0, -0.33]);
-    put(p, tube([[0.38, 2.08, 0], [0.52, 2.38, 0], [0.86, 2.42, 0.05], [1.0, 2.18, 0.1]], 0.06), k.c);
+    const { iron, metal, rope } = bombMaterials(k);
+    put(p, ball(0.98), iron, [0, 1.0, 0]);
+    put(p, new THREE.TorusGeometry(0.99, 0.055, 14, 64), metal, [0, 1, 0], [Math.PI / 2, 0, 0]);
+    put(p, rod(0.27, 0.31, 0.3), metal, [0.33, 1.98, 0], [0, 0, -0.33]);
+    put(p, tube([[0.38, 2.08, 0], [0.52, 2.38, 0], [0.86, 2.42, 0.05], [1.0, 2.18, 0.1]], 0.06), rope);
     put(p, new THREE.IcosahedronGeometry(0.2), k.g, [1.02, 2.12, 0.1]);
     for (let i = 0; i < 6; i++) {
       const a = (i / 6) * Math.PI * 2;
@@ -352,7 +270,8 @@ export function buildModel(id: ModelId, kit: Kit, withBase = true) {
   builders[id](g, kit);
   const label = LABELS[id];
   if (withBase && label) base(g, kit, label);
+  if (id === 'bomb') bake(g);
   return g;
 }
 
-export { put, box, flame };
+export { flame };

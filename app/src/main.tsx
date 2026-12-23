@@ -12,3 +12,4 @@ createRoot(document.getElementById('root')!).render(
 );
 
 setTimeout(() => warmUp(propScene('camp', '#ff5a24')), 500);
+setTimeout(() => warmUp(propScene('bomb', '#ff6a1f')), 3200); // its painted surface and own shader

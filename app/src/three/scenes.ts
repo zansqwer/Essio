@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { addLights, type StageItem } from './stage';
-import { buildModel, Kit, type ModelId } from './models';
+import { Kit } from './kit';
+import { buildModel, type ModelId } from './models';
 
 function fitOrtho(cam: THREE.OrthographicCamera, halfW: number, halfH: number) {
   return (w: number, h: number) => {

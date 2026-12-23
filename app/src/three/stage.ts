@@ -106,7 +106,8 @@ export function mountStage(canvas: HTMLCanvasElement, stage: StageItem) {
       if (o instanceof THREE.Mesh) {
         o.geometry.dispose();
         (o.material as THREE.MeshStandardMaterial).alphaMap?.dispose();
-        (o.material as THREE.MeshStandardMaterial).map?.dispose();
+        const map = (o.material as THREE.MeshStandardMaterial).map;
+        if (!map?.userData.shared) map?.dispose();
         (o.material as THREE.Material).dispose();
       }
     });
