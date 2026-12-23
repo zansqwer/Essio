@@ -1,6 +1,172 @@
 {
   "posts": [
     {
+      "id": "p8",
+      "type": "partisan",
+      "author": {
+        "handle": "@sen_ruth_calloway_",
+        "name": "Sen. Ruth Calloway",
+        "avatarColor": "#1d9bf0",
+        "verified": true,
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=sen_ruth_calloway_&backgroundColor=ffd5dc"
+      },
+      "time": "1h",
+      "text": "NVIDIA sells most of the chips behind AI. Its investors get richer while your power bill climbs and your job is on the line. Break its grip, freeze new giant data centers and make Big Tech pay. Enough.",
+      "stats": {
+        "replies": 24600,
+        "reposts": 3100,
+        "likes": 9800,
+        "views": 9400000
+      },
+      "vibe": {
+        "summary": "Jokes and hard questions are swamping the few people who agree with her.",
+        "shade": 54,
+        "serious": 39,
+        "agree": 7,
+        "bots": 16
+      },
+      "replies": [
+        {
+          "handle": "@devon_ships_on_friday",
+          "name": "Devon",
+          "avatarColor": "#7856ff",
+          "time": "58m",
+          "likes": 7210,
+          "text": "can't wait for this to be enforced by a committee that prints its emails",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=devon_ships_on_friday&backgroundColor=c0aede",
+          "category": "shade"
+        },
+        {
+          "handle": "@anita_grid_engineer_",
+          "name": "Anita",
+          "avatarColor": "#1d9bf0",
+          "time": "54m",
+          "likes": 4380,
+          "text": "Grid engineer here. Data centers used about 4.4% of US electricity in 2023. That's growing fast, but old wires and storm repairs are on your bill too. A freeze doesn't fix those.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=anita_grid_engineer_&backgroundColor=d1d4f9",
+          "category": "serious"
+        },
+        {
+          "handle": "@curtis_reads_the_replies",
+          "name": "Curtis",
+          "avatarColor": "#f4512c",
+          "time": "51m",
+          "likes": 6150,
+          "text": "posted from a phone, sorted by an algorithm, spellchecked by AI. powerful stuff",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=curtis_reads_the_replies&backgroundColor=b6e3f4",
+          "category": "shade"
+        },
+        {
+          "handle": "@mei_builds_small_models",
+          "name": "Mei",
+          "avatarColor": "#00ba7c",
+          "time": "47m",
+          "likes": 3920,
+          "text": "I run a four-person startup. Rules this heavy are easy for the giants to pay for and impossible for me. How does that loosen anyone's grip?",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mei_builds_small_models&backgroundColor=ffdfbf",
+          "category": "serious"
+        },
+        {
+          "handle": "@gary_owns_one_share",
+          "name": "Gary",
+          "avatarColor": "#f91880",
+          "time": "43m",
+          "likes": 5480,
+          "text": "as the owner of exactly one share of NVIDIA, I'd like to apologize to the working class",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gary_owns_one_share&backgroundColor=ffd5dc",
+          "category": "shade"
+        },
+        {
+          "handle": "@paula_union_electrician",
+          "name": "Paula",
+          "avatarColor": "#ffad1f",
+          "time": "36m",
+          "likes": 2870,
+          "text": "Union electrician. Data centers are the best work my local has had in years. Make them pay for their own power, sure. But a freeze lays off my crew.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=paula_union_electrician&backgroundColor=c0aede",
+          "category": "serious"
+        },
+        {
+          "handle": "@ai_profits_daily_40718",
+          "name": "AI Profits Daily",
+          "avatarColor": "#7856ff",
+          "time": "29m",
+          "likes": 5,
+          "text": "This AI bot made me $12,000 in ONE week 🚀🚀 DM “CHIP” to start",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ai_profits_daily_40718&backgroundColor=d1d4f9",
+          "category": "bots"
+        },
+        {
+          "handle": "@lorraine_pays_the_bills",
+          "name": "Lorraine",
+          "avatarColor": "#1d9bf0",
+          "time": "22m",
+          "likes": 310,
+          "text": "She's right. My electric bill is up again and nobody asked my town if we wanted that thing.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lorraine_pays_the_bills&backgroundColor=b6e3f4",
+          "category": "agree"
+        }
+      ],
+      "enemyCamp": {
+        "meltingDown": [
+          {
+            "handle": "@brock_all_in_on_chips",
+            "name": "Brock",
+            "text": "FREEZE data centers?? FREEZE them?? We are in a RACE. You don't win a race by SITTING DOWN. I am yelling in my CAR right now",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=brock_all_in_on_chips&backgroundColor=ffdfbf"
+          },
+          {
+            "handle": "@tina_retires_in_2031",
+            "name": "Tina",
+            "text": "that “investor” is ME. I'm a SCHOOL NURSE. it's in my RETIREMENT FUND. stop talking about me like I own a YACHT",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=tina_retires_in_2031&backgroundColor=ffd5dc"
+          }
+        ],
+        "arguing": [
+          {
+            "handle": "@raj_mehta_chip_policy",
+            "name": "Raj Mehta",
+            "text": "Big isn't the same as illegal. Google and Amazon design their own AI chips, and AMD sells them too. If NVIDIA is blocking rivals, prove it in court. Don't punish a company because customers keep picking it.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=raj_mehta_chip_policy&backgroundColor=c0aede"
+          },
+          {
+            "handle": "@walter_dunn_energy_desk",
+            "name": "Walter Dunn",
+            "text": "Berkeley Lab put data centers at 4.4% of US electricity in 2023, and 6.7% to 12% by 2028. That's a case for building more power plants. Freeze it here and the same servers go up in another country, along with the jobs.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=walter_dunn_energy_desk&backgroundColor=d1d4f9"
+          }
+        ],
+        "funny": [
+          {
+            "handle": "@skip_still_uses_a_fax",
+            "name": "Skip",
+            "text": "finally, a senator brave enough to stand up to my graphics card",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=skip_still_uses_a_fax&backgroundColor=b6e3f4"
+          },
+          {
+            "handle": "@noreen_vs_the_printer",
+            "name": "Noreen",
+            "text": "AI can't take my job. it would have to find the shared drive first",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=noreen_vs_the_printer&backgroundColor=ffdfbf"
+          }
+        ],
+        "attacking": [
+          {
+            "handle": "@vince_tells_it_raw",
+            "name": "Vince",
+            "text": "You couldn't name one thing a chip does, Ruth. You heard “big company” and started typing.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vince_tells_it_raw&backgroundColor=ffd5dc"
+          },
+          {
+            "handle": "@heidi_has_zero_patience",
+            "name": "Heidi",
+            "text": "Thirty years in government and the only thing you've ever built is a press release. Sit down.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=heidi_has_zero_patience&backgroundColor=c0aede"
+          }
+        ]
+      }
+    },
+    {
       "id": "p2",
       "type": "partisan",
       "author": {
