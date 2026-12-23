@@ -20,16 +20,12 @@ export function Intro({ onDone }: { onDone: () => void }) {
     <button
       className={`intro ${leaving ? 'leaving' : ''}`}
       onClick={() => setLeaving(true)}
-      aria-label="Essio: Your echo chamber debunker. Hold any post to look underneath. Tap anywhere to enter Essio."
+      aria-label="Essio: Your echo chamber debunker. Tap anywhere to enter Essio."
     >
       <span className="space-glow" />
       <canvas ref={canvas} className="intro3d" />
       <span className="intro-name">ESSIO</span>
       <span className="intro-line">Your echo chamber debunker</span>
-      <span className="intro-how">
-        <span className="intro-post"><i /></span>
-        Hold any post to look underneath
-      </span>
       <span className="intro-tap">Tap anywhere to enter Essio</span>
     </button>
   );

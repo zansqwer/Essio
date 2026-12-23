@@ -1,4 +1,4 @@
-import { useEffect, useRef, type MouseEvent, type PointerEvent } from 'react';
+import { useEffect, useRef, useState, type MouseEvent, type PointerEvent } from 'react';
 import type { Post } from '../types';
 import { useEssio } from '../store';
 import { PostCard } from './PostCard';
@@ -18,6 +18,7 @@ export function Feed({ posts }: { posts: Post[] }) {
   const scroller = useRef<HTMLDivElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
   const drag = useRef({ active: false, moved: false, from: 0, height: 0, y: 0, t: 0, v: 0 });
+  const [everOpened, setEverOpened] = useState(false);
 
   // Pull the lifted drawer down: it follows the finger, then closes or springs back.
   const settle = () => {
@@ -61,6 +62,7 @@ export function Feed({ posts }: { posts: Post[] }) {
   // Bring the held post under the tabs (the logo row folds away, 44px) while the space is open, then put the feed back.
   useEffect(() => {
     if (!isOpen) return;
+    setEverOpened(true);
     const el = scroller.current!;
     const before = el.scrollTop;
     const post = document.getElementById(`post-${postId}`)!;
@@ -87,6 +89,7 @@ export function Feed({ posts }: { posts: Post[] }) {
           onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={settle}
         />
       )}
+      {!everOpened && <div className="hint">Hold any post to look underneath</div>}
     </div>
   );
 }

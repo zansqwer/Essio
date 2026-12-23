@@ -89,7 +89,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 **Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
 **Intro.** Every load starts on an introduction page, before the feed. The whole screen is one button.
-- Copy, top to bottom: ESSIO, "Your echo chamber debunker", "Hold any post to look underneath" (beside a tiny post being held down), "Tap anywhere to enter Essio".
+- Copy, top to bottom: ESSIO, "Your echo chamber debunker", "Tap anywhere to enter Essio".
 - One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. After that only slow drifting is left.
 - It borrows what comes later: the bricks of the Enemy Camp wall, the blue light, and orange for the other side.
 - A tap works at any moment, even mid-animation. The camera walks in through the gap (0.65s) while the page fades into the feed.
@@ -102,7 +102,7 @@ All political accounts and quotes are invented. Their handles are 16 characters 
 
 **Opening Essio.** Hold a post for 480ms. The post shrinks slightly and glows while charging. Scrolling, drifting more than 10px or lifting early cancels it. The "···" button does the same thing for keyboard and VoiceOver users.
 
-The feed shows no instruction about holding. That explanation is on the intro page only.
+Until the user opens Essio for the first time, a small label floats over the feed: "Hold any post to look underneath". It then stays away until reload.
 
 After a hold, the click produced by lifting the finger must be ignored. Otherwise it lands on whatever has just appeared and closes Essio immediately.
 
@@ -110,7 +110,7 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 - Its height is **fixed in every view**: tabs, author line and five lines of the post (`--peek`).
 - The logo row folds away, and the held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
 - Pulling the drawer down closes Essio from any view. It follows the finger, closes after 90px or a quick flick, and otherwise springs back. A tap on the drawer also closes it.
-- The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp. Both are kept soft at 55% strength (`--glow-level`). The wordmark and the hold glow use the same blue family.
+- The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp. Both are kept soft at 55% strength (`--glow-level`). The wordmark, the hold glow and the hold label use the same blue family.
 - The hub lists Vibe forecast first, then Enemy Camp.
 - Scrolled content fades out behind the Essio header instead of being cut at its edge.
 - The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
