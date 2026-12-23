@@ -69,7 +69,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   border-radius: 0 0 46px 46px;
   box-shadow: 0 1px 0 1px rgba(255, 255, 255, 0.24), 0 8px 44px 6px rgba(var(--glow), calc(0.75 * var(--glow-level)));
 }
-.screen:has(.hostile) { --glow: 226, 62, 22; --glow-level: 1; }
+.screen:has(.hostile) { --glow: 226, 62, 22; }
 .sheet-inner { position: absolute; inset: 0 0 auto; height: 100vh; height: 100dvh; }
 @media (min-width: 500px) and (min-height: 500px) { .sheet-inner { height: min(852px, 100vh - 48px); } }
 .sheet-return { position: absolute; inset: 0; width: 100%; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; background: linear-gradient(0deg, var(--feed) 16px, transparent 34px); }
