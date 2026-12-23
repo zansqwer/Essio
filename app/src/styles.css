@@ -164,13 +164,6 @@ button.act::after { content: ''; position: absolute; inset: -6px -10px; } /* 46p
 .replies { margin: 4px 0 0 -8px; }
 .feed-end { padding: 30px; text-align: center; color: var(--dim); }
 
-.hint {
-  position: absolute; z-index: 3; left: 50%; bottom: calc(var(--safe-bottom) + 152px); transform: translateX(-50%);
-  padding: 11px 20px; border-radius: 99px; white-space: nowrap; pointer-events: none;
-  font: 500 14.5px var(--display); color: #dff1ff;
-  background: rgba(10, 34, 54, 0.92); box-shadow: 0 0 0 1px rgba(110, 195, 255, 0.4), 0 6px 30px rgba(29, 155, 240, 0.45);
-}
-
 /* ---------- the space ---------- */
 .space {
   position: absolute; inset: 0; display: flex; flex-direction: column;
