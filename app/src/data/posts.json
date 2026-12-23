@@ -1,172 +1,6 @@
 {
   "posts": [
     {
-      "id": "p1",
-      "type": "partisan",
-      "author": {
-        "handle": "@dana_whitlock_writes",
-        "name": "Dana Whitlock",
-        "avatarColor": "#1d9bf0",
-        "verified": true,
-        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dana_whitlock_writes&backgroundColor=ffdfbf"
-      },
-      "time": "2h",
-      "text": "Masked agents grabbing a line cook out of a kitchen at 6am is not “border security.” He's been here 19 years. His kids go to school with mine. Abolish ICE and stop pretending this is normal.",
-      "stats": {
-        "replies": 8412,
-        "reposts": 6130,
-        "likes": 41200,
-        "views": 5300000
-      },
-      "vibe": {
-        "summary": "Angry jokes about ICE are drowning out the few people discussing the law.",
-        "shade": 46,
-        "serious": 22,
-        "agree": 32,
-        "bots": 17
-      },
-      "replies": [
-        {
-          "handle": "@marisol_on_the_block",
-          "name": "Marisol",
-          "avatarColor": "#7856ff",
-          "time": "2h",
-          "likes": 3204,
-          "text": "“we're only going after the worst of the worst” and it's the guy who makes the soup",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=marisol_on_the_block&backgroundColor=ffd5dc",
-          "category": "shade"
-        },
-        {
-          "handle": "@lupe_and_the_twins",
-          "name": "Lupe",
-          "avatarColor": "#00ba7c",
-          "time": "1h",
-          "likes": 2015,
-          "text": "All of this. My kids' best friend stopped coming to school in March and nobody will say why.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lupe_and_the_twins&backgroundColor=ffd5dc",
-          "category": "agree"
-        },
-        {
-          "handle": "@ben_adler_immigration",
-          "name": "Ben Adler",
-          "avatarColor": "#00ba7c",
-          "time": "1h",
-          "likes": 1870,
-          "text": "Immigration lawyer here. Being in the country without status is generally a civil violation, not a crime. Most people picking a side in this thread don't know that.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ben_adler_immigration&backgroundColor=c0aede",
-          "category": "serious"
-        },
-        {
-          "handle": "@trey_from_the_kitchen",
-          "name": "Trey",
-          "avatarColor": "#f4512c",
-          "time": "1h",
-          "likes": 2411,
-          "text": "every guy cheering this is about to find out who was running his favorite restaurant",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=trey_from_the_kitchen&backgroundColor=d1d4f9",
-          "category": "shade"
-        },
-        {
-          "handle": "@pastor_glenn_on_5th",
-          "name": "Pastor Glenn",
-          "avatarColor": "#7856ff",
-          "time": "36m",
-          "likes": 1120,
-          "text": "Said it from the pulpit on Sunday and I'll say it here. Thank you for this.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=pastor_glenn_on_5th&backgroundColor=b6e3f4",
-          "category": "agree"
-        },
-        {
-          "handle": "@colleen_h_in_ohio",
-          "name": "Colleen H.",
-          "avatarColor": "#f91880",
-          "time": "58m",
-          "likes": 942,
-          "text": "I want an enforced border AND I don't want masked men with no visible ID. Those two things fit in one brain, I promise.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=colleen_h_in_ohio&backgroundColor=ffdfbf",
-          "category": "serious"
-        },
-        {
-          "handle": "@liberty_eagle_news_24_7",
-          "name": "Liberty Eagle News",
-          "avatarColor": "#71767b",
-          "time": "41m",
-          "likes": 6,
-          "text": "SHOCKING video they don't want you to see 🇺🇸🇺🇸 Follow + repost if you agree!!!",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=liberty_eagle_news_24_7&backgroundColor=b6e3f4",
-          "category": "bots"
-        },
-        {
-          "handle": "@jo_is_so_tired_today",
-          "name": "Jo",
-          "avatarColor": "#1d9bf0",
-          "time": "22m",
-          "likes": 688,
-          "text": "the party of small government would like to see your papers",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jo_is_so_tired_today&backgroundColor=ffd5dc",
-          "category": "shade"
-        }
-      ],
-      "enemyCamp": {
-        "meltingDown": [
-          {
-            "handle": "@rick_d_from_the_valley",
-            "name": "Rick D.",
-            "text": "NINETEEN YEARS and never once got in line?? My wife's family waited ELEVEN YEARS and paid thousands to do it legally. Nobody wrote a sad post about THEM. I am so sick of this.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=rick_d_from_the_valley&backgroundColor=c0aede"
-          },
-          {
-            "handle": "@patty_lange_speaks_up",
-            "name": "Patty Lange",
-            "text": "So we just DON'T HAVE LAWS now?? Is that it?? Pick which ones I get to ignore then because I have a LIST",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=patty_lange_speaks_up&backgroundColor=d1d4f9"
-          }
-        ],
-        "arguing": [
-          {
-            "handle": "@tom_keller_policy_guy",
-            "name": "Tom Keller",
-            "text": "“He's a good guy” can't be the standard, because then the law depends on who has a sympathetic neighbor. If 19 years should earn status, get Congress to write that down. Until then you're asking agents to pick which laws count.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=tom_keller_policy_guy&backgroundColor=ffdfbf"
-          },
-          {
-            "handle": "@ana_beltran_legal_way",
-            "name": "Ana Beltrán",
-            "text": "I'm an immigrant. Off-the-books labor holds down pay for people like my dad, who did have papers. Employers love the current mess. “Abolish ICE” doesn't fix that. It locks it in.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ana_beltran_legal_way&backgroundColor=b6e3f4"
-          }
-        ],
-        "funny": [
-          {
-            "handle": "@hank_grills_everything",
-            "name": "Hank",
-            "text": "abolish ICE? in this heat?? 🧊",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hank_grills_everything&backgroundColor=ffd5dc"
-          },
-          {
-            "handle": "@border_collie_official_",
-            "name": "Border Collie",
-            "text": "as the only border professional in this thread, I'd like everyone to calm down and move in one direction",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=border_collie_official_&backgroundColor=c0aede"
-          }
-        ],
-        "attacking": [
-          {
-            "handle": "@mitch_r_says_it_plain",
-            "name": "Mitch R.",
-            "text": "You don't care about that cook. You care about having a cook. Post your address and house everybody, Dana, or sit down.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mitch_r_says_it_plain&backgroundColor=d1d4f9"
-          },
-          {
-            "handle": "@real_deal_steve_1970",
-            "name": "Real Deal Steve",
-            "text": "Imagine being this smug with a “writes” in your handle. Nobody asked for your diary, lady.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=real_deal_steve_1970&backgroundColor=ffdfbf"
-          }
-        ]
-      }
-    },
-    {
       "id": "p2",
       "type": "partisan",
       "author": {
@@ -333,167 +167,167 @@
       }
     },
     {
-      "id": "p3",
+      "id": "p1",
       "type": "partisan",
       "author": {
-        "handle": "@priya_raman_teaches",
-        "name": "Priya Raman",
+        "handle": "@dana_whitlock_writes",
+        "name": "Dana Whitlock",
         "avatarColor": "#1d9bf0",
         "verified": true,
-        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=priya_raman_teaches&backgroundColor=c0aede"
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dana_whitlock_writes&backgroundColor=ffdfbf"
       },
-      "time": "5h",
-      "text": "I practiced hiding 22 six-year-olds in a supply closet today. One asked if she should hold her breath. Don't tell me about your rights. Ban assault weapons. Now.",
+      "time": "2h",
+      "text": "Masked agents grabbing a line cook out of a kitchen at 6am is not “border security.” He's been here 19 years. His kids go to school with mine. Abolish ICE and stop pretending this is normal.",
       "stats": {
-        "replies": 14205,
-        "reposts": 18700,
-        "likes": 122000,
-        "views": 11400000
+        "replies": 8412,
+        "reposts": 6130,
+        "likes": 41200,
+        "views": 5300000
       },
       "vibe": {
-        "summary": "Support for the teacher leads, while gun owners debate which laws would work.",
-        "shade": 30,
-        "serious": 34,
-        "agree": 36,
-        "bots": 15
+        "summary": "Angry jokes about ICE are drowning out the few people discussing the law.",
+        "shade": 46,
+        "serious": 22,
+        "agree": 32,
+        "bots": 17
       },
       "replies": [
         {
-          "handle": "@nora_school_counselor",
-          "name": "Nora",
+          "handle": "@marisol_on_the_block",
+          "name": "Marisol",
           "avatarColor": "#7856ff",
-          "time": "5h",
-          "likes": 5310,
-          "text": "School counselor. The drills alone are changing these kids. I have second graders who pick their seat by where the door is.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=nora_school_counselor&backgroundColor=ffd5dc",
-          "category": "serious"
-        },
-        {
-          "handle": "@miss_alvarez_room_12",
-          "name": "Miss Alvarez",
-          "avatarColor": "#00ba7c",
-          "time": "4h",
-          "likes": 6120,
-          "text": "Kindergarten teacher here. Same closet, same question. Thank you for saying it.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=miss_alvarez_room_12&backgroundColor=ffd5dc",
-          "category": "agree"
-        },
-        {
-          "handle": "@matt_who_coaches_t_ball",
-          "name": "Matt",
-          "avatarColor": "#00ba7c",
-          "time": "4h",
-          "likes": 3102,
-          "text": "thoughts and prayers have arrived. they brought nothing with them, as usual",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=matt_who_coaches_t_ball&backgroundColor=c0aede",
+          "time": "2h",
+          "likes": 3204,
+          "text": "“we're only going after the worst of the worst” and it's the guy who makes the soup",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=marisol_on_the_block&backgroundColor=ffd5dc",
           "category": "shade"
         },
         {
-          "handle": "@luis_g_former_marine",
-          "name": "Luis G.",
+          "handle": "@lupe_and_the_twins",
+          "name": "Lupe",
+          "avatarColor": "#00ba7c",
+          "time": "1h",
+          "likes": 2015,
+          "text": "All of this. My kids' best friend stopped coming to school in March and nobody will say why.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=lupe_and_the_twins&backgroundColor=ffd5dc",
+          "category": "agree"
+        },
+        {
+          "handle": "@ben_adler_immigration",
+          "name": "Ben Adler",
+          "avatarColor": "#00ba7c",
+          "time": "1h",
+          "likes": 1870,
+          "text": "Immigration lawyer here. Being in the country without status is generally a civil violation, not a crime. Most people picking a side in this thread don't know that.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ben_adler_immigration&backgroundColor=c0aede",
+          "category": "serious"
+        },
+        {
+          "handle": "@trey_from_the_kitchen",
+          "name": "Trey",
           "avatarColor": "#f4512c",
-          "time": "3h",
-          "likes": 2875,
-          "text": "Marine vet, own four guns. I'd take licensing and safe storage laws tomorrow. We trained for weeks before they handed us live rounds.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=luis_g_former_marine&backgroundColor=d1d4f9",
-          "category": "serious"
-        },
-        {
-          "handle": "@owen_dad_of_a_first_grader",
-          "name": "Owen",
-          "avatarColor": "#7856ff",
-          "time": "2h",
-          "likes": 2730,
-          "text": "Yes. Ban them. I'm done being polite about it.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=owen_dad_of_a_first_grader&backgroundColor=b6e3f4",
-          "category": "agree"
-        },
-        {
-          "handle": "@kiki_reads_the_news_",
-          "name": "Kiki",
-          "avatarColor": "#f91880",
-          "time": "2h",
-          "likes": 1420,
-          "text": "we banned lawn darts. LAWN DARTS.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=kiki_reads_the_news_&backgroundColor=ffdfbf",
+          "time": "1h",
+          "likes": 2411,
+          "text": "every guy cheering this is about to find out who was running his favorite restaurant",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=trey_from_the_kitchen&backgroundColor=d1d4f9",
           "category": "shade"
         },
         {
-          "handle": "@crypto_mom_wealth_now",
-          "name": "Crypto Mom",
+          "handle": "@pastor_glenn_on_5th",
+          "name": "Pastor Glenn",
+          "avatarColor": "#7856ff",
+          "time": "36m",
+          "likes": 1120,
+          "text": "Said it from the pulpit on Sunday and I'll say it here. Thank you for this.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=pastor_glenn_on_5th&backgroundColor=b6e3f4",
+          "category": "agree"
+        },
+        {
+          "handle": "@colleen_h_in_ohio",
+          "name": "Colleen H.",
+          "avatarColor": "#f91880",
+          "time": "58m",
+          "likes": 942,
+          "text": "I want an enforced border AND I don't want masked men with no visible ID. Those two things fit in one brain, I promise.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=colleen_h_in_ohio&backgroundColor=ffdfbf",
+          "category": "serious"
+        },
+        {
+          "handle": "@resist_daily_news_24_7",
+          "name": "Resist Daily News",
           "avatarColor": "#71767b",
-          "time": "2h",
-          "likes": 4,
-          "text": "So sad 😢 Protect your family's future. I made $9,400 this week, ask me how",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=crypto_mom_wealth_now&backgroundColor=b6e3f4",
+          "time": "41m",
+          "likes": 6,
+          "text": "SHARE before they take this down ✊✊ Follow + repost if you stand with immigrants!!!",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=resist_daily_news_24_7&backgroundColor=b6e3f4",
           "category": "bots"
         },
         {
-          "handle": "@harold_from_tennessee",
-          "name": "Harold",
+          "handle": "@jo_is_so_tired_today",
+          "name": "Jo",
           "avatarColor": "#1d9bf0",
-          "time": "1h",
-          "likes": 990,
-          "text": "Gun owner. I'd want to know a ban does something first. We had one from 1994 to 2004 and researchers still argue about what it did.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=harold_from_tennessee&backgroundColor=ffd5dc",
-          "category": "serious"
+          "time": "22m",
+          "likes": 688,
+          "text": "the party of small government would like to see your papers",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jo_is_so_tired_today&backgroundColor=ffd5dc",
+          "category": "shade"
         }
       ],
       "enemyCamp": {
         "meltingDown": [
           {
-            "handle": "@travis_w_dont_tread",
-            "name": "Travis W.",
-            "text": "EVERY TIME. Every single time some lunatic does something evil it's MY rifle that has to go. I DIDN'T DO ANYTHING. I have NEVER done ANYTHING. Leave me ALONE",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=travis_w_dont_tread&backgroundColor=c0aede"
+            "handle": "@rick_d_from_the_valley",
+            "name": "Rick D.",
+            "text": "NINETEEN YEARS and never once got in line?? My wife's family waited ELEVEN YEARS and paid thousands to do it legally. Nobody wrote a sad post about THEM. I am so sick of this.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=rick_d_from_the_valley&backgroundColor=c0aede"
           },
           {
-            "handle": "@jolene_in_the_hills_",
-            "name": "Jolene",
-            "text": "nearest deputy is 40 MINUTES from my house. FORTY. so who's coming, Priya?? YOU??? with your CLOSET???",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jolene_in_the_hills_&backgroundColor=d1d4f9"
+            "handle": "@patty_lange_speaks_up",
+            "name": "Patty Lange",
+            "text": "So we just DON'T HAVE LAWS now?? Is that it?? Pick which ones I get to ignore then because I have a LIST",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=patty_lange_speaks_up&backgroundColor=d1d4f9"
           }
         ],
         "arguing": [
           {
-            "handle": "@grant_ellis_by_numbers",
-            "name": "Grant Ellis",
-            "text": "Most gun murders are committed with handguns. Rifles of every kind are a small share. If you ban the scariest-looking gun and leave the rest, you've passed a law that feels like action and misses most of the deaths.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=grant_ellis_by_numbers&backgroundColor=ffdfbf"
+            "handle": "@tom_keller_policy_guy",
+            "name": "Tom Keller",
+            "text": "“He's a good guy” can't be the standard, because then the law depends on who has a sympathetic neighbor. If 19 years should earn status, get Congress to write that down. Until then you're asking agents to pick which laws count.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=tom_keller_policy_guy&backgroundColor=ffdfbf"
           },
           {
-            "handle": "@keisha_b_self_defense",
-            "name": "Keisha B.",
-            "text": "I bought mine after my ex broke the door down. The restraining order was in my purse when it happened. When you say “don't tell me about your rights,” please know that I'm who you're saying it to.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=keisha_b_self_defense&backgroundColor=b6e3f4"
+            "handle": "@ana_beltran_legal_way",
+            "name": "Ana Beltrán",
+            "text": "I'm an immigrant. The National Academies' 2016 report says that when immigration does push pay down, earlier immigrants are among the likeliest to feel it. That's my dad, and he had papers. Employers love the current mess. “Abolish ICE” doesn't fix that. It locks it in.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ana_beltran_legal_way&backgroundColor=b6e3f4"
           }
         ],
         "funny": [
           {
-            "handle": "@dale_lost_them_all_",
-            "name": "Dale",
-            "text": "sadly I lost all my guns in a boating accident. no I do not own a boat. no further questions",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dale_lost_them_all_&backgroundColor=ffd5dc"
+            "handle": "@hank_grills_everything",
+            "name": "Hank",
+            "text": "abolish ICE? in this heat?? 🧊",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hank_grills_everything&backgroundColor=ffd5dc"
           },
           {
-            "handle": "@uncle_ray_at_the_lake",
-            "name": "Uncle Ray",
-            "text": "define assault weapon. my wife's meatloaf has injured more people than anything in my safe",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=uncle_ray_at_the_lake&backgroundColor=c0aede"
+            "handle": "@border_collie_official_",
+            "name": "Border Collie",
+            "text": "as the only border professional in this thread, I'd like everyone to calm down and move in one direction",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=border_collie_official_&backgroundColor=c0aede"
           }
         ],
         "attacking": [
           {
-            "handle": "@chet_speaks_the_truth",
-            "name": "Chet",
-            "text": "Using six-year-olds as props for likes. You're a ghoul with a lanyard.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=chet_speaks_the_truth&backgroundColor=d1d4f9"
+            "handle": "@mitch_r_says_it_plain",
+            "name": "Mitch R.",
+            "text": "You don't care about that cook. You care about having a cook. Post your address and house everybody, Dana, or sit down.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mitch_r_says_it_plain&backgroundColor=d1d4f9"
           },
           {
-            "handle": "@boone_no_apologies_",
-            "name": "Boone",
-            "text": "Couldn't name one part of a gun if your pension depended on it. Stick to finger paint.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=boone_no_apologies_&backgroundColor=ffdfbf"
+            "handle": "@real_deal_steve_1970",
+            "name": "Real Deal Steve",
+            "text": "Imagine being this smug with a “writes” in your handle. Nobody asked for your diary, lady.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=real_deal_steve_1970&backgroundColor=ffdfbf"
           }
         ]
       }
@@ -665,6 +499,338 @@
       }
     },
     {
+      "id": "p3",
+      "type": "partisan",
+      "author": {
+        "handle": "@priya_raman_teaches",
+        "name": "Priya Raman",
+        "avatarColor": "#1d9bf0",
+        "verified": true,
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=priya_raman_teaches&backgroundColor=c0aede"
+      },
+      "time": "5h",
+      "text": "I practiced hiding 22 six-year-olds in a supply closet today. One asked if she should hold her breath. Don't tell me about your rights. Ban assault weapons. Now.",
+      "stats": {
+        "replies": 14205,
+        "reposts": 18700,
+        "likes": 122000,
+        "views": 11400000
+      },
+      "vibe": {
+        "summary": "Support for the teacher leads, while gun owners debate which laws would work.",
+        "shade": 30,
+        "serious": 34,
+        "agree": 36,
+        "bots": 15
+      },
+      "replies": [
+        {
+          "handle": "@nora_school_counselor",
+          "name": "Nora",
+          "avatarColor": "#7856ff",
+          "time": "5h",
+          "likes": 5310,
+          "text": "School counselor. The drills alone are changing these kids. I have second graders who pick their seat by where the door is.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=nora_school_counselor&backgroundColor=ffd5dc",
+          "category": "serious"
+        },
+        {
+          "handle": "@miss_alvarez_room_12",
+          "name": "Miss Alvarez",
+          "avatarColor": "#00ba7c",
+          "time": "4h",
+          "likes": 6120,
+          "text": "Kindergarten teacher here. Same closet, same question. Thank you for saying it.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=miss_alvarez_room_12&backgroundColor=ffd5dc",
+          "category": "agree"
+        },
+        {
+          "handle": "@matt_who_coaches_t_ball",
+          "name": "Matt",
+          "avatarColor": "#00ba7c",
+          "time": "4h",
+          "likes": 3102,
+          "text": "thoughts and prayers have arrived. they brought nothing with them, as usual",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=matt_who_coaches_t_ball&backgroundColor=c0aede",
+          "category": "shade"
+        },
+        {
+          "handle": "@luis_g_former_marine",
+          "name": "Luis G.",
+          "avatarColor": "#f4512c",
+          "time": "3h",
+          "likes": 2875,
+          "text": "Marine vet, own four guns. I'd take licensing and safe storage laws tomorrow. We trained for weeks before they handed us live rounds.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=luis_g_former_marine&backgroundColor=d1d4f9",
+          "category": "serious"
+        },
+        {
+          "handle": "@owen_dad_of_a_first_grader",
+          "name": "Owen",
+          "avatarColor": "#7856ff",
+          "time": "2h",
+          "likes": 2730,
+          "text": "Yes. Ban them. I'm done being polite about it.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=owen_dad_of_a_first_grader&backgroundColor=b6e3f4",
+          "category": "agree"
+        },
+        {
+          "handle": "@kiki_reads_the_news_",
+          "name": "Kiki",
+          "avatarColor": "#f91880",
+          "time": "2h",
+          "likes": 1420,
+          "text": "we banned lawn darts. LAWN DARTS.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=kiki_reads_the_news_&backgroundColor=ffdfbf",
+          "category": "shade"
+        },
+        {
+          "handle": "@crypto_mom_wealth_now",
+          "name": "Crypto Mom",
+          "avatarColor": "#71767b",
+          "time": "2h",
+          "likes": 4,
+          "text": "So sad 😢 Protect your family's future. I made $9,400 this week, ask me how",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=crypto_mom_wealth_now&backgroundColor=b6e3f4",
+          "category": "bots"
+        },
+        {
+          "handle": "@harold_from_tennessee",
+          "name": "Harold",
+          "avatarColor": "#1d9bf0",
+          "time": "1h",
+          "likes": 990,
+          "text": "Gun owner. I'd want to know a ban does something first. We had one from 1994 to 2004 and researchers still argue about what it did.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=harold_from_tennessee&backgroundColor=ffd5dc",
+          "category": "serious"
+        }
+      ],
+      "enemyCamp": {
+        "meltingDown": [
+          {
+            "handle": "@travis_w_dont_tread",
+            "name": "Travis W.",
+            "text": "EVERY TIME. Every single time some lunatic does something evil it's MY rifle that has to go. I DIDN'T DO ANYTHING. I have NEVER done ANYTHING. Leave me ALONE",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=travis_w_dont_tread&backgroundColor=c0aede"
+          },
+          {
+            "handle": "@jolene_in_the_hills_",
+            "name": "Jolene",
+            "text": "nearest deputy is 40 MINUTES from my house. FORTY. so who's coming, Priya?? YOU??? with your CLOSET???",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jolene_in_the_hills_&backgroundColor=d1d4f9"
+          }
+        ],
+        "arguing": [
+          {
+            "handle": "@grant_ellis_by_numbers",
+            "name": "Grant Ellis",
+            "text": "The FBI's 2019 data has 10,258 gun murders, and 6,368 were with handguns. Rifles of every kind are a small share. If you ban the scariest-looking gun and leave the rest, you've passed a law that feels like action and misses most of the deaths.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=grant_ellis_by_numbers&backgroundColor=ffdfbf"
+          },
+          {
+            "handle": "@keisha_b_self_defense",
+            "name": "Keisha B.",
+            "text": "I bought mine after my ex broke the door down. The restraining order was in my purse when it happened. When you say “don't tell me about your rights,” please know that I'm who you're saying it to.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=keisha_b_self_defense&backgroundColor=b6e3f4"
+          }
+        ],
+        "funny": [
+          {
+            "handle": "@dale_lost_them_all_",
+            "name": "Dale",
+            "text": "sadly I lost all my guns in a boating accident. no I do not own a boat. no further questions",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dale_lost_them_all_&backgroundColor=ffd5dc"
+          },
+          {
+            "handle": "@uncle_ray_at_the_lake",
+            "name": "Uncle Ray",
+            "text": "define assault weapon. my wife's meatloaf has injured more people than anything in my safe",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=uncle_ray_at_the_lake&backgroundColor=c0aede"
+          }
+        ],
+        "attacking": [
+          {
+            "handle": "@chet_speaks_the_truth",
+            "name": "Chet",
+            "text": "Using six-year-olds as props for likes. You're a ghoul with a lanyard.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=chet_speaks_the_truth&backgroundColor=d1d4f9"
+          },
+          {
+            "handle": "@boone_no_apologies_",
+            "name": "Boone",
+            "text": "Couldn't name one part of a gun if your pension depended on it. Stick to finger paint.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=boone_no_apologies_&backgroundColor=ffdfbf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p6",
+      "type": "partisan",
+      "author": {
+        "handle": "@hannah_boyd_for_life",
+        "name": "Hannah Boyd",
+        "avatarColor": "#f4512c",
+        "verified": true,
+        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hannah_boyd_for_life&backgroundColor=ffdfbf"
+      },
+      "time": "11h",
+      "text": "I was the “crisis pregnancy.” My mom was 17, broke and told I'd ruin her life. I'm 31 now. A heartbeat isn't a clump of cells, and I won't apologize for saying every baby deserves the chance I got.",
+      "stats": {
+        "replies": 21300,
+        "reposts": 14100,
+        "likes": 88900,
+        "views": 12100000
+      },
+      "vibe": {
+        "summary": "Warm and personal, with the serious replies focused on what mothers need.",
+        "shade": 29,
+        "serious": 33,
+        "agree": 38,
+        "bots": 15
+      },
+      "replies": [
+        {
+          "handle": "@grace_m_foster_mama",
+          "name": "Grace M.",
+          "avatarColor": "#f91880",
+          "time": "11h",
+          "likes": 3890,
+          "text": "Foster mom of six. If we say every baby matters, we have to show up at the diaper aisle too. Some of us do. More of us should.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=grace_m_foster_mama&backgroundColor=ffd5dc",
+          "category": "serious"
+        },
+        {
+          "handle": "@teresa_was_adopted_76",
+          "name": "Teresa",
+          "avatarColor": "#00ba7c",
+          "time": "10h",
+          "likes": 4260,
+          "text": "Adopted in 1976. My birth mother was 16. I think about her every single day. Thank you, Hannah.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=teresa_was_adopted_76&backgroundColor=ffd5dc",
+          "category": "agree"
+        },
+        {
+          "handle": "@caleb_sunday_school_",
+          "name": "Caleb",
+          "avatarColor": "#71767b",
+          "time": "10h",
+          "likes": 2140,
+          "text": "“follow the science” until the ultrasound turns on",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=caleb_sunday_school_&backgroundColor=c0aede",
+          "category": "shade"
+        },
+        {
+          "handle": "@ruthie_with_the_pies",
+          "name": "Ruthie",
+          "avatarColor": "#1d9bf0",
+          "time": "9h",
+          "likes": 1875,
+          "text": "funny how everyone who supports it has already been born",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ruthie_with_the_pies&backgroundColor=d1d4f9",
+          "category": "shade"
+        },
+        {
+          "handle": "@micah_and_the_girls",
+          "name": "Micah",
+          "avatarColor": "#7856ff",
+          "time": "6h",
+          "likes": 1380,
+          "text": "Amen to this. So glad you're here.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=micah_and_the_girls&backgroundColor=b6e3f4",
+          "category": "agree"
+        },
+        {
+          "handle": "@dr_amy_voss_ob_gyn",
+          "name": "Dr. Amy Voss",
+          "avatarColor": "#7856ff",
+          "time": "7h",
+          "likes": 2960,
+          "text": "Pro-life OB here. The exceptions have to be written clearly enough that a doctor at 3am isn't calling a lawyer. We owe women that much.",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dr_amy_voss_ob_gyn&backgroundColor=ffdfbf",
+          "category": "serious"
+        },
+        {
+          "handle": "@baby_deals_daily_77120",
+          "name": "Baby Deals Daily",
+          "avatarColor": "#00ba7c",
+          "time": "5h",
+          "likes": 8,
+          "text": "So precious 😍😍 FREE diapers for the first 500 moms! Link in bio",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=baby_deals_daily_77120&backgroundColor=b6e3f4",
+          "category": "bots"
+        },
+        {
+          "handle": "@jed_from_down_the_road",
+          "name": "Jed",
+          "avatarColor": "#f4512c",
+          "time": "3h",
+          "likes": 940,
+          "text": "told my mom about this thread and she said “you were a close call too”",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jed_from_down_the_road&backgroundColor=ffd5dc",
+          "category": "shade"
+        }
+      ],
+      "enemyCamp": {
+        "meltingDown": [
+          {
+            "handle": "@carmen_will_not_calm_",
+            "name": "Carmen",
+            "text": "your mom had a CHOICE. she CHOSE. that is THE WHOLE POINT. you are standing on her choice to TAKE AWAY MINE and I am LOSING MY MIND",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=carmen_will_not_calm_&backgroundColor=c0aede"
+          },
+          {
+            "handle": "@beth_and_so_very_angry",
+            "name": "Beth",
+            "text": "I had a miscarriage and had to wait in a PARKING LOT until I was sick enough to treat. don't you DARE tell me this is about babies. don't you DARE",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=beth_and_so_very_angry&backgroundColor=d1d4f9"
+          }
+        ],
+        "arguing": [
+          {
+            "handle": "@naomi_k_bioethics_",
+            "name": "Naomi K.",
+            "text": "No law makes you donate a kidney, or even blood, to save your own living child. You can believe a fetus is a full person and still have to explain why pregnancy is the one case where the state can require the use of someone's body.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=naomi_k_bioethics_&backgroundColor=ffdfbf"
+          },
+          {
+            "handle": "@jess_tran_public_health",
+            "name": "Jess Tran",
+            "text": "More than nine in ten US abortions happen in the first trimester, and most patients are already mothers. The debate keeps picturing a careless teenager. The typical patient is a mom doing the math on the kids she has.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jess_tran_public_health&backgroundColor=b6e3f4"
+          }
+        ],
+        "funny": [
+          {
+            "handle": "@wanda_with_the_wine",
+            "name": "Wanda",
+            "text": "the state wants a say in my uterus and it can't even fix the pothole on my street",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=wanda_with_the_wine&backgroundColor=ffd5dc"
+          },
+          {
+            "handle": "@dot_is_somebodys_aunt",
+            "name": "Dot",
+            "text": "if my uterus is getting this much government attention it should at least qualify for a tax credit",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dot_is_somebodys_aunt&backgroundColor=c0aede"
+          }
+        ],
+        "attacking": [
+          {
+            "handle": "@mara_minces_no_words",
+            "name": "Mara",
+            "text": "You made your mother's hardest year into your personal brand. Hope the merch does well.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mara_minces_no_words&backgroundColor=d1d4f9"
+          },
+          {
+            "handle": "@jules_from_apartment_4b",
+            "name": "Jules",
+            "text": "“For life” right up until the kid needs lunch money, then you people vanish. You're a fraud, Hannah.",
+            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jules_from_apartment_4b&backgroundColor=ffdfbf"
+          }
+        ]
+      }
+    },
+    {
       "id": "p5",
       "type": "partisan",
       "author": {
@@ -826,172 +992,6 @@
             "name": "Corbin",
             "text": "Typed on a thousand-dollar phone by a man who's never made payroll in his life. Jealousy isn't a tax policy, loser.",
             "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=corbin_no_handouts_&backgroundColor=ffdfbf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "p6",
-      "type": "partisan",
-      "author": {
-        "handle": "@hannah_boyd_for_life",
-        "name": "Hannah Boyd",
-        "avatarColor": "#f4512c",
-        "verified": true,
-        "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=hannah_boyd_for_life&backgroundColor=ffdfbf"
-      },
-      "time": "11h",
-      "text": "I was the “crisis pregnancy.” My mom was 17, broke and told I'd ruin her life. I'm 31 now. A heartbeat isn't a clump of cells, and I won't apologize for saying every baby deserves the chance I got.",
-      "stats": {
-        "replies": 21300,
-        "reposts": 14100,
-        "likes": 88900,
-        "views": 12100000
-      },
-      "vibe": {
-        "summary": "Warm and personal, with the serious replies focused on what mothers need.",
-        "shade": 29,
-        "serious": 33,
-        "agree": 38,
-        "bots": 15
-      },
-      "replies": [
-        {
-          "handle": "@grace_m_foster_mama",
-          "name": "Grace M.",
-          "avatarColor": "#f91880",
-          "time": "11h",
-          "likes": 3890,
-          "text": "Foster mom of six. If we say every baby matters, we have to show up at the diaper aisle too. Some of us do. More of us should.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=grace_m_foster_mama&backgroundColor=ffd5dc",
-          "category": "serious"
-        },
-        {
-          "handle": "@teresa_was_adopted_76",
-          "name": "Teresa",
-          "avatarColor": "#00ba7c",
-          "time": "10h",
-          "likes": 4260,
-          "text": "Adopted in 1976. My birth mother was 16. I think about her every single day. Thank you, Hannah.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=teresa_was_adopted_76&backgroundColor=ffd5dc",
-          "category": "agree"
-        },
-        {
-          "handle": "@caleb_sunday_school_",
-          "name": "Caleb",
-          "avatarColor": "#71767b",
-          "time": "10h",
-          "likes": 2140,
-          "text": "“follow the science” until the ultrasound turns on",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=caleb_sunday_school_&backgroundColor=c0aede",
-          "category": "shade"
-        },
-        {
-          "handle": "@ruthie_with_the_pies",
-          "name": "Ruthie",
-          "avatarColor": "#1d9bf0",
-          "time": "9h",
-          "likes": 1875,
-          "text": "funny how everyone who supports it has already been born",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=ruthie_with_the_pies&backgroundColor=d1d4f9",
-          "category": "shade"
-        },
-        {
-          "handle": "@micah_and_the_girls",
-          "name": "Micah",
-          "avatarColor": "#7856ff",
-          "time": "6h",
-          "likes": 1380,
-          "text": "Amen to this. So glad you're here.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=micah_and_the_girls&backgroundColor=b6e3f4",
-          "category": "agree"
-        },
-        {
-          "handle": "@dr_amy_voss_ob_gyn",
-          "name": "Dr. Amy Voss",
-          "avatarColor": "#7856ff",
-          "time": "7h",
-          "likes": 2960,
-          "text": "Pro-life OB here. The exceptions have to be written clearly enough that a doctor at 3am isn't calling a lawyer. We owe women that much.",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dr_amy_voss_ob_gyn&backgroundColor=ffdfbf",
-          "category": "serious"
-        },
-        {
-          "handle": "@blessings_daily_77120",
-          "name": "Blessings Daily",
-          "avatarColor": "#00ba7c",
-          "time": "5h",
-          "likes": 8,
-          "text": "AMEN 🙏🙏 Type AMEN and share with 10 friends for a miracle today",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=blessings_daily_77120&backgroundColor=b6e3f4",
-          "category": "bots"
-        },
-        {
-          "handle": "@jed_from_down_the_road",
-          "name": "Jed",
-          "avatarColor": "#f4512c",
-          "time": "3h",
-          "likes": 940,
-          "text": "told my mom about this thread and she said “you were a close call too”",
-          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jed_from_down_the_road&backgroundColor=ffd5dc",
-          "category": "shade"
-        }
-      ],
-      "enemyCamp": {
-        "meltingDown": [
-          {
-            "handle": "@carmen_will_not_calm_",
-            "name": "Carmen",
-            "text": "your mom had a CHOICE. she CHOSE. that is THE WHOLE POINT. you are standing on her choice to TAKE AWAY MINE and I am LOSING MY MIND",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=carmen_will_not_calm_&backgroundColor=c0aede"
-          },
-          {
-            "handle": "@beth_and_so_very_angry",
-            "name": "Beth",
-            "text": "I had a miscarriage and had to wait in a PARKING LOT until I was sick enough to treat. don't you DARE tell me this is about babies. don't you DARE",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=beth_and_so_very_angry&backgroundColor=d1d4f9"
-          }
-        ],
-        "arguing": [
-          {
-            "handle": "@naomi_k_bioethics_",
-            "name": "Naomi K.",
-            "text": "No law makes you donate a kidney, or even blood, to save your own living child. You can believe a fetus is a full person and still have to explain why pregnancy is the one case where the state can require the use of someone's body.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=naomi_k_bioethics_&backgroundColor=ffdfbf"
-          },
-          {
-            "handle": "@jess_tran_public_health",
-            "name": "Jess Tran",
-            "text": "More than nine in ten US abortions happen in the first trimester, and most patients are already mothers. The debate keeps picturing a careless teenager. The typical patient is a mom doing the math on the kids she has.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jess_tran_public_health&backgroundColor=b6e3f4"
-          }
-        ],
-        "funny": [
-          {
-            "handle": "@wanda_with_the_wine",
-            "name": "Wanda",
-            "text": "the state wants a say in my uterus and it can't even fix the pothole on my street",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=wanda_with_the_wine&backgroundColor=ffd5dc"
-          },
-          {
-            "handle": "@dot_is_somebodys_aunt",
-            "name": "Dot",
-            "text": "if my uterus is getting this much government attention it should at least qualify for a tax credit",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=dot_is_somebodys_aunt&backgroundColor=c0aede"
-          }
-        ],
-        "attacking": [
-          {
-            "handle": "@mara_minces_no_words",
-            "name": "Mara",
-            "text": "You made your mother's hardest year into your personal brand. Hope the merch does well.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=mara_minces_no_words&backgroundColor=d1d4f9"
-          },
-          {
-            "handle": "@jules_from_apartment_4b",
-            "name": "Jules",
-            "text": "“For life” right up until the kid needs lunch money, then you people vanish. You're a fraud, Hannah.",
-            "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=jules_from_apartment_4b&backgroundColor=ffdfbf"
           }
         ]
       }

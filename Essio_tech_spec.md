@@ -81,7 +81,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 **Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
 **Feed.** A scrollable timeline that follows the current X iPhone app (checked December 2026): black background, logo row, topic tabs, Grok, bookmark and share icons, a floating glass tab bar and a compose button. The bars around the timeline are scenery (`feed/XChrome.tsx`) and do nothing when tapped. The mock set covers two behaviours:
-- Six partisan posts on US political and social issues, each with full Enemy Camp and Vibe: ICE, voter ID, guns, trans athletes, taxing billionaires, abortion. Three authors lean left and three lean right.
+- Six partisan posts on US political and social issues, each with full Enemy Camp and Vibe: voter ID, ICE, trans athletes, guns, abortion, taxing billionaires. Three authors lean left and three lean right. The feed alternates between them, starting with one that leans right. Bot accounts are balanced too: one left-styled, one right-styled, the rest without politics.
 - One mundane post, whose Enemy Camp gives the honest "nothing here" response. Its Vibe forecast still shows its replies.
 
 All political accounts and quotes are invented. Their handles are 16 characters or longer, over X's limit of 15, so they cannot match a real account. No real politician is named.
