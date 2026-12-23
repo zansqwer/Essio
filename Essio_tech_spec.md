@@ -226,3 +226,4 @@ Open items:
 - Posts longer than five lines are cut off in the drawer; tapping the drawer returns to the feed to read the rest.
 - The names of the two rear camps are partly covered in the opening view, until the user swipes.
 - At 320px wide, the tops of the rear camps slightly overlap the ESSIO wordmark.
+- On short screens the camera looks down as a camp comes to the front, so its subtitle stays above the bottom edge. The rear camps then sit partly behind the header.

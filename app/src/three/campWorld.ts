@@ -166,6 +166,10 @@ export function campWorldScene(
     };
   });
 
+  // Where the front camp's subtitle ends, as a slope below the camera's axis, and the strip kept clear under it.
+  const SUB_END = 0.7;
+  const CLEAR = 0.08;
+  let width = 1, height = 1, pan = 0;
   let zoom = 0;
   const p = new THREE.Vector3();
   // where the name stands, measured from its camp's spot on the floor
@@ -179,6 +183,11 @@ export function campWorldScene(
       // hold the horizontal view steady so the ring is framed alike on every phone
       camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(0.45 / Math.min(camera.aspect, 0.8)));
       camera.updateProjectionMatrix();
+      // on short screens the subtitle would fall off the bottom: how far to look down when a camp is in front
+      const half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+      width = w;
+      height = h;
+      pan = Math.max(0, SUB_END - half * (1 - CLEAR * 2)) / (half * 2);
     },
     update(dt, t) {
       if (!state.dragging) state.angle += (state.target - state.angle) * Math.min(1, dt * 8);
@@ -204,6 +213,9 @@ export function campWorldScene(
       camera.position.x += Math.sin(t * 61) * rumble;
       camera.position.y += Math.cos(t * 53) * rumble;
       camera.updateMatrixWorld();
+      const nearest = Math.max(...ring.map((_, i) => (Math.cos(state.angle + i * STEP * 2) + 1) / 2));
+      const down = THREE.MathUtils.smoothstep(nearest, 0.86, 1);
+      camera.setViewOffset(width, height, 0, pan * down * height, width, height);
       glow.intensity = 38 + Math.sin(t * 9) * 4 + Math.sin(t * 23) * 3;
       fire.scale.set(1, 1 + Math.sin(t * 11) * 0.06, 1);
 
