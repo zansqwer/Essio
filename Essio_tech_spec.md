@@ -82,7 +82,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 
 **Feed.** A scrollable timeline that follows the current X iPhone app (checked December 2026): black background, logo row, topic tabs, Grok, bookmark and share icons, a floating glass tab bar and a compose button. The bars around the timeline are scenery (`feed/XChrome.tsx`) and do nothing when tapped. The mock set covers two behaviours:
 - Six partisan posts on US political and social issues, each with full Enemy Camp and Vibe: ICE, voter ID, guns, trans athletes, taxing billionaires, abortion. Three authors lean left and three lean right.
-- One mundane post, for the honest "nothing here" response.
+- One mundane post, whose Enemy Camp gives the honest "nothing here" response. Its Vibe forecast still shows its replies.
 
 All political accounts and quotes are invented. Their handles are 16 characters or longer, over X's limit of 15, so they cannot match a real account. No real politician is named.
 
@@ -107,7 +107,7 @@ A quick read of the post's comment section.
 - Three stone pillars rise, each topped by its prop: sunglasses, speech bubbles, thumbs up. **Pillar height is proportional to the real percentage**, so the picture never exaggerates.
 - Tapping a pillar filters the replies listed below; tapping it again shows them all.
 
-For a post without data, Vibe and Enemy Camp both return the honest response: a sleeping cat, a white flag, "All clear", and the post's own `nothingHere` line.
+A feature without data for the post returns the honest response: a sleeping cat, a white flag, "All clear", and the post's own `nothingHere` line.
 
 ---
 
@@ -185,7 +185,7 @@ Types are in `app/src/types.ts`.
     {
       "id": "p7",
       "type": "mundane",
-      "vibe": null,
+      "vibe": { "summary": "Everyone is on the cat's side.", "shade": 44, "serious": 18, "agree": 38, "bots": 5 },
       "enemyCamp": null,
       "nothingHere": "This is just a cat being a cat. No battlefield here."
     }

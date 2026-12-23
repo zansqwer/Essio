@@ -1014,7 +1014,13 @@
         "likes": 980,
         "views": 152000
       },
-      "vibe": null,
+      "vibe": {
+        "summary": "Everyone is on the cat's side, with a short moment of silence for the plant.",
+        "shade": 44,
+        "serious": 18,
+        "agree": 38,
+        "bots": 5
+      },
       "replies": [
         {
           "handle": "@catcouncil",
@@ -1023,6 +1029,7 @@
           "time": "12h",
           "likes": 122,
           "text": "the tax: we require a photo of the perpetrator on her new throne",
+          "category": "shade",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=catcouncil&backgroundColor=ffd5dc"
         },
         {
@@ -1032,6 +1039,7 @@
           "time": "9h",
           "likes": 67,
           "text": "she earned that throne. the plant was weak",
+          "category": "agree",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=fern_friend&backgroundColor=c0aede"
         },
         {
@@ -1041,7 +1049,58 @@
           "time": "8h",
           "likes": 41,
           "text": "monstera owners unite in grief 😔 mine lost two leaves to the same war",
+          "category": "agree",
           "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=monstera_mike&backgroundColor=d1d4f9"
+        },
+        {
+          "handle": "@vet_tech_rosa_after_hours",
+          "name": "Rosa",
+          "avatarColor": "#00ba7c",
+          "time": "11h",
+          "likes": 96,
+          "text": "Vet tech here. Monstera is mildly toxic to cats, so check that she didn't chew a leaf. Drooling or pawing at her mouth means call your vet.",
+          "category": "serious",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=vet_tech_rosa_after_hours&backgroundColor=b6e3f4"
+        },
+        {
+          "handle": "@gil_repots_everything",
+          "name": "Gil",
+          "avatarColor": "#ffad1f",
+          "time": "10h",
+          "likes": 58,
+          "text": "Repot it tonight and trim any snapped roots. Monsteras are hard to kill. Put a few big stones on the soil and she'll lose interest.",
+          "category": "serious",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=gil_repots_everything&backgroundColor=ffdfbf"
+        },
+        {
+          "handle": "@three_cats_no_plants",
+          "name": "Bea",
+          "avatarColor": "#e0245e",
+          "time": "10h",
+          "likes": 84,
+          "text": "you had a plant. she had a bed with a leaf problem. she fixed it",
+          "category": "shade",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=three_cats_no_plants&backgroundColor=ffd5dc"
+        },
+        {
+          "handle": "@otis_the_orange_menace",
+          "name": "Otis's Human",
+          "avatarColor": "#794bc4",
+          "time": "7h",
+          "likes": 73,
+          "text": "no remorse is correct. mine looks me in the eye while he does it",
+          "category": "agree",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=otis_the_orange_menace&backgroundColor=c0aede"
+        },
+        {
+          "handle": "@cute_pets_daily_99417",
+          "name": "Cute Pets Daily",
+          "avatarColor": "#657786",
+          "time": "6h",
+          "likes": 2,
+          "text": "So cute!! 😍😍 Follow for DAILY cats and win a FREE pet bed, link in bio",
+          "category": "bots",
+          "avatar": "https://api.dicebear.com/9.x/notionists/svg?seed=cute_pets_daily_99417&backgroundColor=d1d4f9"
         }
       ],
       "enemyCamp": null,
