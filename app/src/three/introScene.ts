@@ -13,7 +13,7 @@ const ARRIVE = [1.5, 2.5];
 const TALK = 2.2;
 const TURN = 2.2;
 /** The voice that is listening keeps its first dot, this small. */
-const LISTENING = 0.45;
+const LISTENING = 0.75;
 
 /** Size (0..1) of dot i, `p` seconds into that voice's turn. The last dots go as the reply begins. */
 function dotSize(p: number, i: number) {
