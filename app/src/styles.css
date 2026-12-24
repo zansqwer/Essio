@@ -13,7 +13,7 @@
   --peek: calc(var(--safe-top) + 220px);
   --logo-row: 44px;
   --ui: -apple-system, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
-  --display: 'Prompt', var(--ui);
+  --display: 'Bricolage Grotesque', var(--ui);
 }
 
 * { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }

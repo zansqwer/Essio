@@ -138,7 +138,7 @@ export function campWorldScene(
     const kit = new Kit(c.accent, state.opened[i]);
     const model = buildModel(c.model, kit);
     model.scale.setScalar(SCALE);
-    const title = sign(c.title, `Prompt, ${UI_FONT}`, 700, 0.47, '#ffffff');
+    const title = sign(c.title, `'Bricolage Grotesque', ${UI_FONT}`, 700, 0.47, '#ffffff');
     title.mat.depthTest = false; // names always show, even behind another camp
     const sub = sign(c.sub, UI_FONT, 400, 0.24, '#b9b3ae'); // reads like the swipe hint
     scene.add(model, title.mesh, sub.mesh);

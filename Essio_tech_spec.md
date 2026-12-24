@@ -78,7 +78,7 @@ Back steps up one level (room → rooms → hub → closed); Escape does the sam
 | State | Zustand | One small store. |
 | Data | Static mock JSON | See Section 8. |
 | Styling | Plain CSS | One stylesheet. |
-| Fonts | Prompt (display and wordmark), system UI (feed) | Prompt loads from Google Fonts. |
+| Fonts | Bricolage Grotesque (display and wordmark), system UI (feed) | Bricolage Grotesque loads from Google Fonts. |
 
 Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's face is attached to a political opinion. Offline, avatars fall back to initials and fonts to system faces.
 
