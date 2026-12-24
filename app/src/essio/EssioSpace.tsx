@@ -10,6 +10,7 @@ import { Room } from './Room';
 import { Scan } from './Scan';
 import { SlantCard } from './SlantCard';
 import { Vibe } from './Vibe';
+import { Wordmark } from '../Wordmark';
 
 const READ_MS = 1500;
 const SCOUT_MS = SCOUT_LINES.length * SCOUT_LINE_MS;
@@ -53,7 +54,7 @@ export function EssioSpace({ post }: { post: Post }) {
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 5l-7 7 7 7" /></svg>
           </button>
         )}
-        <span className="wordmark">ESSIO</span>
+        <Wordmark />
         <button className="round-btn space-x" onClick={close} aria-label="Close Essio">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
         </button>

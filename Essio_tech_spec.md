@@ -36,6 +36,7 @@ A single-page web app. No server. All data is local mock JSON bundled with the a
 ```
 app/src
 ├─ App.tsx            device frame, feed on top, Essio space underneath
+├─ Wordmark.tsx       the name, drawn as one vector
 ├─ Intro.tsx          the first page, one big button into the feed
 ├─ store.ts           Zustand store: which post, which view, which camps were visited
 ├─ data/posts.json    mock posts, replies and opposing-camp posts
@@ -89,7 +90,8 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 **Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
 **Intro.** Every load starts on an introduction page, before the feed. The whole screen is one button.
-- Copy, top to bottom: ESSIO, "Your echo chamber debunker", "Tap anywhere to enter Essio".
+- The name is a drawn wordmark (`Wordmark.tsx`), also used in the Essio header: heavy, tightly set letters with a blue first S (`#1d9bf0`), whose O is a broken ring with a round orange speech bubble, three dots inside, in the gap. On the intro the bubble pops in at 1.5s, together with the orange voice in the scene.
+- Copy, top to bottom: the wordmark, "Your echo chamber debunker", "Tap anywhere to enter Essio".
 - One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. From then on the front blue voice and the orange one talk in turns, on a loop: three dots add up one by one, stay, and go one by one as the reply begins (2.2s each). The one listening keeps a single dot at 75% size. Otherwise only slow drifting is left.
 - It borrows what comes later: the bricks of the Enemy Camp wall, the blue light, and orange for the other side.
 - A tap works at any moment, even mid-animation. The camera walks in through the gap (0.65s) while the page fades into the feed.

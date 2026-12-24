@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { reducedMotion } from './essio/reducedMotion';
+import { Wordmark } from './Wordmark';
 import { useStage } from './three/canvases';
 import { introScene, LEAVE_MS } from './three/introScene';
 
@@ -24,7 +25,7 @@ export function Intro({ onDone }: { onDone: () => void }) {
     >
       <span className="space-glow" />
       <canvas ref={canvas} className="intro3d" />
-      <span className="intro-name">ESSIO</span>
+      <Wordmark className="intro-name" />
       <span className="intro-line">Your echo chamber debunker</span>
       <span className="intro-tap">Tap anywhere to enter Essio</span>
     </button>
