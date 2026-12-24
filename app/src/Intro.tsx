@@ -7,7 +7,7 @@ import { introScene, LEAVE_MS } from './three/introScene';
 export function Intro({ onDone }: { onDone: () => void }) {
   const [leaving, setLeaving] = useState(false);
   const state = useRef({ leaving: false });
-  const canvas = useStage(() => introScene(state.current, reducedMotion()));
+  const canvas = useStage(() => introScene(state.current, reducedMotion()), true);
 
   useEffect(() => {
     if (!leaving) return;

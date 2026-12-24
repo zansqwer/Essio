@@ -32,6 +32,7 @@ function getRenderer() {
     renderer.toneMapping = THREE.NeutralToneMapping;
     renderer.toneMappingExposure = 0.82;
     renderer.setScissorTest(true);
+    renderer.transmissionResolutionScale = 0.5; // what shows through the intro's frosted bubbles is blurred anyway
     env = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
   }
   return renderer;
