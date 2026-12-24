@@ -16,7 +16,7 @@ export function Wordmark({ className = '', plain = false }: { className?: string
       <path d={LETTERS} fill="currentColor" />
       <path d={FIRST_S} fill={plain ? 'currentColor' : '#1d9bf0'} />
       <path d="M381.6 40.7A53 53 0 1 1 342.4 -1.4A30 30 0 0 0 339.6 22.8A29 29 0 1 0 357.2 41.8A30 30 0 0 0 381.6 40.7Z" fill="currentColor" />
-      <g className="wordmark-voice">
+      <g>
         {!plain && <path d={DOTS} fill="#fff" />}
         <path d={BUBBLE + DOTS} fill={plain ? 'currentColor' : '#ff4a12'} fillRule="evenodd" />
       </g>
