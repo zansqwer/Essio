@@ -1,30 +1,30 @@
 import type { RoomId, VibeCategory } from '../types';
 import type { ModelId } from '../three/models';
 
-// `grad` runs top to bottom: fades out of black, peaks in the middle, burns at the lower edge.
 interface Look {
   model: ModelId;
   accent: string;
-  grad: string;
 }
 
 const grad = (top: string, mid: string, low: string) =>
   `linear-gradient(180deg, #0b0c0e 0%, ${top} 34%, ${mid} 66%, ${low} 100%)`;
 
 export const CAMP_LOOK: Look = {
-  model: 'camp', accent: '#ff5a24', grad: grad('#5c2a2e', '#8c1420', '#ffa63c'),
+  model: 'camp', accent: '#ff5a24',
 };
 export const VIBE_LOOK: Look = {
-  model: 'scanner', accent: '#2fe08a', grad: grad('#1f4a43', '#0b6b55', '#8af06a'),
+  model: 'scanner', accent: '#2fe08a',
 };
 export const CLEAR_LOOK: Look = {
-  model: 'clear', accent: '#ff8f8f', grad: grad('#2d3f55', '#2a5d86', '#9fdcff'),
+  model: 'clear', accent: '#ff8f8f',
 };
 
 export interface RoomDef extends Look {
   id: RoomId;
   title: string;
   sub: string;
+  /** Runs top to bottom: fades out of black, peaks in the middle, burns at the lower edge. */
+  grad: string;
 }
 
 export const ROOMS: RoomDef[] = [

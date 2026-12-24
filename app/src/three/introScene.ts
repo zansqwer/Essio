@@ -33,6 +33,16 @@ function glass(color: string) {
   });
 }
 
+/** Duller and barely lit: the copies stay behind the voice they repeat. */
+function echoed(kit: Kit & { g: THREE.MeshPhysicalMaterial }) {
+  kit.g.color.set('#4a7596');
+  kit.g.emissiveIntensity = 0.07;
+  kit.g.roughness = 0.65;
+  kit.g.clearcoat = 0.1;
+  kit.a.color.set('#8797a4');
+  return kit;
+}
+
 const RADIUS = 1.95, ROWS = 5, AROUND = 15, BRICK_H = 0.42;
 
 /**
@@ -49,6 +59,7 @@ export function introScene(state: { leaving: boolean }, still: boolean): StageIt
   // ---- the voices ----
   const kit = (color: string) => Object.assign(new Kit(color, true), { g: glass(color) });
   const blue = kit('#1d9bf0');
+  const echo = echoed(kit('#1d9bf0'));
   const voice = (kit: Kit, size: number) => {
     const g = buildModel('bubble', kit);
     g.scale.setScalar(size);
@@ -57,8 +68,8 @@ export function introScene(state: { leaving: boolean }, still: boolean): StageIt
   };
   const inside = [
     { g: voice(blue, 0.78), x: -0.25, y: 0.95, z: 0.35 },
-    { g: voice(blue, 0.6), x: 0.75, y: 1.75, z: -0.55 },
-    { g: voice(blue, 0.46), x: -0.8, y: 2.25, z: -0.95 },
+    { g: voice(echo, 0.6), x: 0.75, y: 1.75, z: -0.55 },
+    { g: voice(echo, 0.46), x: -0.8, y: 2.25, z: -0.95 },
   ];
   const other = voice(kit('#ff4a12'), 0.66);
 

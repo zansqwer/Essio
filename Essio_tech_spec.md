@@ -92,7 +92,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 **Intro.** Every load starts on an introduction page, before the feed. The whole screen is one button.
 - The name is a drawn wordmark (`Wordmark.tsx`), also used in the Essio header, where it is small and all white: heavy, tightly set letters with a blue first S (`#1d9bf0`), whose O is a broken ring with a round orange speech bubble, three dots inside, in the gap.
 - Copy, top to bottom: the wordmark, "Your echo chamber debunker", "Tap anywhere to enter Essio".
-- One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. From then on the front blue voice and the orange one talk in turns, on a loop: three dots add up one by one, stay, and go one by one as the reply begins (2.2s each). The one listening keeps a single dot at 75% size. The bubbles are frosted glass (transmission in `MeshPhysicalMaterial`): the bricks show through, blurred and tinted. The dots stay solid. Otherwise only slow drifting is left.
+- One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. From then on the front blue voice and the orange one talk in turns, on a loop: three dots add up one by one, stay, and go one by one as the reply begins (2.2s each). The one listening keeps a single dot at 75% size. The bubbles are frosted glass (transmission in `MeshPhysicalMaterial`): the bricks show through, blurred and tinted. The dots stay solid. The copies are duller and barely lit, so the front voices stand out. Otherwise only slow drifting is left.
 - It borrows what comes later: the bricks of the Enemy Camp wall, the blue light, and orange for the other side.
 - The words show first. Starting WebGL blocks the page for a moment, so the 3D scene waits until they are painted, then fades in.
 - A tap works at any moment, even mid-animation. The camera walks in through the gap (0.65s) while the page fades into the feed.
@@ -114,7 +114,7 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 - The logo row folds away, and the held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
 - Pulling the drawer down closes Essio from any view. It follows the finger, closes after 90px or a quick flick, and otherwise springs back. A tap on the drawer also closes it.
 - The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp. Both are kept soft at 55% strength (`--glow-level`). The hold glow and the hold label use the same blue family.
-- The hub lists Vibe forecast first, then Enemy Camp.
+- The hub lists Vibe forecast first, then Enemy Camp. Both cards are neutral, raised buttons with an arrow; colour comes only from the prop and a soft glow of its accent behind it. Pressing one pushes it down. The camp rooms keep their full gradients.
 - Scrolled content fades out behind the Essio header instead of being cut at its edge.
 - The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
 

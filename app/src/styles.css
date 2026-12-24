@@ -267,6 +267,24 @@ button.act::after { content: ''; position: absolute; inset: -6px -10px; } /* 46p
 }
 .slant-title { font: 700 26px/1.08 var(--display); letter-spacing: -0.02em; color: #fff; }
 .slant-sub { font: 500 14px/1.3 var(--display); color: rgba(255, 255, 255, 0.74); text-wrap: balance; }
+/* the two hub cards look like raised buttons: neutral, lit by their accent behind the prop */
+.hub .slant { margin-bottom: 10px; }
+.hub .slant-bg {
+  background: radial-gradient(circle at 25% 54%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 42%), rgba(255, 255, 255, 0.07);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.12), inset 0 1.5px 0 rgba(255, 255, 255, 0.24), inset 0 -3px 0 rgba(0, 0, 0, 0.35),
+    0 4px 0 #17181c, 0 12px 22px -4px rgba(0, 0, 0, 0.55);
+  transition: box-shadow 0.3s var(--spring);
+}
+.hub .slant:active .slant-bg {
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.12), inset 0 1.5px 0 rgba(255, 255, 255, 0.18), inset 0 -2px 0 rgba(0, 0, 0, 0.35),
+    0 1px 0 #17181c, 0 4px 10px -2px rgba(0, 0, 0, 0.55);
+}
+.hub .slant .prop3d { left: 1%; width: 48%; }
+.hub .slant-text { right: 40px; width: 50%; }
+.hub .slant-sub { color: #d5d9dd; }
+.slant-go { position: absolute; right: 14px; top: 47%; transform: translateY(-50%); color: #c4c9cf; }
 
 /* ---------- the camps, past the wall ---------- */
 .world {
