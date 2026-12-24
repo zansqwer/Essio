@@ -23,6 +23,16 @@ function dotSize(p: number, i: number) {
   return rest + (1 - rest) * size;
 }
 
+/** Frosted glass in the voice's colour: what is behind shows through, blurred and tinted. */
+function glass(color: string) {
+  return new THREE.MeshPhysicalMaterial({
+    color: new THREE.Color(color).lerp(new THREE.Color('#ffffff'), 0.18),
+    roughness: 0.45, transmission: 0.8, thickness: 0.6, ior: 1.25,
+    emissive: color, emissiveIntensity: 0.3,
+    clearcoat: 0.6, clearcoatRoughness: 0.25,
+  });
+}
+
 const RADIUS = 1.95, ROWS = 5, AROUND = 15, BRICK_H = 0.42;
 
 /**
@@ -37,7 +47,8 @@ export function introScene(state: { leaving: boolean }, still: boolean): StageIt
   scene.add(floor('#2b3038', 7));
 
   // ---- the voices ----
-  const blue = new Kit('#1d9bf0', true);
+  const kit = (color: string) => Object.assign(new Kit(color, true), { g: glass(color) });
+  const blue = kit('#1d9bf0');
   const voice = (kit: Kit, size: number) => {
     const g = buildModel('bubble', kit);
     g.scale.setScalar(size);
@@ -49,7 +60,7 @@ export function introScene(state: { leaving: boolean }, still: boolean): StageIt
     { g: voice(blue, 0.6), x: 0.75, y: 1.75, z: -0.55 },
     { g: voice(blue, 0.46), x: -0.8, y: 2.25, z: -0.95 },
   ];
-  const other = voice(new Kit('#ff4a12', true), 0.66);
+  const other = voice(kit('#ff4a12'), 0.66);
 
   const dotsOf = (g: THREE.Object3D) => g.children.filter((c) => c.name === 'dot');
   const blueDots = dotsOf(inside[0].g);
