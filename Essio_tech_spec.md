@@ -90,7 +90,7 @@ Avatars are illustrations from DiceBear (Notionists, CC0), so no real person's f
 **Shell.** On a phone the app fills the screen and respects the safe areas. At 500px and wider it sits inside an iPhone frame, so it can be demoed on a desktop. A manifest, icon and Apple meta tags let it be added to the Home Screen and run without browser chrome.
 
 **Intro.** Every load starts on an introduction page, before the feed. The whole screen is one button.
-- The name is a drawn wordmark (`Wordmark.tsx`), also used in the Essio header: heavy, tightly set letters with a blue first S (`#1d9bf0`), whose O is a broken ring with a round orange speech bubble, three dots inside, in the gap. On the intro the bubble pops in at 1.5s, together with the orange voice in the scene.
+- The name is a drawn wordmark (`Wordmark.tsx`), also used in the Essio header, where it is small and all white: heavy, tightly set letters with a blue first S (`#1d9bf0`), whose O is a broken ring with a round orange speech bubble, three dots inside, in the gap. On the intro the bubble pops in at 1.5s, together with the orange voice in the scene.
 - Copy, top to bottom: the wordmark, "Your echo chamber debunker", "Tap anywhere to enter Essio".
 - One 3D object tells the story: a round brick echo chamber with a blue voice and its copies inside. At 0.9s its front bursts open, and from 1.5s an orange voice floats up to the gap. The copies move in unison; the other voice keeps its own time. From then on the front blue voice and the orange one talk in turns, on a loop: three dots add up one by one, stay, and go one by one as the reply begins (2.2s each). The one listening keeps a single dot at 75% size. Otherwise only slow drifting is left.
 - It borrows what comes later: the bricks of the Enemy Camp wall, the blue light, and orange for the other side.
@@ -112,7 +112,7 @@ After a hold, the click produced by lifting the finger must be ignored. Otherwis
 - Its height is **fixed in every view**: tabs, author line and five lines of the post (`--peek`).
 - The logo row folds away, and the held post scrolls to the top of the drawer. On closing, the feed returns to where it was.
 - Pulling the drawer down closes Essio from any view. It follows the finger, closes after 90px or a quick flick, and otherwise springs back. A tap on the drawer also closes it.
-- The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp. Both are kept soft at 55% strength (`--glow-level`). The wordmark, the hold glow and the hold label use the same blue family.
+- The light under the drawer is X blue (`#1d9bf0`), and turns red inside Enemy Camp. Both are kept soft at 55% strength (`--glow-level`). The hold glow and the hold label use the same blue family.
 - The hub lists Vibe forecast first, then Enemy Camp.
 - Scrolled content fades out behind the Essio header instead of being cut at its edge.
 - The space starts 60px behind the drawer, so its top edge never shows beside the rounded corners.
