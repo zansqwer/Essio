@@ -40,21 +40,29 @@ export interface IconSpec {
 /** Vibe forecast: one prop per category in a row. The numbers under them carry the data. */
 export function iconScene(specs: IconSpec[], state: { selected: number | null }): StageItem {
   const scene = new THREE.Scene();
-  addLights(scene, 5);
-  const icons = specs.map((s, i) => {
+  const shadow = addLights(scene, 5).shadow.camera;
+  const icons = specs.map((s) => {
     const kit = new Kit(s.color, true);
     const prop = buildModel(s.model, kit, false);
-    prop.position.x = (i - 1) * 2;
     scene.add(prop);
     return { kit, prop, size: 0 };
   });
   const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 40);
   camera.position.set(0, 4, 11);
   camera.lookAt(0, 0.74, 0);
+  const fit = fitOrtho(camera, 3, 0.96);
   return {
     scene,
     camera,
-    resize: fitOrtho(camera, 3, 0.96),
+    resize(w, h) {
+      fit(w, h);
+      // Each prop stands in the middle of its third of the canvas, over its number, however wide the screen is.
+      const column = (camera.right * 2) / 3;
+      icons.forEach((p, i) => (p.prop.position.x = (i - 1) * column));
+      const span = Math.max(5, column + 1.5); // the outer props need shadows too
+      Object.assign(shadow, { left: -span, right: span });
+      shadow.updateProjectionMatrix();
+    },
     update(dt, t) {
       icons.forEach((p, i) => {
         const on = state.selected === null || state.selected === i;
